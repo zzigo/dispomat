@@ -1,0 +1,7 @@
+.DS_Store
+.obsidian/workspace*
+# Personal notes and reading lists stay in the local vault. Remove a line to publish them.
+*.notes.md
+*.sources.md
+# Whole table of a published book: public only with its author's permission. Then delete this line and publish: false in the note.
+09-tu/split-tones.md

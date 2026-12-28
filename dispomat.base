@@ -1,0 +1,66 @@
+filters:
+  or:
+    - 'type == "technique"'
+    - 'type == "phrase"'
+    - 'type == "table"'
+    - 'type == "instrument"'
+    - 'type == "family"'
+properties:
+  note.sco:
+    displayName: "SCO"
+  note.print:
+    displayName: "Prints"
+  note.draft:
+    displayName: "Draft languages"
+views:
+  - type: table
+    name: "Techniques"
+    filters: 'type == "technique"'
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - img
+      - name
+      - alias
+      - axis
+      - states
+      - print
+      - sco
+      - common
+      - draft
+  - type: table
+    name: "Phrases"
+    filters: 'type == "phrase"'
+    sort:
+      - property: order
+        direction: ASC
+    order:
+      - file.name
+      - order
+      - only
+      - rule
+      - draft
+  - type: cards
+    name: "Symbols"
+    filters: 'type == "technique"'
+    image: note.img
+    order:
+      - file.name
+      - name
+      - file.folder
+  - type: table
+    name: "Instruments"
+    filters: 'type != "technique"'
+    sort:
+      - property: file.folder
+        direction: ASC
+    order:
+      - file.name
+      - code
+      - instrument
+      - abrev
+      - family
+      - sco
+      - inherits

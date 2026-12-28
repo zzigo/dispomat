@@ -1,0 +1,1833 @@
+{
+ "version": "dispomat/0",
+ "folders": {
+  "00-brass": {
+   "code": "00",
+   "key": "brass",
+   "instrument": "brass",
+   "abrev": "brass",
+   "family": "brass",
+   "inherits": "00-orq",
+   "names": {
+    "es": "metales",
+    "nb": "messing",
+    "de": "Blechbläser"
+   }
+  },
+  "00-globals": {
+   "code": "00",
+   "key": "globals",
+   "instrument": "general",
+   "abrev": "all",
+   "family": "all",
+   "names": {
+    "es": "general",
+    "nb": "generelt",
+    "de": "Allgemeines"
+   }
+  },
+  "00-orq": {
+   "code": "00",
+   "key": "orq",
+   "instrument": "all",
+   "abrev": "orq",
+   "family": "all",
+   "names": {
+    "es": "todos",
+    "nb": "alle",
+    "de": "alle"
+   }
+  },
+  "00-strings": {
+   "code": "00",
+   "key": "strings",
+   "instrument": "bowed strings",
+   "abrev": "strings",
+   "family": "strings",
+   "inherits": "00-orq",
+   "names": {
+    "es": "cuerdas",
+    "nb": "strykere",
+    "de": "Streicher"
+   }
+  },
+  "00-wood": {
+   "code": "00",
+   "key": "wood",
+   "instrument": "woodwinds",
+   "abrev": "wood",
+   "family": "wood",
+   "inherits": "00-orq",
+   "names": {
+    "es": "maderas",
+    "nb": "treblås",
+    "de": "Holzbläser"
+   }
+  },
+  "01-fl": {
+   "code": "01",
+   "key": "fl",
+   "instrument": "flute",
+   "abrev": "fl",
+   "family": "wood",
+   "sco": "fl",
+   "inherits": "00-wood",
+   "names": {
+    "es": "flauta",
+    "nb": "fløyte",
+    "de": "Flöte"
+   },
+   "variants": [
+    {
+     "code": "01",
+     "key": "bfl",
+     "instrument": "bass flute",
+     "abrev": "bfl",
+     "family": "wood",
+     "inherits": "01-fl",
+     "names": {}
+    }
+   ]
+  },
+  "02-ob": {
+   "code": "02",
+   "key": "ob",
+   "instrument": "oboe",
+   "abrev": "ob",
+   "family": "wood",
+   "sco": "ob",
+   "inherits": "00-wood",
+   "names": {
+    "es": "oboe",
+    "nb": "obo",
+    "de": "Oboe"
+   }
+  },
+  "03-cl": {
+   "code": "03",
+   "key": "cl",
+   "instrument": "clarinet",
+   "abrev": "cl",
+   "family": "wood",
+   "sco": "cl",
+   "inherits": "00-wood",
+   "names": {
+    "es": "clarinete",
+    "nb": "klarinett",
+    "de": "Klarinette"
+   },
+   "variants": [
+    {
+     "code": "03",
+     "key": "bcl",
+     "instrument": "bass clarinet",
+     "abrev": "bcl",
+     "family": "wood",
+     "sco": "bcl",
+     "inherits": "03-cl",
+     "names": {}
+    }
+   ]
+  },
+  "04-sx": {
+   "code": "04",
+   "key": "sx",
+   "instrument": "saxophone",
+   "abrev": "sx",
+   "family": "wood",
+   "inherits": "00-wood",
+   "names": {
+    "es": "saxofón",
+    "nb": "saksofon",
+    "de": "Saxophon"
+   }
+  },
+  "05-fg": {
+   "code": "05",
+   "key": "fg",
+   "instrument": "bassoon",
+   "abrev": "bsn",
+   "family": "wood",
+   "sco": "bn",
+   "inherits": "00-wood",
+   "names": {
+    "es": "fagot",
+    "nb": "fagott",
+    "de": "Fagott"
+   }
+  },
+  "06-crfr": {
+   "code": "06",
+   "key": "crfr",
+   "instrument": "french horn",
+   "abrev": "hn",
+   "family": "brass",
+   "sco": "hn",
+   "inherits": "00-brass",
+   "names": {
+    "es": "corno",
+    "nb": "horn",
+    "de": "Horn"
+   }
+  },
+  "07-tp": {
+   "code": "07",
+   "key": "tp",
+   "instrument": "trumpet",
+   "abrev": "tp",
+   "family": "brass",
+   "sco": "tpt",
+   "inherits": "00-brass",
+   "names": {
+    "es": "trompeta",
+    "nb": "trompet",
+    "de": "Trompete"
+   }
+  },
+  "08-trb": {
+   "code": "08",
+   "key": "trb",
+   "instrument": "trombone",
+   "abrev": "trb",
+   "family": "brass",
+   "sco": "tbn",
+   "inherits": "00-brass",
+   "names": {
+    "es": "trombón",
+    "nb": "trombone",
+    "de": "Posaune"
+   }
+  },
+  "09-tu": {
+   "code": "09",
+   "key": "tu",
+   "instrument": "tuba",
+   "abrev": "tu",
+   "family": "brass",
+   "sco": [
+    "tba",
+    "tuba"
+   ],
+   "inherits": "00-brass",
+   "names": {
+    "es": "tuba",
+    "nb": "tuba",
+    "de": "Tuba"
+   }
+  },
+  "12-drumset": {
+   "code": "12",
+   "key": "drumset",
+   "instrument": "drum set",
+   "abrev": "drums",
+   "family": "percussion",
+   "inherits": "12-perc",
+   "names": {
+    "es": "batería",
+    "nb": "trommesett",
+    "de": "Drumset"
+   }
+  },
+  "12-perc": {
+   "code": "12",
+   "key": "perc",
+   "instrument": "percussion",
+   "abrev": "perc",
+   "family": "percussion",
+   "sco": "perc",
+   "inherits": "00-orq",
+   "names": {
+    "es": "percusión",
+    "nb": "slagverk",
+    "de": "Schlagzeug"
+   }
+  },
+  "14-free-reeds": {
+   "code": "14",
+   "key": "free-reeds",
+   "instrument": "bandoneon and accordion",
+   "abrev": "ban",
+   "family": "free reeds",
+   "sco": "ban",
+   "inherits": "00-orq",
+   "names": {
+    "es": "bandoneón y acordeón",
+    "nb": "bandoneon og trekkspill",
+    "de": "Bandoneon und Akkordeon"
+   }
+  },
+  "15-pno": {
+   "code": "15",
+   "key": "pno",
+   "instrument": "piano",
+   "abrev": "pno",
+   "family": "keys",
+   "sco": "pno",
+   "inherits": "00-orq",
+   "names": {
+    "es": "piano",
+    "nb": "klaver",
+    "de": "Klavier"
+   }
+  },
+  "16-organ": {
+   "code": "16",
+   "key": "organ",
+   "instrument": "organ",
+   "abrev": "org",
+   "family": "keys",
+   "inherits": "00-orq",
+   "names": {
+    "es": "órgano",
+    "nb": "orgel",
+    "de": "Orgel"
+   }
+  },
+  "17-choir": {
+   "code": "17",
+   "key": "choir",
+   "instrument": "choir",
+   "abrev": "choir",
+   "family": "voice",
+   "sco": "choir",
+   "inherits": "17-voice",
+   "names": {
+    "es": "coro",
+    "nb": "kor",
+    "de": "Chor"
+   }
+  },
+  "17-voice": {
+   "code": "17",
+   "key": "voice",
+   "instrument": "voice",
+   "abrev": "vox",
+   "family": "voice",
+   "sco": [
+    "vox",
+    "voc",
+    "sing",
+    "sop",
+    "mez",
+    "alt",
+    "ten",
+    "bar",
+    "bas",
+    "nar"
+   ],
+   "inherits": "00-orq",
+   "names": {
+    "es": "voz",
+    "nb": "stemme",
+    "de": "Stimme"
+   }
+  },
+  "18-eguit": {
+   "code": "18",
+   "key": "eguit",
+   "instrument": "electric guitar",
+   "abrev": "eguit",
+   "family": "plucked",
+   "sco": "gt",
+   "inherits": "18-guit",
+   "names": {
+    "es": "guitarra eléctrica",
+    "nb": "elgitar",
+    "de": "E-Gitarre"
+   }
+  },
+  "18-guit": {
+   "code": "18",
+   "key": "guit",
+   "instrument": "classical guitar",
+   "abrev": "guit",
+   "family": "plucked",
+   "inherits": "00-orq",
+   "names": {
+    "es": "guitarra",
+    "nb": "gitar",
+    "de": "Gitarre"
+   }
+  },
+  "18-harp": {
+   "code": "18",
+   "key": "harp",
+   "instrument": "harp",
+   "abrev": "harp",
+   "family": "plucked",
+   "sco": "hp",
+   "inherits": "00-orq",
+   "names": {
+    "es": "arpa",
+    "nb": "harpe",
+    "de": "Harfe"
+   }
+  },
+  "19-vl": {
+   "code": "19",
+   "key": "vl",
+   "instrument": "violin",
+   "abrev": "vl",
+   "family": "strings",
+   "sco": "vn",
+   "inherits": "00-strings",
+   "names": {
+    "es": "violín",
+    "nb": "fiolin",
+    "de": "Violine"
+   }
+  },
+  "20-vla": {
+   "code": "20",
+   "key": "vla",
+   "instrument": "viola",
+   "abrev": "vla",
+   "family": "strings",
+   "sco": "va",
+   "inherits": "00-strings",
+   "names": {
+    "es": "viola",
+    "nb": "bratsj",
+    "de": "Viola"
+   }
+  },
+  "21-vc": {
+   "code": "21",
+   "key": "vc",
+   "instrument": "violoncello",
+   "abrev": "vc",
+   "family": "strings",
+   "sco": "vc",
+   "inherits": "00-strings",
+   "names": {
+    "es": "violonchelo",
+    "nb": "cello",
+    "de": "Violoncello"
+   }
+  },
+  "22-cb": {
+   "code": "22",
+   "key": "cb",
+   "instrument": "double bass",
+   "abrev": "db",
+   "family": "strings",
+   "sco": "cb",
+   "inherits": "00-strings",
+   "names": {
+    "es": "contrabajo",
+    "nb": "kontrabass",
+    "de": "Kontrabass"
+   }
+  }
+ },
+ "techniques": [
+  {
+   "id": "00-orq/0hairpin",
+   "key": "0hairpin",
+   "alias": [
+    "niente"
+   ],
+   "name": "hairpin from or to nothing",
+   "axis": "dynamics",
+   "sign": "native",
+   "sco": "o<",
+   "common": false,
+   "symbols": [
+    {
+     "file": "0hairpin.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 14\" data-anchor-x=\"0\" data-anchor-y=\"7\"><g fill=\"none\" stroke=\"#000\" stroke-width=\"0.9\"><circle cx=\"2.6\" cy=\"7\" r=\"2\"/><path d=\"M29 2.5L4.6 7L29 11.5\"/><path d=\"M35 2.5L59.4 7L35 11.5\"/><circle cx=\"61.4\" cy=\"7\" r=\"2\"/></g></svg>"
+    }
+   ],
+   "text": {
+    "en": "Begin from silence, or fade until nothing is heard, where the hairpin has a small circle.",
+    "es": "Empezar desde el silencio, o disminuir hasta que no se oiga nada, donde el regulador tiene un círculo pequeño.",
+    "nb": "Begynn fra stillhet, eller ton ut til ingenting høres, der kilen har en liten sirkel.",
+    "de": "Aus der Stille beginnen oder verklingen lassen, bis nichts mehr zu hören ist, wo die Gabel einen kleinen Kreis hat."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ],
+   "example": "vn[n5 c d]:n4 o<mf"
+  },
+  {
+   "id": "00-orq/resultant",
+   "key": "resultant",
+   "name": "resultant tone",
+   "order": 5,
+   "axis": "sound",
+   "sign": "native",
+   "sco": "resultant",
+   "common": false,
+   "text": {
+    "en": "Resultant tone: nobody plays it, it comes from the sounds that meet (feedback, multiphonics, combination tones).",
+    "es": "Tono resultante: nadie lo toca, surge de los sonidos que se encuentran (feedback, multifónicos, tonos de combinación).",
+    "nb": "Resultanttone: ingen spiller den, den oppstår av klangene som møtes (feedback, multifonics, kombinasjonstoner).",
+    "de": "Resultierender Ton: Niemand spielt ihn, er entsteht aus den Klängen, die sich treffen (Feedback, Multiphonics, Kombinationstöne)."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nel 0.2-2.8 haze",
+   "source": "Incursion (2021-23); Adler-McKean 2020 p. 92"
+  },
+  {
+   "id": "00-orq/travel",
+   "key": "travel",
+   "name": "gradual change",
+   "axis": "any",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "travel.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 100\" data-anchor-x=\"0\" data-anchor-y=\"50\"><path d=\"M10 50H262\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M290 50L254 34V66Z\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "text": {
+    "en": "Pass gradually from the first state to the second, along the arrow.",
+    "es": "Pasar gradualmente del primer estado al segundo, a lo largo de la flecha.",
+    "nb": "Gå gradvis fra den første tilstanden til den andre, langs pilen.",
+    "de": "Allmählich vom ersten zum zweiten Zustand übergehen, entlang des Pfeils."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-strings/msp",
+   "key": "msp",
+   "alias": [
+    "asp"
+   ],
+   "name": "molto sul ponticello",
+   "term": "molto sul ponticello",
+   "axis": "contact",
+   "sign": "word",
+   "print": "msp",
+   "sco": "asp",
+   "common": false,
+   "text": {
+    "en": "Bow almost on the bridge.",
+    "es": "Arco casi sobre el puente.",
+    "nb": "Buen nesten på stolen.",
+    "de": "Bogen fast auf dem Steg."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ],
+   "example": "vn[n5 c.asp d]:n4"
+  },
+  {
+   "id": "00-strings/mst",
+   "key": "mst",
+   "alias": [
+    "ast"
+   ],
+   "name": "molto sul tasto",
+   "term": "molto sul tasto",
+   "axis": "contact",
+   "sign": "word",
+   "print": "mst",
+   "sco": "ast",
+   "common": false,
+   "text": {
+    "en": "Bow well over the fingerboard.",
+    "es": "Arco bien sobre el diapasón.",
+    "nb": "Buen langt inn over gripebrettet.",
+    "de": "Bogen weit über dem Griffbrett."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ],
+   "example": "vn[n5 c.ast d]:n4"
+  },
+  {
+   "id": "00-strings/ord",
+   "key": "ord",
+   "alias": [
+    "normale"
+   ],
+   "name": "ordinario",
+   "term": "ordinario",
+   "axis": "contact",
+   "sign": "word",
+   "print": "ord",
+   "sco": "ord",
+   "common": true,
+   "text": {
+    "en": "Bow in the usual place.",
+    "es": "Arco en el lugar habitual.",
+    "nb": "Buen på vanlig sted.",
+    "de": "Bogen an der gewöhnlichen Stelle."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ],
+   "example": "vn[n5 c.sp d.ord]:n4"
+  },
+  {
+   "id": "00-strings/sp",
+   "key": "sp",
+   "alias": [
+    "ponte",
+    "pont"
+   ],
+   "name": "sul ponticello",
+   "term": "sul ponticello",
+   "axis": "contact",
+   "sign": "word",
+   "print": "sp",
+   "sco": "sp",
+   "common": false,
+   "text": {
+    "en": "Bow close to the bridge.",
+    "es": "Arco cerca del puente.",
+    "nb": "Buen nær stolen.",
+    "de": "Bogen nahe am Steg."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ],
+   "example": "vn[n5 c.sp d]:n4"
+  },
+  {
+   "id": "01-fl/air",
+   "key": "air",
+   "name": "air attack",
+   "axis": "sound",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "air.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><rect x=\"25\" y=\"25\" width=\"50\" height=\"50\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "text": {
+    "en": "Attack with air only, without a pitched tone.",
+    "es": "Ataque solo con aire, sin altura definida.",
+    "nb": "Ansats med bare luft, uten bestemt tonehøyde.",
+    "de": "Ansatz nur mit Luft, ohne bestimmte Tonhöhe."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "01-fl/bisb",
+   "key": "bisb",
+   "name": "bisbigliando",
+   "term": "bisbigliando",
+   "axis": "fingers",
+   "sign": "glyph",
+   "print": "bisb.",
+   "common": false,
+   "symbols": [
+    {
+     "file": "bisb.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 100\" data-anchor-x=\"0\" data-anchor-y=\"50\"><path d=\"M10 50q12-24 24 0t24 0 24 0 24 0 24 0 24 0 24 0 24 0 24 0 24 0 24 0\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/></svg>"
+    }
+   ],
+   "text": {
+    "en": "Alternate fingerings of the same pitch, for as long as the wavy line lasts.",
+    "es": "Alternar digitaciones de la misma altura mientras dure la línea ondulada.",
+    "nb": "Veksle mellom ulike grep for samme tone så lenge bølgelinjen varer.",
+    "de": "Zwischen Griffen desselben Tons wechseln, solange die Wellenlinie dauert."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "01-fl/bisel",
+   "key": "bisel",
+   "alias": [
+    "mouthpiece"
+   ],
+   "name": "embouchure hole",
+   "axis": "embouchure",
+   "sign": "glyph",
+   "states": [
+    "open",
+    "half",
+    "closed"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "bisel-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/></svg>"
+    },
+    {
+     "file": "bisel-half.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 18A32 32 0 0 1 50 82Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "bisel-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"35\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "text": {
+    "en": "How much of the embouchure hole the lips cover: open, half covered, fully closed.",
+    "es": "Cuánto cubren los labios el bisel: abierto, semicubierto, totalmente cerrado.",
+    "nb": "Hvor mye leppene dekker munnhullet: åpent, halvt dekket, helt lukket.",
+    "de": "Wie weit die Lippen das Mundloch bedecken: offen, halb gedeckt, ganz geschlossen."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "09-tu/air",
+   "key": "air",
+   "name": "air over the mouthpiece",
+   "order": 5,
+   "axis": "embouchure",
+   "sign": "native",
+   "sco": [
+    "bell.wedge",
+    "bell.bar",
+    "bell.curve",
+    "head.square"
+   ],
+   "common": false,
+   "text": {
+    "en": "Air over the mouthpiece.",
+    "es": "Aire sobre la boquilla.",
+    "nb": "Luft over munnstykket.",
+    "de": "Luft über dem Mundstück."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nbell 0.3-2.7 wedge #blue",
+   "source": "Incursion (2021-23); Adler-McKean 2020 pp. 99-100"
+  },
+  {
+   "id": "09-tu/approach",
+   "key": "approach",
+   "name": "approach of the lips",
+   "order": 4,
+   "axis": "embouchure",
+   "sign": "native",
+   "sco": "bell.arrow down",
+   "common": false,
+   "text": {
+    "en": "Bring the lips to the mouthpiece, over a few millimetres.",
+    "es": "Acercar los labios a la boquilla, en un recorrido de milímetros.",
+    "nb": "Før leppene mot munnstykket, bare noen millimeter.",
+    "de": "Die Lippen dem Mundstück nähern, nur um wenige Millimeter."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nbell 0.3-2.7 arrow down",
+   "source": "Incursion (2021-23); Adler-McKean 2020 p. 100"
+  },
+  {
+   "id": "09-tu/freeze",
+   "key": "freeze",
+   "name": "freeze",
+   "order": 8,
+   "axis": "electronics",
+   "sign": "native",
+   "sco": "pd",
+   "common": false,
+   "text": {
+    "en": "F: freeze pedal. The line shows how long the frozen sound is held; [ ] goes on from the line before.",
+    "es": "F: pedal de freeze. La línea indica cuánto se sostiene el sonido congelado; [ ] continúa del sistema anterior.",
+    "nb": "F: freeze-pedal. Linjen viser hvor lenge den fryste klangen holdes; [ ] fortsetter fra linjen før.",
+    "de": "F: Freeze-Pedal. Die Linie zeigt, wie lange der eingefrorene Klang gehalten wird; [ ] setzt die vorige Zeile fort."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\npd 0.5-2.8 key \"F\"",
+   "source": "Incursion (2021-23)"
+  },
+  {
+   "id": "09-tu/go-on",
+   "key": "go-on",
+   "name": "go on",
+   "order": 1.7,
+   "axis": "valves",
+   "sign": "native",
+   "sco": "v.arrow level",
+   "common": false,
+   "text": {
+    "en": "Go on in the same way until the arrow ends.",
+    "es": "Seguir del mismo modo hasta el final de la flecha.",
+    "nb": "Fortsett på samme måte til pilen slutter.",
+    "de": "Auf dieselbe Weise weiter bis zum Ende des Pfeils."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nv1 0.3-2.7 arrow level",
+   "source": "Incursion (2021-23)"
+  },
+  {
+   "id": "09-tu/half-valve",
+   "key": "half-valve",
+   "name": "state of a valve",
+   "order": 1.5,
+   "axis": "valves",
+   "sign": "native",
+   "sco": [
+    "v.half",
+    "v.dot",
+    "v.ring"
+   ],
+   "common": false,
+   "text": {
+    "en": "Valve: ○ released, ◑ half pressed, ● fully pressed. Along the dashed arrow, pass gradually from one to the other.",
+    "es": "Válvula: ○ suelta, ◑ a medias, ● a fondo. Con la flecha punteada, pasar gradualmente de una a otra.",
+    "nb": "Ventil: ○ sluppet, ◑ halvt trykket, ● helt trykket. Langs den stiplede pilen går man gradvis fra det ene til det andre.",
+    "de": "Ventil: ○ gelöst, ◑ halb gedrückt, ● ganz gedrückt. Entlang des gestrichelten Pfeils allmählich vom einen zum anderen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nv1 0.3-2.7 half>dot",
+   "source": "Incursion (2021-23); Adler-McKean 2020 pp. 140-143"
+  },
+  {
+   "id": "09-tu/metal-mic",
+   "key": "metal-mic",
+   "name": "metal on the microphone",
+   "order": 8.4,
+   "axis": "electronics",
+   "sign": "native",
+   "sco": "mic",
+   "common": false,
+   "text": {
+    "en": "M: metal on top of the microphone.",
+    "es": "M: metal sobre el micrófono.",
+    "nb": "M: metall oppå mikrofonen.",
+    "de": "M: Metall auf dem Mikrofon."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nmic 1-2.8 dash #grey thin",
+   "source": "Incursion (2021-23)"
+  },
+  {
+   "id": "09-tu/mouth-shape",
+   "key": "mouth-shape",
+   "name": "from one sound of the mouth to the next",
+   "order": 5.5,
+   "axis": "embouchure",
+   "sign": "native",
+   "sco": "bell.arrow level",
+   "common": false,
+   "text": {
+    "en": "Pass gradually from one shape of the mouth to the other; the letters are phonetic (IPA).",
+    "es": "Pasar gradualmente de una forma de la boca a la otra; las letras son fonéticas (AFI).",
+    "nb": "Gå gradvis fra den ene munnformen til den andre; bokstavene er fonetiske (IPA).",
+    "de": "Allmählich von einer Mundform zur anderen übergehen; die Buchstaben sind phonetisch (IPA)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nbell 0 text \"[o]\" ; 1-2 arrow level ; 2.1 text \"[i]\"",
+   "source": "Incursion (2021-23)"
+  },
+  {
+   "id": "09-tu/mouthpiece",
+   "key": "mouthpiece",
+   "name": "mouthpiece",
+   "order": 3,
+   "axis": "embouchure",
+   "sign": "native",
+   "sco": [
+    "bell.ring",
+    "bell.dot"
+   ],
+   "common": false,
+   "text": {
+    "en": "Mouthpiece: ○ open, ● closed by the lips.",
+    "es": "Boquilla: ○ abierta, ● cerrada por los labios.",
+    "nb": "Munnstykke: ○ åpent, ● lukket av leppene.",
+    "de": "Mundstück: ○ offen, ● von den Lippen geschlossen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nbell 0.5 ring ; 2.3 dot",
+   "source": "Incursion (2021-23); Adler-McKean 2020 p. 103"
+  },
+  {
+   "id": "09-tu/plastic",
+   "key": "plastic",
+   "name": "plastic zone",
+   "order": 2.3,
+   "axis": "valves",
+   "sign": "native",
+   "sco": "sl.plastic",
+   "common": false,
+   "text": {
+    "en": "Plastic zone: in feedback, with the valve near the half, the edges of its opening give very high inharmonic partials. The more magenta the line, the nearer to the middle.",
+    "es": "Zona PLASTIC: en feedback, con la válvula cerca de la mitad, los bordes de la apertura dan parciales inarmónicos muy agudos. Cuanto más magenta la línea, más cerca del centro.",
+    "nb": "Plastic-sone: i feedback, med ventilen nær halvveis, gir kantene av åpningen svært høye inharmoniske deltoner. Jo mer magenta linjen er, desto nærmere midten.",
+    "de": "Plastic-Zone: Im Feedback, mit dem Ventil nahe der Mitte, ergeben die Kanten der Öffnung sehr hohe inharmonische Teiltöne. Je mehr Magenta die Linie hat, desto näher an der Mitte."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nsl 0.2-2.8 curve 0.2:0.1 1.5:0.5 2.8:0.9",
+   "source": "Incursion (2021-23)"
+  },
+  {
+   "id": "09-tu/snapshot",
+   "key": "snapshot",
+   "name": "snapshot",
+   "order": 8.2,
+   "axis": "electronics",
+   "sign": "native",
+   "sco": "sn",
+   "common": false,
+   "text": {
+    "en": "S: button of the pedal. Each press goes on to the next of four snapshots, in a cycle: white, red, green, blue.",
+    "es": "S: botón de la pedalera. Cada pulsación pasa al siguiente de cuatro snapshots, en ciclo: blanco, rojo, verde, azul.",
+    "nb": "S: knapp på pedalen. Hvert trykk går videre til det neste av fire snapshots, i en syklus: hvit, rød, grønn, blå.",
+    "de": "S: Taste des Pedals. Jeder Druck geht zum nächsten von vier Snapshots, im Kreis: weiß, rot, grün, blau."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nsn 0.3 key \"S\" small ; 1 ring small ; 1.5 dot small #ff0000 ; 2 dot small #8fff00 ; 2.5 dot small #00c2ff",
+   "source": "Incursion (2021-23)"
+  },
+  {
+   "id": "09-tu/split-tone",
+   "key": "split-tone",
+   "alias": [
+    "split",
+    "spaltklang"
+   ],
+   "name": "split tone",
+   "order": 6,
+   "axis": "embouchure",
+   "sign": "native",
+   "common": false,
+   "text": {
+    "en": "Split tone (lip multiphonic): play the higher partial and bend it down until the lower one speaks with it. 7/6 names the two partials.",
+    "es": "Split tone (multifónico de labios): tocar el parcial superior y bajarlo con los labios hasta que hable también el inferior. 7/6 nombra los dos parciales.",
+    "nb": "Split tone (leppemultifonikk): spill den øvre deltonen og bøy den ned til den nedre også klinger. 7/6 angir de to deltonene.",
+    "de": "Spaltklang (Lippenmehrklang): den oberen Teilton spielen und nach unten biegen, bis auch der untere anspricht. 7/6 nennt die beiden Teiltöne."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nst 0.4-2.8 note F3 v4>1 ; 0.4-2.8 note G3+50 v4>1",
+   "source": "Adler-McKean 2020 pp. 112-114; Incursion (2021-23)"
+  },
+  {
+   "id": "09-tu/valve-part",
+   "key": "valve-part",
+   "name": "part of a valve",
+   "order": 1.6,
+   "axis": "valves",
+   "sign": "native",
+   "sco": "v.pie",
+   "common": false,
+   "text": {
+    "en": "The filled part of the circle is how far the valve goes down, from ○ released to ● fully pressed.",
+    "es": "La parte llena del círculo indica cuánto baja la válvula, de ○ suelta a ● a fondo.",
+    "nb": "Den fylte delen av sirkelen viser hvor langt ventilen trykkes ned, fra ○ sluppet til ● helt trykket.",
+    "de": "Der gefüllte Teil des Kreises zeigt, wie tief das Ventil gedrückt wird, von ○ gelöst bis ● ganz gedrückt."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nv1 0.4 pie .25 ; 1.5 pie .75 ; 2.6 pie .88",
+   "source": "Incursion (2021-23)"
+  },
+  {
+   "id": "09-tu/valve",
+   "key": "valve",
+   "name": "valve",
+   "order": 1,
+   "axis": "valves",
+   "sign": "native",
+   "sco": [
+    "v.bar",
+    "v.dash"
+   ],
+   "common": false,
+   "text": {
+    "en": "Valve held down for as long as the line lasts.",
+    "es": "Válvula presionada mientras dure la línea.",
+    "nb": "Ventilen holdes nede så lenge linjen varer.",
+    "de": "Ventil gedrückt, solange die Linie dauert."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nv1 0.2-2.8 bar",
+   "source": "Incursion (2021-23)"
+  },
+  {
+   "id": "09-tu/valve4",
+   "key": "valve4",
+   "name": "fourth valve",
+   "order": 2,
+   "axis": "valves",
+   "sign": "native",
+   "sco": "sl.curve",
+   "common": false,
+   "text": {
+    "en": "Fourth valve, moved continuously: at the top it is open, at the bottom fully pressed.",
+    "es": "Cuarta válvula, en movimiento continuo: arriba está abierta, abajo presionada hasta el fondo.",
+    "nb": "Fjerde ventil i kontinuerlig bevegelse: øverst er den åpen, nederst trykket helt ned.",
+    "de": "Viertes Ventil in stufenloser Bewegung: oben offen, unten ganz gedrückt."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nsl 0.2-2.8 curve 0.2:0.1 1.1:0.8 2:0.4 2.8:0.9 #black",
+   "source": "Incursion (2021-23); Adler-McKean 2020 pp. 140-143"
+  },
+  {
+   "id": "09-tu/voice",
+   "key": "voice",
+   "name": "voice",
+   "order": 6,
+   "axis": "voice",
+   "sign": "native",
+   "sco": "#green",
+   "common": false,
+   "text": {
+    "en": "Voice, sung into the instrument.",
+    "es": "Voz cantada dentro del instrumento.",
+    "nb": "Stemme, sunget inn i instrumentet.",
+    "de": "Stimme, ins Instrument gesungen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nst 0.3-2.7 note E3 <> #green",
+   "source": "Incursion (2021-23)"
+  },
+  {
+   "id": "09-tu/water-valve",
+   "key": "water-valve",
+   "name": "water valve",
+   "order": 2.6,
+   "axis": "valves",
+   "sign": "native",
+   "sco": "wv",
+   "common": false,
+   "text": {
+    "en": "WV: water valve. It appears only while it is used; ◑ half open, ● fully open.",
+    "es": "WV: llave de agua. Aparece solo mientras se usa; ◑ a medias, ● abierta del todo.",
+    "nb": "WV: vannklaff. Vises bare mens den brukes; ◑ halvt åpen, ● helt åpen.",
+    "de": "WV: Wasserklappe. Erscheint nur, solange sie benutzt wird; ◑ halb offen, ● ganz offen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nwv 0.9-2.8 half>dot",
+   "source": "Incursion (2021-23)"
+  },
+  {
+   "id": "09-tu/whistle",
+   "key": "whistle",
+   "name": "whistle",
+   "order": 7,
+   "axis": "voice",
+   "sign": "native",
+   "sco": [
+    "#orange",
+    "head.dot",
+    "head.tri"
+   ],
+   "common": false,
+   "text": {
+    "en": "Whistle.",
+    "es": "Silbido.",
+    "nb": "Plystring.",
+    "de": "Pfeifen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nst 0.3-2.7 note F4 #orange",
+   "source": "Incursion (2021-23)"
+  },
+  {
+   "id": "09-tu/withdraw",
+   "key": "withdraw",
+   "name": "withdrawal of the lips",
+   "order": 4.5,
+   "axis": "embouchure",
+   "sign": "native",
+   "sco": "bell.arrow",
+   "common": false,
+   "text": {
+    "en": "Move the lips a few millimetres away from the mouthpiece. When singing, the air between the lips and the mouthpiece makes the sound more complex.",
+    "es": "Alejar los labios unos milímetros de la boquilla. Al cantar, el aire entre los labios y la boquilla vuelve más complejo el sonido.",
+    "nb": "Før leppene noen få millimeter bort fra munnstykket. Når man synger, gjør luften mellom leppene og munnstykket klangen mer sammensatt.",
+    "de": "Die Lippen einige Millimeter vom Mundstück entfernen. Beim Singen macht die Luft zwischen Lippen und Mundstück den Klang komplexer."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nbell 0.3-2.7 arrow",
+   "source": "Incursion (2021-23); Adler-McKean 2020 p. 100"
+  },
+  {
+   "id": "17-voice/air",
+   "key": "air",
+   "name": "air",
+   "order": 1,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": [
+    "air",
+    "head.squareWhite"
+   ],
+   "common": false,
+   "text": {
+    "en": "Whispered voice.",
+    "es": "Voz susurrada.",
+    "nb": "Hvisket stemme.",
+    "de": "Geflüsterte Stimme."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.air]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/continuous",
+   "key": "continuous",
+   "name": "continuous consonants",
+   "order": 43,
+   "axis": "consonants",
+   "sign": "native",
+   "sco": "head.x",
+   "common": false,
+   "text": {
+    "en": "s, z, d, n, l, v, f, j, h, g, r: every phonetic action that makes a continuous sound.",
+    "es": "s, z, d, n, l, v, f, j, h, g, r: todas las acciones fonéticas que generan sonidos continuos.",
+    "nb": "s, z, d, n, l, v, f, j, h, g, r: alle fonetiske handlinger som gir vedvarende lyd.",
+    "de": "s, z, d, n, l, v, f, j, h, g, r: alle phonetischen Aktionen, die einen anhaltenden Klang erzeugen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b{<x>}]'.2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/cut",
+   "key": "cut",
+   "name": "cut air",
+   "order": 24,
+   "axis": "vibrato",
+   "sign": "native",
+   "sco": "cut",
+   "common": false,
+   "text": {
+    "en": "Tremolo or pulse of air, very cut.",
+    "es": "Trémolo o pulso de aire, muy cortado.",
+    "nb": "Tremolo eller luftpuls, svært oppkuttet.",
+    "de": "Tremolo oder Luftimpulse, stark abgehackt."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.cut]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/fry",
+   "key": "fry",
+   "name": "fry",
+   "order": 8,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": [
+    "fry",
+    "head.triDown"
+   ],
+   "common": false,
+   "text": {
+    "en": "Laryngeal diphonic singing (fry), without pitch, at the back of the vocal tract.",
+    "es": "Canto difónico laríngeo (fry) sin altura, atrás del tracto vocal.",
+    "nb": "Laryngeal difonisk sang (fry) uten tonehøyde, bakerst i stemmekanalen.",
+    "de": "Laryngealer diphoner Gesang (Fry) ohne Tonhöhe, hinten im Vokaltrakt."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.fry]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/growl",
+   "key": "growl",
+   "name": "growl",
+   "order": 10,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": "growl",
+   "common": false,
+   "text": {
+    "en": "Very compressed fry, almost a growl, without much air.",
+    "es": "Fry muy comprimido, casi gruñido, sin mucho aire.",
+    "nb": "Svært komprimert fry, nesten knurring, uten mye luft.",
+    "de": "Stark komprimiertes Fry, fast ein Knurren, mit wenig Luft."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.growl]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/half",
+   "key": "half",
+   "name": "half whispered",
+   "order": 2,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": [
+    "half",
+    "head.squareHalf"
+   ],
+   "common": false,
+   "text": {
+    "en": "50% whispered, 50% spoken.",
+    "es": "50% susurro, 50% hablado.",
+    "nb": "50 % hvisket, 50 % talt.",
+    "de": "50 % geflüstert, 50 % gesprochen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.half]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/hum",
+   "key": "hum",
+   "name": "bocca chiusa",
+   "order": 5,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": "hum",
+   "common": false,
+   "text": {
+    "en": "Bocca chiusa, inner singing, mezza voce.",
+    "es": "Bocca chiusa, canto interior, mezza voce.",
+    "nb": "Bocca chiusa, indre sang, mezza voce.",
+    "de": "Bocca chiusa, inneres Singen, mezza voce."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.hum]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/in",
+   "key": "in",
+   "name": "inhaled",
+   "order": 12,
+   "axis": "breath",
+   "sign": "native",
+   "sco": "in",
+   "common": false,
+   "text": {
+    "en": "Every event under the bracket is inhaled.",
+    "es": "Todos los eventos son inspirados dentro del corchete.",
+    "nb": "Alt under klammen utføres på innpust.",
+    "de": "Alles unter der Klammer wird einatmend ausgeführt."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.in]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/multi",
+   "key": "multi",
+   "name": "multiphonic",
+   "order": 9,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": "multi",
+   "common": false,
+   "text": {
+    "en": "Pitched diphonic singing, multiphonic.",
+    "es": "Canto difónico entonado, multifónico.",
+    "nb": "Difonisk sang med tonehøyde, multifonisk.",
+    "de": "Diphoner Gesang mit Tonhöhe, mehrstimmig."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.multi]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/nasal",
+   "key": "nasal",
+   "name": "nasal",
+   "order": 6,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": "nasal",
+   "common": false,
+   "text": {
+    "en": "Extremely nasal.",
+    "es": "Nasal extremo.",
+    "nb": "Ekstremt nasalt.",
+    "de": "Extrem nasal."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.nasal]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/plosive-p",
+   "key": "plosive-p",
+   "name": "dry p",
+   "order": 40,
+   "axis": "consonants",
+   "sign": "native",
+   "sco": "head.dot",
+   "common": false,
+   "text": {
+    "en": "‘p’, very dry and compressed, close to the microphone.",
+    "es": "‘p’ muy seca y comprimida, cercana al micrófono.",
+    "nb": "«p», svært tørr og komprimert, tett ved mikrofonen.",
+    "de": "„p“, sehr trocken und komprimiert, nah am Mikrofon."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b{<dot>}]'.2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/plosive-tk",
+   "key": "plosive-tk",
+   "name": "t and k",
+   "order": 41,
+   "axis": "consonants",
+   "sign": "native",
+   "sco": "head.tri",
+   "common": false,
+   "text": {
+    "en": "Plosive t and k, with a great deal of articulation and a stroke of the palate.",
+    "es": "t y k plosivas, con muchísima articulación y golpe de paladar.",
+    "nb": "Plosive t og k, med svært mye artikulasjon og slag mot ganen.",
+    "de": "Plosive t und k, mit sehr viel Artikulation und Gaumenschlag."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b{<tri>}]'.2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/press",
+   "key": "press",
+   "name": "intensity",
+   "order": 15,
+   "axis": "intensity",
+   "sign": "native",
+   "sco": "press",
+   "common": false,
+   "text": {
+    "en": "The thickness of a line is its intensity: the thicker, the more air, voice, compression (red) or fry (violet).",
+    "es": "El grosor de la línea es intensidad: cuanto más gruesa, más aire, voz, compresión (roja) o fry (violeta).",
+    "nb": "Tykkelsen på linjen er intensitet: jo tykkere, desto mer luft, stemme, kompresjon (rød) eller fry (fiolett).",
+    "de": "Die Stärke der Linie ist ihre Intensität: je dicker, desto mehr Luft, Stimme, Kompression (rot) oder Fry (violett)."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing{v1>9}]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/sing",
+   "key": "sing",
+   "name": "sung",
+   "order": 4,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": "sing",
+   "common": false,
+   "text": {
+    "en": "Sung.",
+    "es": "Cantado.",
+    "nb": "Sunget.",
+    "de": "Gesungen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/stop",
+   "key": "stop",
+   "name": "glottal vibrato",
+   "order": 25,
+   "axis": "vibrato",
+   "sign": "native",
+   "sco": "stop",
+   "common": false,
+   "text": {
+    "en": "Glottal vibrato: interrupt the sound with the epiglottis, more marked with the mouth open.",
+    "es": "Vibrato glotal: interrumpir el sonido con la epiglotis, más marcadamente con posición de boca abierta.",
+    "nb": "Glottal vibrato: avbryt lyden med strupelokket, tydeligere med åpen munn.",
+    "de": "Glottales Vibrato: den Klang mit dem Kehldeckel unterbrechen, deutlicher bei offenem Mund."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.stop]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/swallow",
+   "key": "swallow",
+   "name": "swallow",
+   "order": 42,
+   "axis": "consonants",
+   "sign": "native",
+   "sco": "head.box",
+   "common": false,
+   "text": {
+    "en": "Swallow: a laryngeal-glottal stroke.",
+    "es": "Tragar: golpe laríngeo-glotal.",
+    "nb": "Svelg: et laryngealt-glottalt slag.",
+    "de": "Schlucken: ein laryngeal-glottaler Schlag."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b{<box>}]'.2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/talk",
+   "key": "talk",
+   "name": "spoken",
+   "order": 3,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": [
+    "talk",
+    "head.square"
+   ],
+   "common": false,
+   "text": {
+    "en": "Spoken.",
+    "es": "Hablado.",
+    "nb": "Talt.",
+    "de": "Gesprochen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.talk]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/tongue",
+   "key": "tongue",
+   "name": "position of the tongue",
+   "order": 30,
+   "axis": "tongue",
+   "sign": "native",
+   "sco": "tongue",
+   "common": false,
+   "text": {
+    "en": "Position of the tongue: the height is relative, not tempered, and follows the vertical position.",
+    "es": "Implica posición de la lengua: altura relativa no temperada según posición vertical.",
+    "nb": "Tungens plassering: høyden er relativ, ikke temperert, og følger den vertikale posisjonen.",
+    "de": "Position der Zunge: relative, nicht temperierte Höhe nach der vertikalen Position."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing{ʒ}]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/vent",
+   "key": "vent",
+   "name": "ventricular",
+   "order": 7,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": "vent",
+   "common": false,
+   "text": {
+    "en": "Ventricular, stressed.",
+    "es": "Ventricular, estresada.",
+    "nb": "Ventrikulær, anspent.",
+    "de": "Ventrikulär, angespannt."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.vent]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/vib1",
+   "key": "vib1",
+   "name": "vibrato",
+   "order": 20,
+   "axis": "vibrato",
+   "sign": "native",
+   "sco": "vib1",
+   "common": false,
+   "text": {
+    "en": "Vibrato of a quarter tone, about one wave in a beat.",
+    "es": "Vibrato de un cuarto de tono, una onda por pulso, aproximadamente.",
+    "nb": "Vibrato på en kvart tone, omtrent én bølge per slag.",
+    "de": "Vibrato von einem Viertelton, etwa eine Welle pro Schlag."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.vib1]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/vib2",
+   "key": "vib2",
+   "name": "vibrato",
+   "order": 21,
+   "axis": "vibrato",
+   "sign": "native",
+   "sco": "vib2",
+   "common": false,
+   "text": {
+    "en": "Vibrato of a third of a tone, about two waves in a beat.",
+    "es": "Vibrato de un tercio de tono, dos ondas por pulso, aproximadamente.",
+    "nb": "Vibrato på en tredjedels tone, omtrent to bølger per slag.",
+    "de": "Vibrato von einem Drittelton, etwa zwei Wellen pro Schlag."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.vib2]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/vib3",
+   "key": "vib3",
+   "name": "vibrato",
+   "order": 22,
+   "axis": "vibrato",
+   "sign": "native",
+   "sco": "vib3",
+   "common": false,
+   "text": {
+    "en": "Vibrato of a quarter tone, about three waves in a beat.",
+    "es": "Vibrato de un cuarto de tono, tres ondas por pulso, aproximadamente.",
+    "nb": "Vibrato på en kvart tone, omtrent tre bølger per slag.",
+    "de": "Vibrato von einem Viertelton, etwa drei Wellen pro Schlag."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.vib3]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/vib6",
+   "key": "vib6",
+   "name": "vibrato",
+   "order": 23,
+   "axis": "vibrato",
+   "sign": "native",
+   "sco": "vib6",
+   "common": false,
+   "text": {
+    "en": "Vibrato of a quarter tone, about six waves in a beat.",
+    "es": "Vibrato de un cuarto de tono, seis ondas por pulso, aproximadamente.",
+    "nb": "Vibrato på en kvart tone, omtrent seks bølger per slag.",
+    "de": "Vibrato von einem Viertelton, etwa sechs Wellen pro Schlag."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.vib6]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/whistle",
+   "key": "whistle",
+   "name": "whistle",
+   "order": 11,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": "whistle",
+   "common": false,
+   "text": {
+    "en": "Whistle.",
+    "es": "Silbido.",
+    "nb": "Plystring.",
+    "de": "Pfeifen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.whistle]'2",
+   "source": "Jacquard (2017)"
+  }
+ ],
+ "phrases": [
+  {
+   "key": "cscore",
+   "order": 1,
+   "only": "score",
+   "text": {
+    "en": "Score in C: every instrument is written as it sounds.",
+    "es": "Partitura sin transposición: todos los instrumentos están escritos como suenan.",
+    "nb": "Partitur i C: alle instrumenter er notert slik de klinger.",
+    "de": "Partitur in C: Alle Instrumente sind klingend notiert."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "key": "octaves",
+   "order": 2,
+   "only": "score",
+   "text": {
+    "en": "Piccolo, contrabassoon and double bass sound at their usual octave.",
+    "es": "El flautín, el contrafagot y el contrabajo suenan en su octava habitual.",
+    "nb": "Pikkolofløyte, kontrafagott og kontrabass klinger i sin vanlige oktav.",
+    "de": "Piccoloflöte, Kontrafagott und Kontrabass klingen in ihrer üblichen Oktave."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "key": "accidentals",
+   "order": 3,
+   "rule": "accidentals note",
+   "text": {
+    "en": "Accidentals hold only for the note they precede.",
+    "es": "Las alteraciones valen solo para la nota a la que anteceden.",
+    "nb": "Fortegn gjelder bare for noten de står foran.",
+    "de": "Vorzeichen gelten nur für die Note, vor der sie stehen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "key": "accidentals-bar",
+   "order": 4,
+   "rule": "accidentals bar",
+   "text": {
+    "en": "Accidentals hold until the end of the bar, in their own octave.",
+    "es": "Las alteraciones valen hasta el final del compás, en su propia octava.",
+    "nb": "Fortegn gjelder ut takten, i sin egen oktav.",
+    "de": "Vorzeichen gelten bis zum Taktende, in ihrer eigenen Oktave."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "key": "proportional",
+   "order": 5,
+   "text": {
+    "en": "Time-space notation: the horizontal distance is proportional to the duration.",
+    "es": "Notación espacio-temporal: la distancia horizontal es proporcional a la duración.",
+    "nb": "Proporsjonal notasjon: den vannrette avstanden svarer til varigheten.",
+    "de": "Space-Notation: Der waagerechte Abstand entspricht der Dauer."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "key": "pulse",
+   "order": 6,
+   "text": {
+    "en": "The small marks under the lowest staff are a pulse ad libitum: a guide, not a measure. The dashed lines tend to fall on it.",
+    "es": "Las pequeñas marcas bajo el pentagrama inferior son un pulso ad libitum: una guía, no una medida. Las líneas punteadas tienden a coincidir con él.",
+    "nb": "De små merkene under det nederste systemet er en puls ad libitum: en rettesnor, ikke et mål. De stiplede linjene faller helst sammen med den.",
+    "de": "Die kleinen Striche unter dem untersten System sind ein Puls ad libitum: eine Orientierung, kein Maß. Die gestrichelten Linien fallen möglichst mit ihm zusammen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "key": "tremolo",
+   "order": 6,
+   "text": {
+    "en": "Tremolos are always as fast as possible and unmeasured.",
+    "es": "Los trémolos son siempre lo más rápido posible y sin medida.",
+    "nb": "Tremoloer spilles alltid så raskt som mulig og umålt.",
+    "de": "Tremoli immer so schnell wie möglich und ungemessen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "key": "vibrato",
+   "order": 7,
+   "text": {
+    "en": "No vibrato unless it is written.",
+    "es": "Sin vibrato, salvo indicación.",
+    "nb": "Uten vibrato når det ikke er angitt.",
+    "de": "Ohne Vibrato, wenn nicht anders angegeben."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  }
+ ]
+}

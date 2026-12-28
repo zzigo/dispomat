@@ -1,0 +1,121 @@
+{
+ "version": "dispomat/0",
+ "folders": {
+  "00-strings": {
+   "code": "00",
+   "key": "strings",
+   "instrument": "bowed strings",
+   "abrev": "strings",
+   "family": "strings",
+   "inherits": "00-orq",
+   "names": {
+    "es": "cuerdas",
+    "nb": "strykere",
+    "de": "Streicher"
+   }
+  }
+ },
+ "techniques": [
+  {
+   "id": "00-strings/msp",
+   "key": "msp",
+   "alias": [
+    "asp"
+   ],
+   "name": "molto sul ponticello",
+   "term": "molto sul ponticello",
+   "axis": "contact",
+   "sign": "word",
+   "print": "msp",
+   "sco": "asp",
+   "common": false,
+   "text": {
+    "en": "Bow almost on the bridge.",
+    "es": "Arco casi sobre el puente.",
+    "nb": "Buen nesten på stolen.",
+    "de": "Bogen fast auf dem Steg."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ],
+   "example": "vn[n5 c.asp d]:n4"
+  },
+  {
+   "id": "00-strings/mst",
+   "key": "mst",
+   "alias": [
+    "ast"
+   ],
+   "name": "molto sul tasto",
+   "term": "molto sul tasto",
+   "axis": "contact",
+   "sign": "word",
+   "print": "mst",
+   "sco": "ast",
+   "common": false,
+   "text": {
+    "en": "Bow well over the fingerboard.",
+    "es": "Arco bien sobre el diapasón.",
+    "nb": "Buen langt inn over gripebrettet.",
+    "de": "Bogen weit über dem Griffbrett."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ],
+   "example": "vn[n5 c.ast d]:n4"
+  },
+  {
+   "id": "00-strings/ord",
+   "key": "ord",
+   "alias": [
+    "normale"
+   ],
+   "name": "ordinario",
+   "term": "ordinario",
+   "axis": "contact",
+   "sign": "word",
+   "print": "ord",
+   "sco": "ord",
+   "common": true,
+   "text": {
+    "en": "Bow in the usual place.",
+    "es": "Arco en el lugar habitual.",
+    "nb": "Buen på vanlig sted.",
+    "de": "Bogen an der gewöhnlichen Stelle."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ],
+   "example": "vn[n5 c.sp d.ord]:n4"
+  },
+  {
+   "id": "00-strings/sp",
+   "key": "sp",
+   "alias": [
+    "ponte",
+    "pont"
+   ],
+   "name": "sul ponticello",
+   "term": "sul ponticello",
+   "axis": "contact",
+   "sign": "word",
+   "print": "sp",
+   "sco": "sp",
+   "common": false,
+   "text": {
+    "en": "Bow close to the bridge.",
+    "es": "Arco cerca del puente.",
+    "nb": "Buen nær stolen.",
+    "de": "Bogen nahe am Steg."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ],
+   "example": "vn[n5 c.sp d]:n4"
+  }
+ ]
+}

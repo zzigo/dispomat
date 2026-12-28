@@ -1,0 +1,95 @@
+{
+ "version": "dispomat/0",
+ "folders": {
+  "00-orq": {
+   "code": "00",
+   "key": "orq",
+   "instrument": "all",
+   "abrev": "orq",
+   "family": "all",
+   "names": {
+    "es": "todos",
+    "nb": "alle",
+    "de": "alle"
+   }
+  }
+ },
+ "techniques": [
+  {
+   "id": "00-orq/0hairpin",
+   "key": "0hairpin",
+   "alias": [
+    "niente"
+   ],
+   "name": "hairpin from or to nothing",
+   "axis": "dynamics",
+   "sign": "native",
+   "sco": "o<",
+   "common": false,
+   "symbols": [
+    {
+     "file": "0hairpin.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 14\" data-anchor-x=\"0\" data-anchor-y=\"7\"><g fill=\"none\" stroke=\"#000\" stroke-width=\"0.9\"><circle cx=\"2.6\" cy=\"7\" r=\"2\"/><path d=\"M29 2.5L4.6 7L29 11.5\"/><path d=\"M35 2.5L59.4 7L35 11.5\"/><circle cx=\"61.4\" cy=\"7\" r=\"2\"/></g></svg>"
+    }
+   ],
+   "text": {
+    "en": "Begin from silence, or fade until nothing is heard, where the hairpin has a small circle.",
+    "es": "Empezar desde el silencio, o disminuir hasta que no se oiga nada, donde el regulador tiene un círculo pequeño.",
+    "nb": "Begynn fra stillhet, eller ton ut til ingenting høres, der kilen har en liten sirkel.",
+    "de": "Aus der Stille beginnen oder verklingen lassen, bis nichts mehr zu hören ist, wo die Gabel einen kleinen Kreis hat."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ],
+   "example": "vn[n5 c d]:n4 o<mf"
+  },
+  {
+   "id": "00-orq/resultant",
+   "key": "resultant",
+   "name": "resultant tone",
+   "order": 5,
+   "axis": "sound",
+   "sign": "native",
+   "sco": "resultant",
+   "common": false,
+   "text": {
+    "en": "Resultant tone: nobody plays it, it comes from the sounds that meet (feedback, multiphonics, combination tones).",
+    "es": "Tono resultante: nadie lo toca, surge de los sonidos que se encuentran (feedback, multifónicos, tonos de combinación).",
+    "nb": "Resultanttone: ingen spiller den, den oppstår av klangene som møtes (feedback, multifonics, kombinasjonstoner).",
+    "de": "Resultierender Ton: Niemand spielt ihn, er entsteht aus den Klängen, die sich treffen (Feedback, Multiphonics, Kombinationstöne)."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@tu tuba.slide4\n§ 3\nel 0.2-2.8 haze",
+   "source": "Incursion (2021-23); Adler-McKean 2020 p. 92"
+  },
+  {
+   "id": "00-orq/travel",
+   "key": "travel",
+   "name": "gradual change",
+   "axis": "any",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "travel.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 100\" data-anchor-x=\"0\" data-anchor-y=\"50\"><path d=\"M10 50H262\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M290 50L254 34V66Z\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "text": {
+    "en": "Pass gradually from the first state to the second, along the arrow.",
+    "es": "Pasar gradualmente del primer estado al segundo, a lo largo de la flecha.",
+    "nb": "Gå gradvis fra den første tilstanden til den andre, langs pilen.",
+    "de": "Allmählich vom ersten zum zweiten Zustand übergehen, entlang des Pfeils."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ]
+  }
+ ]
+}

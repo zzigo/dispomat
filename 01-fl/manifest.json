@@ -1,0 +1,122 @@
+{
+ "version": "dispomat/0",
+ "folders": {
+  "01-fl": {
+   "code": "01",
+   "key": "fl",
+   "instrument": "flute",
+   "abrev": "fl",
+   "family": "wood",
+   "sco": "fl",
+   "inherits": "00-wood",
+   "names": {
+    "es": "flauta",
+    "nb": "fløyte",
+    "de": "Flöte"
+   },
+   "variants": [
+    {
+     "code": "01",
+     "key": "bfl",
+     "instrument": "bass flute",
+     "abrev": "bfl",
+     "family": "wood",
+     "inherits": "01-fl",
+     "names": {}
+    }
+   ]
+  }
+ },
+ "techniques": [
+  {
+   "id": "01-fl/air",
+   "key": "air",
+   "name": "air attack",
+   "axis": "sound",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "air.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><rect x=\"25\" y=\"25\" width=\"50\" height=\"50\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "text": {
+    "en": "Attack with air only, without a pitched tone.",
+    "es": "Ataque solo con aire, sin altura definida.",
+    "nb": "Ansats med bare luft, uten bestemt tonehøyde.",
+    "de": "Ansatz nur mit Luft, ohne bestimmte Tonhöhe."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "01-fl/bisb",
+   "key": "bisb",
+   "name": "bisbigliando",
+   "term": "bisbigliando",
+   "axis": "fingers",
+   "sign": "glyph",
+   "print": "bisb.",
+   "common": false,
+   "symbols": [
+    {
+     "file": "bisb.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 100\" data-anchor-x=\"0\" data-anchor-y=\"50\"><path d=\"M10 50q12-24 24 0t24 0 24 0 24 0 24 0 24 0 24 0 24 0 24 0 24 0 24 0\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/></svg>"
+    }
+   ],
+   "text": {
+    "en": "Alternate fingerings of the same pitch, for as long as the wavy line lasts.",
+    "es": "Alternar digitaciones de la misma altura mientras dure la línea ondulada.",
+    "nb": "Veksle mellom ulike grep for samme tone så lenge bølgelinjen varer.",
+    "de": "Zwischen Griffen desselben Tons wechseln, solange die Wellenlinie dauert."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "01-fl/bisel",
+   "key": "bisel",
+   "alias": [
+    "mouthpiece"
+   ],
+   "name": "embouchure hole",
+   "axis": "embouchure",
+   "sign": "glyph",
+   "states": [
+    "open",
+    "half",
+    "closed"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "bisel-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/></svg>"
+    },
+    {
+     "file": "bisel-half.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 18A32 32 0 0 1 50 82Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "bisel-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"35\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "text": {
+    "en": "How much of the embouchure hole the lips cover: open, half covered, fully closed.",
+    "es": "Cuánto cubren los labios el bisel: abierto, semicubierto, totalmente cerrado.",
+    "nb": "Hvor mye leppene dekker munnhullet: åpent, halvt dekket, helt lukket.",
+    "de": "Wie weit die Lippen das Mundloch bedecken: offen, halb gedeckt, ganz geschlossen."
+   },
+   "draft": [
+    "nb",
+    "de"
+   ]
+  }
+ ]
+}

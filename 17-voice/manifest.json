@@ -1,0 +1,596 @@
+{
+ "version": "dispomat/0",
+ "folders": {
+  "17-voice": {
+   "code": "17",
+   "key": "voice",
+   "instrument": "voice",
+   "abrev": "vox",
+   "family": "voice",
+   "sco": [
+    "vox",
+    "voc",
+    "sing",
+    "sop",
+    "mez",
+    "alt",
+    "ten",
+    "bar",
+    "bas",
+    "nar"
+   ],
+   "inherits": "00-orq",
+   "names": {
+    "es": "voz",
+    "nb": "stemme",
+    "de": "Stimme"
+   }
+  }
+ },
+ "techniques": [
+  {
+   "id": "17-voice/air",
+   "key": "air",
+   "name": "air",
+   "order": 1,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": [
+    "air",
+    "head.squareWhite"
+   ],
+   "common": false,
+   "text": {
+    "en": "Whispered voice.",
+    "es": "Voz susurrada.",
+    "nb": "Hvisket stemme.",
+    "de": "Geflüsterte Stimme."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.air]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/continuous",
+   "key": "continuous",
+   "name": "continuous consonants",
+   "order": 43,
+   "axis": "consonants",
+   "sign": "native",
+   "sco": "head.x",
+   "common": false,
+   "text": {
+    "en": "s, z, d, n, l, v, f, j, h, g, r: every phonetic action that makes a continuous sound.",
+    "es": "s, z, d, n, l, v, f, j, h, g, r: todas las acciones fonéticas que generan sonidos continuos.",
+    "nb": "s, z, d, n, l, v, f, j, h, g, r: alle fonetiske handlinger som gir vedvarende lyd.",
+    "de": "s, z, d, n, l, v, f, j, h, g, r: alle phonetischen Aktionen, die einen anhaltenden Klang erzeugen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b{<x>}]'.2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/cut",
+   "key": "cut",
+   "name": "cut air",
+   "order": 24,
+   "axis": "vibrato",
+   "sign": "native",
+   "sco": "cut",
+   "common": false,
+   "text": {
+    "en": "Tremolo or pulse of air, very cut.",
+    "es": "Trémolo o pulso de aire, muy cortado.",
+    "nb": "Tremolo eller luftpuls, svært oppkuttet.",
+    "de": "Tremolo oder Luftimpulse, stark abgehackt."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.cut]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/fry",
+   "key": "fry",
+   "name": "fry",
+   "order": 8,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": [
+    "fry",
+    "head.triDown"
+   ],
+   "common": false,
+   "text": {
+    "en": "Laryngeal diphonic singing (fry), without pitch, at the back of the vocal tract.",
+    "es": "Canto difónico laríngeo (fry) sin altura, atrás del tracto vocal.",
+    "nb": "Laryngeal difonisk sang (fry) uten tonehøyde, bakerst i stemmekanalen.",
+    "de": "Laryngealer diphoner Gesang (Fry) ohne Tonhöhe, hinten im Vokaltrakt."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.fry]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/growl",
+   "key": "growl",
+   "name": "growl",
+   "order": 10,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": "growl",
+   "common": false,
+   "text": {
+    "en": "Very compressed fry, almost a growl, without much air.",
+    "es": "Fry muy comprimido, casi gruñido, sin mucho aire.",
+    "nb": "Svært komprimert fry, nesten knurring, uten mye luft.",
+    "de": "Stark komprimiertes Fry, fast ein Knurren, mit wenig Luft."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.growl]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/half",
+   "key": "half",
+   "name": "half whispered",
+   "order": 2,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": [
+    "half",
+    "head.squareHalf"
+   ],
+   "common": false,
+   "text": {
+    "en": "50% whispered, 50% spoken.",
+    "es": "50% susurro, 50% hablado.",
+    "nb": "50 % hvisket, 50 % talt.",
+    "de": "50 % geflüstert, 50 % gesprochen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.half]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/hum",
+   "key": "hum",
+   "name": "bocca chiusa",
+   "order": 5,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": "hum",
+   "common": false,
+   "text": {
+    "en": "Bocca chiusa, inner singing, mezza voce.",
+    "es": "Bocca chiusa, canto interior, mezza voce.",
+    "nb": "Bocca chiusa, indre sang, mezza voce.",
+    "de": "Bocca chiusa, inneres Singen, mezza voce."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.hum]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/in",
+   "key": "in",
+   "name": "inhaled",
+   "order": 12,
+   "axis": "breath",
+   "sign": "native",
+   "sco": "in",
+   "common": false,
+   "text": {
+    "en": "Every event under the bracket is inhaled.",
+    "es": "Todos los eventos son inspirados dentro del corchete.",
+    "nb": "Alt under klammen utføres på innpust.",
+    "de": "Alles unter der Klammer wird einatmend ausgeführt."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.in]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/multi",
+   "key": "multi",
+   "name": "multiphonic",
+   "order": 9,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": "multi",
+   "common": false,
+   "text": {
+    "en": "Pitched diphonic singing, multiphonic.",
+    "es": "Canto difónico entonado, multifónico.",
+    "nb": "Difonisk sang med tonehøyde, multifonisk.",
+    "de": "Diphoner Gesang mit Tonhöhe, mehrstimmig."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.multi]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/nasal",
+   "key": "nasal",
+   "name": "nasal",
+   "order": 6,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": "nasal",
+   "common": false,
+   "text": {
+    "en": "Extremely nasal.",
+    "es": "Nasal extremo.",
+    "nb": "Ekstremt nasalt.",
+    "de": "Extrem nasal."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.nasal]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/plosive-p",
+   "key": "plosive-p",
+   "name": "dry p",
+   "order": 40,
+   "axis": "consonants",
+   "sign": "native",
+   "sco": "head.dot",
+   "common": false,
+   "text": {
+    "en": "‘p’, very dry and compressed, close to the microphone.",
+    "es": "‘p’ muy seca y comprimida, cercana al micrófono.",
+    "nb": "«p», svært tørr og komprimert, tett ved mikrofonen.",
+    "de": "„p“, sehr trocken und komprimiert, nah am Mikrofon."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b{<dot>}]'.2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/plosive-tk",
+   "key": "plosive-tk",
+   "name": "t and k",
+   "order": 41,
+   "axis": "consonants",
+   "sign": "native",
+   "sco": "head.tri",
+   "common": false,
+   "text": {
+    "en": "Plosive t and k, with a great deal of articulation and a stroke of the palate.",
+    "es": "t y k plosivas, con muchísima articulación y golpe de paladar.",
+    "nb": "Plosive t og k, med svært mye artikulasjon og slag mot ganen.",
+    "de": "Plosive t und k, mit sehr viel Artikulation und Gaumenschlag."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b{<tri>}]'.2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/press",
+   "key": "press",
+   "name": "intensity",
+   "order": 15,
+   "axis": "intensity",
+   "sign": "native",
+   "sco": "press",
+   "common": false,
+   "text": {
+    "en": "The thickness of a line is its intensity: the thicker, the more air, voice, compression (red) or fry (violet).",
+    "es": "El grosor de la línea es intensidad: cuanto más gruesa, más aire, voz, compresión (roja) o fry (violeta).",
+    "nb": "Tykkelsen på linjen er intensitet: jo tykkere, desto mer luft, stemme, kompresjon (rød) eller fry (fiolett).",
+    "de": "Die Stärke der Linie ist ihre Intensität: je dicker, desto mehr Luft, Stimme, Kompression (rot) oder Fry (violett)."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing{v1>9}]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/sing",
+   "key": "sing",
+   "name": "sung",
+   "order": 4,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": "sing",
+   "common": false,
+   "text": {
+    "en": "Sung.",
+    "es": "Cantado.",
+    "nb": "Sunget.",
+    "de": "Gesungen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/stop",
+   "key": "stop",
+   "name": "glottal vibrato",
+   "order": 25,
+   "axis": "vibrato",
+   "sign": "native",
+   "sco": "stop",
+   "common": false,
+   "text": {
+    "en": "Glottal vibrato: interrupt the sound with the epiglottis, more marked with the mouth open.",
+    "es": "Vibrato glotal: interrumpir el sonido con la epiglotis, más marcadamente con posición de boca abierta.",
+    "nb": "Glottal vibrato: avbryt lyden med strupelokket, tydeligere med åpen munn.",
+    "de": "Glottales Vibrato: den Klang mit dem Kehldeckel unterbrechen, deutlicher bei offenem Mund."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.stop]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/swallow",
+   "key": "swallow",
+   "name": "swallow",
+   "order": 42,
+   "axis": "consonants",
+   "sign": "native",
+   "sco": "head.box",
+   "common": false,
+   "text": {
+    "en": "Swallow: a laryngeal-glottal stroke.",
+    "es": "Tragar: golpe laríngeo-glotal.",
+    "nb": "Svelg: et laryngealt-glottalt slag.",
+    "de": "Schlucken: ein laryngeal-glottaler Schlag."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b{<box>}]'.2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/talk",
+   "key": "talk",
+   "name": "spoken",
+   "order": 3,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": [
+    "talk",
+    "head.square"
+   ],
+   "common": false,
+   "text": {
+    "en": "Spoken.",
+    "es": "Hablado.",
+    "nb": "Talt.",
+    "de": "Gesprochen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.talk]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/tongue",
+   "key": "tongue",
+   "name": "position of the tongue",
+   "order": 30,
+   "axis": "tongue",
+   "sign": "native",
+   "sco": "tongue",
+   "common": false,
+   "text": {
+    "en": "Position of the tongue: the height is relative, not tempered, and follows the vertical position.",
+    "es": "Implica posición de la lengua: altura relativa no temperada según posición vertical.",
+    "nb": "Tungens plassering: høyden er relativ, ikke temperert, og følger den vertikale posisjonen.",
+    "de": "Position der Zunge: relative, nicht temperierte Höhe nach der vertikalen Position."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing{ʒ}]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/vent",
+   "key": "vent",
+   "name": "ventricular",
+   "order": 7,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": "vent",
+   "common": false,
+   "text": {
+    "en": "Ventricular, stressed.",
+    "es": "Ventricular, estresada.",
+    "nb": "Ventrikulær, anspent.",
+    "de": "Ventrikulär, angespannt."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.vent]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/vib1",
+   "key": "vib1",
+   "name": "vibrato",
+   "order": 20,
+   "axis": "vibrato",
+   "sign": "native",
+   "sco": "vib1",
+   "common": false,
+   "text": {
+    "en": "Vibrato of a quarter tone, about one wave in a beat.",
+    "es": "Vibrato de un cuarto de tono, una onda por pulso, aproximadamente.",
+    "nb": "Vibrato på en kvart tone, omtrent én bølge per slag.",
+    "de": "Vibrato von einem Viertelton, etwa eine Welle pro Schlag."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.vib1]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/vib2",
+   "key": "vib2",
+   "name": "vibrato",
+   "order": 21,
+   "axis": "vibrato",
+   "sign": "native",
+   "sco": "vib2",
+   "common": false,
+   "text": {
+    "en": "Vibrato of a third of a tone, about two waves in a beat.",
+    "es": "Vibrato de un tercio de tono, dos ondas por pulso, aproximadamente.",
+    "nb": "Vibrato på en tredjedels tone, omtrent to bølger per slag.",
+    "de": "Vibrato von einem Drittelton, etwa zwei Wellen pro Schlag."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.vib2]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/vib3",
+   "key": "vib3",
+   "name": "vibrato",
+   "order": 22,
+   "axis": "vibrato",
+   "sign": "native",
+   "sco": "vib3",
+   "common": false,
+   "text": {
+    "en": "Vibrato of a quarter tone, about three waves in a beat.",
+    "es": "Vibrato de un cuarto de tono, tres ondas por pulso, aproximadamente.",
+    "nb": "Vibrato på en kvart tone, omtrent tre bølger per slag.",
+    "de": "Vibrato von einem Viertelton, etwa drei Wellen pro Schlag."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.vib3]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/vib6",
+   "key": "vib6",
+   "name": "vibrato",
+   "order": 23,
+   "axis": "vibrato",
+   "sign": "native",
+   "sco": "vib6",
+   "common": false,
+   "text": {
+    "en": "Vibrato of a quarter tone, about six waves in a beat.",
+    "es": "Vibrato de un cuarto de tono, seis ondas por pulso, aproximadamente.",
+    "nb": "Vibrato på en kvart tone, omtrent seks bølger per slag.",
+    "de": "Vibrato von einem Viertelton, etwa sechs Wellen pro Schlag."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.vib6]'2",
+   "source": "Jacquard (2017)"
+  },
+  {
+   "id": "17-voice/whistle",
+   "key": "whistle",
+   "name": "whistle",
+   "order": 11,
+   "axis": "phonation",
+   "sign": "native",
+   "sco": "whistle",
+   "common": false,
+   "text": {
+    "en": "Whistle.",
+    "es": "Silbido.",
+    "nb": "Plystring.",
+    "de": "Pfeifen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ],
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.whistle]'2",
+   "source": "Jacquard (2017)"
+  }
+ ]
+}
