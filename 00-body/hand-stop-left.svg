@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" data-anchor-x="50" data-anchor-y="91">
+  <path d="M53.12 61.13 L57.46 49.93 L60.39 41.26 L62.38 34.49 A2.32 2.32 0 0 0 58.04 32.85 L55.11 39.2 L51.26 47.25 L45.78 57.83 A4.02 4.02 0 0 0 53.12 61.13 Z" fill="#f4f2ee" stroke="#000" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="52.75" y1="47.89" x2="55.97" y2="49.29" stroke="#000" stroke-width="0.65" stroke-dasharray="1.8 1.3" stroke-linecap="round" opacity="0.75"/>
+  <line x1="56.38" y1="39.69" x2="59.12" y2="40.77" stroke="#000" stroke-width="0.65" stroke-dasharray="1.8 1.3" stroke-linecap="round" opacity="0.75"/>
+  <path d="M60.62 36.68 L61.18 34.03 A1.15 1.15 0 0 0 59.24 33.31 L57.92 35.66 Q59.27 36.17 60.62 36.68 Z" fill="#fff" stroke="#000" stroke-width="0.75" stroke-linejoin="round"/>
+  <path d="M49.06 40.18 L48.28 29.31 L47.44 21.66 L46.76 15.28 A1.9 1.9 0 0 0 42.96 15.44 L42.82 21.86 L42.62 29.55 L42.76 40.44 A3.15 3.15 0 0 0 49.06 40.18 Z" fill="#f4f2ee" stroke="#000" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="43.98" y1="29.49" x2="46.92" y2="29.37" stroke="#000" stroke-width="0.65" stroke-dasharray="1.8 1.3" stroke-linecap="round" opacity="0.75"/>
+  <line x1="43.93" y1="21.81" x2="46.33" y2="21.71" stroke="#000" stroke-width="0.65" stroke-dasharray="1.8 1.3" stroke-linecap="round" opacity="0.75"/>
+  <path d="M46.13 17.49 L45.71 15.32 A0.94 0.94 0 0 0 44.01 15.4 L43.78 17.59 Q44.95 17.54 46.13 17.49 Z" fill="#fff" stroke="#000" stroke-width="0.75" stroke-linejoin="round"/>
+  <path d="M41.58 87.14 L41.67 69.44 L40.81 44.57 L43.48 39.04 L46.18 40.21 L49.09 55.52 L47.27 69.2 L46.46 86.29 Z" fill="#f4f2ee" stroke="#000" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M49.09 55.52 Q45.84 52.38 47.27 69.2" fill="none" stroke="#000" stroke-width="0.65" stroke-dasharray="2.2 1.6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M42.15 45.81 Q45.84 50.38 47.64 47.87" fill="none" stroke="#000" stroke-width="0.6" stroke-dasharray="2 1.6" stroke-linecap="round" opacity="0.55"/>
+  <path d="M47.63 38.85 L46.68 26.67 L45.76 18.34 L44.97 11.31 A1.98 1.98 0 0 0 41.01 11.51 L40.94 18.6 L40.9 26.97 L41.21 39.19 A3.22 3.22 0 0 0 47.63 38.85 Z" fill="#f4f2ee" stroke="#000" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="42.29" y1="26.9" x2="45.29" y2="26.74" stroke="#000" stroke-width="0.65" stroke-dasharray="1.8 1.3" stroke-linecap="round" opacity="0.75"/>
+  <line x1="42.1" y1="18.54" x2="44.6" y2="18.4" stroke="#000" stroke-width="0.65" stroke-dasharray="1.8 1.3" stroke-linecap="round" opacity="0.75"/>
+  <path d="M44.33 13.62 L43.87 11.37 A0.98 0.98 0 0 0 42.11 11.45 L41.88 13.74 Q43.11 13.68 44.33 13.62 Z" fill="#fff" stroke="#000" stroke-width="0.75" stroke-linejoin="round"/>
+  <path d="M45.94 40.43 L44.92 29.53 L43.94 21.87 L43.12 15.47 A1.85 1.85 0 0 0 39.44 15.71 L39.44 22.15 L39.46 29.89 L39.84 40.83 A3.06 3.06 0 0 0 45.94 40.43 Z" fill="#f4f2ee" stroke="#000" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="40.77" y1="29.8" x2="43.61" y2="29.62" stroke="#000" stroke-width="0.65" stroke-dasharray="1.8 1.3" stroke-linecap="round" opacity="0.75"/>
+  <line x1="40.52" y1="22.09" x2="42.86" y2="21.93" stroke="#000" stroke-width="0.65" stroke-dasharray="1.8 1.3" stroke-linecap="round" opacity="0.75"/>
+  <path d="M42.56 17.64 L42.1 15.54 A0.92 0.92 0 0 0 40.46 15.64 L40.27 17.78 Q41.42 17.71 42.56 17.64 Z" fill="#fff" stroke="#000" stroke-width="0.75" stroke-linejoin="round"/>
+  <path d="M43.86 43.6 L42.87 34.97 L42.06 28.58 L41.34 23.15 A1.8 1.8 0 0 0 37.76 23.43 L37.88 28.9 L38.05 35.35 L38.4 44.02 A2.73 2.73 0 0 0 43.86 43.6 Z" fill="#f4f2ee" stroke="#000" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="39.21" y1="35.26" x2="41.71" y2="35.06" stroke="#000" stroke-width="0.65" stroke-dasharray="1.8 1.3" stroke-linecap="round" opacity="0.75"/>
+  <line x1="38.89" y1="28.82" x2="41.05" y2="28.66" stroke="#000" stroke-width="0.65" stroke-dasharray="1.8 1.3" stroke-linecap="round" opacity="0.75"/>
+  <path d="M40.82 25.27 L40.35 23.23 A0.89 0.89 0 0 0 38.75 23.35 L38.6 25.44 Q39.71 25.35 40.82 25.27 Z" fill="#fff" stroke="#000" stroke-width="0.75" stroke-linejoin="round"/>
+</svg>

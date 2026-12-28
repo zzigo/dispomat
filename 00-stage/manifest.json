@@ -1,0 +1,770 @@
+{
+ "version": "dispomat/0",
+ "folders": {
+  "00-stage": {
+   "code": "00",
+   "key": "stage",
+   "instrument": "stage",
+   "abrev": "stg",
+   "family": "stage",
+   "inherits": "00-orq",
+   "names": {
+    "es": "escenario",
+    "nb": "scene",
+    "de": "Bühne"
+   }
+  }
+ },
+ "techniques": [
+  {
+   "id": "00-stage/cb",
+   "key": "cb",
+   "name": "double bass",
+   "order": 12,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "cb.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <path d=\"M20 50 Q50 34 80 50 L74 66 Q50 72 26 66 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"52\" r=\"13.5\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M32 34 Q44 6 58 28 Q52 44 40 46 Q32 42 32 34 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.4\"/>\n  <line x1=\"20\" y1=\"22\" x2=\"74\" y2=\"30\" stroke=\"#000\" stroke-width=\"2.8\" stroke-linecap=\"round\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Double bass player, standing or high stool (top plan).",
+    "es": "Contrabajista (planta cenital).",
+    "nb": "Kontrabassist (plan).",
+    "de": "Kontrabassist (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/cl",
+   "key": "cl",
+   "name": "clarinet",
+   "order": 22,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "cl.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"26\" y=\"54\" width=\"48\" height=\"32\" rx=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M22 52 Q50 36 78 52 L74 68 Q50 74 26 68 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"54\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <line x1=\"50\" y1=\"40\" x2=\"50\" y2=\"12\" stroke=\"#000\" stroke-width=\"4.5\" stroke-linecap=\"round\"/>\n  <polygon points=\"44,14 56,14 53,9 47,9\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.5\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Clarinettist (top plan).",
+    "es": "Clarinetista (planta cenital).",
+    "nb": "Klarinettist (plan).",
+    "de": "Klarinettist (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/conductor",
+   "key": "conductor",
+   "name": "conductor",
+   "order": 1,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "conductor.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"14\" y=\"16\" width=\"72\" height=\"70\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/>\n  <line x1=\"28\" y1=\"24\" x2=\"72\" y2=\"24\" stroke=\"#000\" stroke-width=\"4.5\" stroke-linecap=\"round\"/>\n  <path d=\"M20 50 Q50 34 80 50 L74 66 Q50 72 26 66 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"52\" r=\"13.5\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <line x1=\"66\" y1=\"42\" x2=\"84\" y2=\"24\" stroke=\"#000\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Conductor on podium, facing the ensemble.",
+    "es": "Director en tarima, de frente al orgánico.",
+    "nb": "Dirigent på podium, vendt mot ensemblet.",
+    "de": "Dirigent auf dem Podium, dem Ensemble zugewandt."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/crfr",
+   "key": "crfr",
+   "name": "french horn",
+   "order": 30,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "crfr.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"26\" y=\"54\" width=\"48\" height=\"32\" rx=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M22 52 Q50 36 78 52 L74 68 Q50 74 26 68 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"54\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <circle cx=\"64\" cy=\"36\" r=\"11\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.2\"/>\n  <polygon points=\"72,42 86,52 78,58\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Horn player, bell angled back-right (top plan).",
+    "es": "Cornista, campana hacia atrás-derecha (planta cenital).",
+    "nb": "Hornist, sjallstykke mot høyre bak (plan).",
+    "de": "Hornist, Schalltrichter nach rechts hinten (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/drumset",
+   "key": "drumset",
+   "name": "drum kit",
+   "order": 52,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "drumset.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"38\" y=\"16\" width=\"24\" height=\"22\" rx=\"4\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.2\"/>\n  <circle cx=\"24\" cy=\"36\" r=\"12\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/>\n  <circle cx=\"76\" cy=\"38\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/>\n  <circle cx=\"34\" cy=\"54\" r=\"10\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/>\n  <circle cx=\"72\" cy=\"60\" r=\"11\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/>\n  <circle cx=\"52\" cy=\"72\" r=\"10\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Drum kit (top plan).",
+    "es": "Batería (planta cenital).",
+    "nb": "Trommesett (plan).",
+    "de": "Schlagzeug (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/el",
+   "key": "el",
+   "name": "electronics desk",
+   "order": 62,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "el.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"10\" y=\"20\" width=\"80\" height=\"40\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.8\"/>\n  <rect x=\"20\" y=\"28\" width=\"26\" height=\"16\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/>\n  <line x1=\"56\" y1=\"28\" x2=\"56\" y2=\"50\" stroke=\"#000\" stroke-width=\"3\"/>\n  <line x1=\"66\" y1=\"28\" x2=\"66\" y2=\"50\" stroke=\"#000\" stroke-width=\"3\"/>\n  <line x1=\"76\" y1=\"28\" x2=\"76\" y2=\"50\" stroke=\"#000\" stroke-width=\"3\"/>\n  <circle cx=\"50\" cy=\"76\" r=\"10\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.2\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Live electronics desk / mixing console (top plan).",
+    "es": "Mesa de electrónica en vivo / consola (planta cenital).",
+    "nb": "Elektronikkbord / miksepult (plan).",
+    "de": "Elektronik-Tisch / Mischpult (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/fg",
+   "key": "fg",
+   "name": "bassoon",
+   "order": 23,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "fg.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"26\" y=\"54\" width=\"48\" height=\"32\" rx=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M22 52 Q50 36 78 52 L74 68 Q50 74 26 68 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"54\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <line x1=\"56\" y1=\"44\" x2=\"40\" y2=\"10\" stroke=\"#000\" stroke-width=\"5.5\" stroke-linecap=\"round\"/>\n  <circle cx=\"40\" cy=\"10\" r=\"4\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.5\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Bassoonist (top plan).",
+    "es": "Fagotista (planta cenital).",
+    "nb": "Fagottist (plan).",
+    "de": "Fagottist (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/fl",
+   "key": "fl",
+   "name": "flute",
+   "order": 20,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "fl.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"26\" y=\"54\" width=\"48\" height=\"32\" rx=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M22 52 Q50 36 78 52 L74 68 Q50 74 26 68 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"54\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <line x1=\"42\" y1=\"36\" x2=\"88\" y2=\"32\" stroke=\"#000\" stroke-width=\"4.5\" stroke-linecap=\"round\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Flutist, instrument transverse to the right (top plan).",
+    "es": "Flautista, instrumento transversal hacia la derecha (planta cenital).",
+    "nb": "Fløytist, tverrfløyte mot høyre (plan).",
+    "de": "Flötist, Querflöte nach rechts (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/harp",
+   "key": "harp",
+   "name": "concert harp",
+   "order": 13,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "harp.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"26\" y=\"54\" width=\"48\" height=\"32\" rx=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M22 52 Q50 36 78 52 L74 68 Q50 74 26 68 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"54\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M44 46 L52 10 L62 12 L54 48 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.4\" stroke-linejoin=\"round\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Concert harp and harpist (top plan).",
+    "es": "Arpa de concierto y arpista (planta cenital).",
+    "nb": "Konsertharpe og harpist (plan).",
+    "de": "Konzertharfe und Harfenist (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/kb",
+   "key": "kb",
+   "name": "keyboard",
+   "order": 41,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "kb.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"12\" y=\"22\" width=\"76\" height=\"22\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <rect x=\"16\" y=\"34\" width=\"68\" height=\"6\" fill=\"#000\"/>\n  <rect x=\"26\" y=\"54\" width=\"48\" height=\"32\" rx=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M22 52 Q50 36 78 52 L74 68 Q50 74 26 68 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"54\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Keyboard or synthesizer on stand (top plan).",
+    "es": "Teclado o sintetizador sobre pie (planta cenital).",
+    "nb": "Keyboard på stativ (plan).",
+    "de": "Keyboard auf Ständer (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/mic",
+   "key": "mic",
+   "name": "microphone stand",
+   "order": 61,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "mic.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <circle cx=\"50\" cy=\"66\" r=\"12\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <line x1=\"50\" y1=\"66\" x2=\"50\" y2=\"24\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n  <circle cx=\"50\" cy=\"20\" r=\"6\" fill=\"#000\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Microphone on boom stand (top plan).",
+    "es": "Micrófono en pie jirafa (planta cenital).",
+    "nb": "Mikrofon på stativ (plan).",
+    "de": "Mikrofon auf Stativ (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/ob",
+   "key": "ob",
+   "name": "oboe",
+   "order": 21,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "ob.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"26\" y=\"54\" width=\"48\" height=\"32\" rx=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M22 52 Q50 36 78 52 L74 68 Q50 74 26 68 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"54\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <line x1=\"50\" y1=\"40\" x2=\"50\" y2=\"14\" stroke=\"#000\" stroke-width=\"4.2\" stroke-linecap=\"round\"/>\n  <polygon points=\"46,16 54,16 52,11 48,11\" fill=\"#000\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Oboist (top plan).",
+    "es": "Oboísta (planta cenital).",
+    "nb": "Oboist (plan).",
+    "de": "Oboist (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/perc",
+   "key": "perc",
+   "name": "percussion setup",
+   "order": 51,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "perc.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"12\" y=\"14\" width=\"76\" height=\"26\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <line x1=\"28\" y1=\"14\" x2=\"28\" y2=\"40\" stroke=\"#000\" stroke-width=\"2\"/>\n  <line x1=\"44\" y1=\"14\" x2=\"44\" y2=\"40\" stroke=\"#000\" stroke-width=\"2\"/>\n  <line x1=\"60\" y1=\"14\" x2=\"60\" y2=\"40\" stroke=\"#000\" stroke-width=\"2\"/>\n  <line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"40\" stroke=\"#000\" stroke-width=\"2\"/>\n  <path d=\"M20 50 Q50 34 80 50 L74 66 Q50 72 26 66 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"52\" r=\"13.5\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Percussionist with trap table / mallet instrument (top plan).",
+    "es": "Percusionista con mesa / láminas (planta cenital).",
+    "nb": "Slagverker med bord / stavspill (plan).",
+    "de": "Schlagzeuger mit Tisch / Stabspiel (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/pno",
+   "key": "pno",
+   "name": "grand piano",
+   "order": 40,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "pno.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <path d=\"M14 70 L14 26 Q14 10 32 10 L58 10 Q74 10 74 28 Q74 44 86 52 L86 70 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <rect x=\"20\" y=\"64\" width=\"60\" height=\"8\" fill=\"#000\"/>\n  <rect x=\"34\" y=\"78\" width=\"32\" height=\"12\" rx=\"3\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Concert grand piano and pianist (top plan).",
+    "es": "Piano de cola y pianista (planta cenital).",
+    "nb": "Flygel og pianist (plan).",
+    "de": "Konzertflügel und Pianist (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/seated",
+   "key": "seated",
+   "name": "seated musician",
+   "order": 2,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "seated.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"26\" y=\"54\" width=\"48\" height=\"32\" rx=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M22 52 Q50 36 78 52 L74 68 Q50 74 26 68 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"54\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Seated performer (top plan).",
+    "es": "Intérprete sentado (planta cenital).",
+    "nb": "Sittende utøver (plan).",
+    "de": "Sitzender Musiker (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/spk",
+   "key": "spk",
+   "name": "loudspeaker / monitor",
+   "order": 60,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "spk.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <polygon points=\"22,30 78,30 68,74 32,74\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n  <line x1=\"22\" y1=\"30\" x2=\"78\" y2=\"30\" stroke=\"#000\" stroke-width=\"7\"/>\n  <polyline points=\"42,20 50,10 58,20\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Stage loudspeaker or floor monitor, arrow facing acoustic axis (top plan).",
+    "es": "Parlante o monitor de escenario, frente hacia el eje acústico (planta cenital).",
+    "nb": "Høyttaler eller scenemonitor (plan).",
+    "de": "Lautsprecher oder Bühnenmonitor (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/stand",
+   "key": "stand",
+   "name": "music stand",
+   "order": 4,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "stand.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"18\" y=\"36\" width=\"64\" height=\"18\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"4\"/>\n  <line x1=\"50\" y1=\"54\" x2=\"50\" y2=\"70\" stroke=\"#000\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <circle cx=\"50\" cy=\"54\" r=\"4\" fill=\"#000\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Music stand (top plan).",
+    "es": "Atril de partitura (planta cenital).",
+    "nb": "Notestativ (plan).",
+    "de": "Notenpult (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/standing",
+   "key": "standing",
+   "name": "standing musician",
+   "order": 3,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "standing.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <path d=\"M20 50 Q50 34 80 50 L74 66 Q50 72 26 66 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"52\" r=\"13.5\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Standing performer (top plan).",
+    "es": "Intérprete de pie (planta cenital).",
+    "nb": "Stående utøver (plan).",
+    "de": "Stehender Musiker (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/sx",
+   "key": "sx",
+   "name": "saxophone",
+   "order": 24,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "sx.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"26\" y=\"54\" width=\"48\" height=\"32\" rx=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M22 52 Q50 36 78 52 L74 68 Q50 74 26 68 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"54\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M50 40 L54 20 Q56 12 64 16\" fill=\"none\" stroke=\"#000\" stroke-width=\"4.5\" stroke-linecap=\"round\"/>\n  <circle cx=\"65\" cy=\"18\" r=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Saxophonist (top plan).",
+    "es": "Saxofonista (planta cenital).",
+    "nb": "Saksofonist (plan).",
+    "de": "Saxophonist (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/timpani",
+   "key": "timpani",
+   "name": "timpani",
+   "order": 50,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "timpani.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <circle cx=\"20\" cy=\"48\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.2\"/>\n  <circle cx=\"38\" cy=\"24\" r=\"15\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.2\"/>\n  <circle cx=\"64\" cy=\"24\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.2\"/>\n  <circle cx=\"80\" cy=\"48\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.2\"/>\n  <circle cx=\"50\" cy=\"62\" r=\"10\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Set of four orchestral timpani (top plan).",
+    "es": "Juego de cuatro timbales orquestales (planta cenital).",
+    "nb": "Sett med fire pauker (plan).",
+    "de": "Vier Orchesterpauken (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/tp",
+   "key": "tp",
+   "name": "trumpet",
+   "order": 31,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "tp.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"26\" y=\"54\" width=\"48\" height=\"32\" rx=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M22 52 Q50 36 78 52 L74 68 Q50 74 26 68 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"54\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <line x1=\"50\" y1=\"40\" x2=\"50\" y2=\"12\" stroke=\"#000\" stroke-width=\"4\"/>\n  <polygon points=\"42,10 58,10 52,20 48,20\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Trumpet player (top plan).",
+    "es": "Trompetista (planta cenital).",
+    "nb": "Trompetist (plan).",
+    "de": "Trompeter (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/trb",
+   "key": "trb",
+   "name": "trombone",
+   "order": 32,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "trb.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"26\" y=\"54\" width=\"48\" height=\"32\" rx=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M22 52 Q50 36 78 52 L74 68 Q50 74 26 68 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"54\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <line x1=\"54\" y1=\"46\" x2=\"54\" y2=\"6\" stroke=\"#000\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n  <line x1=\"46\" y1=\"44\" x2=\"46\" y2=\"14\" stroke=\"#000\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n  <polygon points=\"38,14 52,14 47,22 43,22\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.6\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Trombonist, slide extending forward (top plan).",
+    "es": "Trombonista, vara extendida hacia adelante (planta cenital).",
+    "nb": "Trombonist, trekk fremover (plan).",
+    "de": "Posaunist, Zug nach vorn (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/tu",
+   "key": "tu",
+   "name": "tuba",
+   "order": 33,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "tu.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"26\" y=\"54\" width=\"48\" height=\"32\" rx=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M22 52 Q50 36 78 52 L74 68 Q50 74 26 68 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"54\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <circle cx=\"44\" cy=\"28\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <circle cx=\"44\" cy=\"28\" r=\"6\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.4\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Tuba player (top plan).",
+    "es": "Tubista (planta cenital).",
+    "nb": "Tubist (plan).",
+    "de": "Tubist (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/vc",
+   "key": "vc",
+   "name": "cello",
+   "order": 11,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "vc.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"26\" y=\"54\" width=\"48\" height=\"32\" rx=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M22 52 Q50 36 78 52 L74 68 Q50 74 26 68 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"54\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M42 36 Q50 12 58 36 Q54 46 50 48 Q46 46 42 36 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.2\"/>\n  <line x1=\"24\" y1=\"26\" x2=\"78\" y2=\"26\" stroke=\"#000\" stroke-width=\"2.6\" stroke-linecap=\"round\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Cellist, seated (top plan).",
+    "es": "Violonchelista, sentado (planta cenital).",
+    "nb": "Cellist, sittende (plan).",
+    "de": "Cellist, sitzend (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-stage/vl",
+   "key": "vl",
+   "name": "violin / viola",
+   "order": 10,
+   "axis": "stage",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "vl.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"26\" y=\"54\" width=\"48\" height=\"32\" rx=\"8\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M22 52 Q50 36 78 52 L74 68 Q50 74 26 68 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"54\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <path d=\"M40 42 L20 14 L27 10 L46 38 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n  <line x1=\"22\" y1=\"30\" x2=\"68\" y2=\"20\" stroke=\"#000\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Violin or viola player, seated (top plan).",
+    "es": "Violín o viola, sentado (planta cenital).",
+    "nb": "Fiolin eller bratsj, sittende (plan).",
+    "de": "Violine oder Viola, sitzend (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  }
+ ]
+}

@@ -62,13 +62,18 @@ Numbers follow the composer's orchestral order. `00-` folders are shared.
 | Folder | Holds | Reads after itself |
 |---|---|---|
 | `00-orq` | what any instrument or voice can do | nothing |
+| `00-body` | the human body as an instrument: neutral figure and general poses (`.pose.json` + flat `.svg`) | `00-orq` |
+| `00-props` | 3D objects played or used by a performer (`.glb` < 1 MB + flat `.svg`), without a performer | `00-orq` |
+| `00-stage` | top-plan stage plot & orchestral layout symbols (`< 1 KB` flat B/W `.svg`, CC BY 4.0) | `00-orq` |
+| `00-lighting` | top-plan stage lighting symbols after USITT RP-2 (`< 1 KB` flat B/W `.svg`, CC BY 4.0) | `00-orq` |
 | `00-wood` `00-brass` `00-strings` | families | `00-orq` |
 | `00-sonova` | sound objects of spectromorphology, by code only | `00-orq` |
 | `00-globals` | sentences true of a whole score | |
 | `01-fl` … `08-trb`, `09-tu`, `12-perc`, `12-drumset`, `14-free-reeds`, `15-pno`, `16-organ`, `17-voice`, `17-choir`, `18-eguit`, `18-guit`, `18-harp`, `19-vl` … `22-cb` | one instrument | its family, then `00-orq` |
 | `30-el` | electronics: what syNo draws from its code, and pedals and processors of amplified instruments | `00-sonova`, `00-orq` |
+| `40-`… | *(reserved)* specific physical/performance practices inheriting `00-body`; create only when a real pose needs one | `00-body` |
 | `previews` | generated pictures | |
-| `tools` | `outline.py` | |
+| `tools` | `outline.py`, `pose.mjs`, `render-poses.mjs`, `render-stage.mjs` | |
 
 Each folder has a note of its own name (`09-tu/09-tu.md`), of `type: instrument` or `family`: `code`, `key`, `instrument` (English name), `es` `nb` `de`, `abrev`, `family`, `sco` (the names SCO gives this instrument: `[tba, tuba]`), `inherits` (one folder). A second note of the same type in the folder is a variant (`01-fl/bfl.md`).
 
@@ -124,6 +129,10 @@ v1 0.3-2.7 half>dot
 | `states` | its values, from least to most: `[open, half, closed]` | each needs a drawing, its own or its parent's |
 | `glyph` | `sonova E010`: a set and a code | for a font whose outlines are not ours to publish |
 | `syno` | `"s220'2d.3"`: the syNo line whose drawing is this sign | only `30-el`; `npm run draw` writes the SVG |
+| `pose` | `zazen.pose.json`: local joint rotations as unit quaternions `[x,y,z,w]`, `root` in metres, Y up, right-handed, VRM humanoid bone names, `version`, optional `view` and `props` | only joints that differ from neutral (or from parent in an instance); needs a flat `<key>.svg` |
+| `model` | `pedal.glb`: 3D prop mesh (metres, Y up, origin at contact point, `< 1 MB`) | needs `source`, redistribution-safe `license` (CC BY 4.0 default), and a flat `<key>.svg`; no Mixamo or scans of identifiable people |
+| `view` | `front`, `side`, `threequarter`, or `top` | documents the fixed camera that produced the flat `<key>.svg` |
+| `mirror` | `true`: mirrors the parent pose across the performer's sagittal plane (`left*` ↔ `right*`) | only on an instance (`of:`); do not store mirrored copies, provide the mirrored `<key>.svg` |
 | `img` | `"[[air.svg]]"` | only for Obsidian's cards; the build ignores it |
 | `sco` | the words SCO writes it with | see below; empty if SCO cannot write it yet |
 | `common` | `true`: every player knows it; `!legendauto` leaves it out | |
@@ -271,6 +280,8 @@ The composer writes Spanish as his own language: when he gives a meaning in Span
 
 **Add an instrument.** Folder, its note, `inherits`, `sco`. Do not fill it with techniques nobody asked for.
 
+**Add a pose.** General poses go in `00-body`; a pose tied to an instrument lives in that instrument's folder as an instance (`of: 00-body/<key>`). Write `<key>.pose.json` with only the joints that differ from `00-body/neutral` (or from the parent in an instance), using VRM humanoid bone names and unit quaternions (`left` and `right` are always the performer's). For a mirrored version, use `of:` + `mirror: true` instead of duplicating joints. Generate the flat B/W `<key>.svg` from a fixed camera (`node tools/render-poses.mjs`), record `view:` in the note, leave texts in `draft` unless confirmed by the composer, and run `npm run build && npm test`.
+
 **Review a language.** List with `grep -l "draft:.*nb" */*.md`. Prepare the texts for a native reader as a table (key, en, nb). After the reader answers, apply the corrections and take the language out of `draft` in those notes only.
 
 **Give SCO a sign it cannot write yet.** Write the note with the drawing and an empty `sco`. The syntax is the work of syno-web, with its own rules (`AGENTS.md` there); when it exists, fill `sco`, replace the drawing by an `example`, and delete the SVG if no instance uses it.
@@ -327,6 +338,10 @@ When he answers, write the answer into the note (and here, if it is a rule), so 
 
 Counts change; ask the build. Decisions, newest first:
 
+- 2026-12-28. The thickness of a line is its loudness (`00-orq/envelope`): confirmed by the composer. Every score prints the commit of this vault it was drawn with, so a push has a name on paper.
+- 2026-12-28. `00-body/hands-rig.glb` (FPS Arms Pack) stays on the composer's computer: its licence forbids selling it, and CC BY would allow it. Git ignores it, its note is in `_local/`, and the Poser draws its own hand where the file is missing. A rigged hand of our own, or one in CC0 or CC BY, can take its place.
+- 2026-12-28. Sonova outlines stay on glip, from its own file; here only codes.
+- 2026-12-28. Body and props enter the vault: `00-body` (`.pose.json` in VRM humanoid bone names, unit quaternions, `mirror: true` instances) and `00-props` (`.glb` < 1 MB), each with a flat B/W `.svg` for scores; `tools/pose.mjs` and `tools/render-poses.mjs` added.
 - 2026-12-28. The vault is the only official collection; glip's Glyphs section reads it. Instances (`of:`) instead of copies. Electronics, Sonova (codes), Glyph3 and the datasets of multiphonics come in. The composer leaves the editing to agents.
 - 2026-12-28. Licences: CC BY 4.0 and 0BSD. Split-tone table stays local.
 - 2026-12-28. Texts in en, es, nb, de.
@@ -334,8 +349,9 @@ Counts change; ask the build. Decisions, newest first:
 Open, in order of use:
 
 1. Drafts: most `en`, `nb` and `de` texts have not been read by a player. Sonova has only `en` and `es`, taken from the names of the signs; they need sentences a player can use.
-2. `00-orq/envelope` (thickness = loudness; `30-el/envelope` is its instance) was written by an agent from Incursion. The composer has to confirm it, and say if the voice's `press` is an instance of it.
-3. Which tuba signs the voice and the other instruments really want. Candidates: `approach` and `withdraw` (distance to the mouthpiece or the microphone), `metal-mic`, `go-on`, `mouthpiece`.
+2. What the voice shares with the tuba of *Incursion*, by the composer: singing (green), whistling (orange), the envelope and phonetics as text. Not the others (`approach`, `withdraw`, `metal-mic`, `go-on`, `mouthpiece`). Do this while *Incursion* is rewritten in SCO, not before: its writing is older than `l[…]` and the modular grammar, and some signs will change.
+3. Global or local is not urgent. Let scores decide it (section 6), one sign at a time.
 4. Bass clarinet multiphonics M1 to M3 are in SCO (`techniques.ts`) and not here.
 5. Oboe fingerings: SCO has M1 to M10 of 411. They enter from the page of the book, checked, never guessed.
 6. Empty folders wait for a score that needs them. That is not a fault.
+7. Body & props: composer review of initial `00-body` (`neutral`, `zazen`, `reach`, `reach-left`) and `00-props/pedal` texts/silhouettes; connect interactive pose editor in `glip` (`/status#glyphs`) and musical pose consumption in `syno-web` (SCO SVG + WORLD 3D animation).

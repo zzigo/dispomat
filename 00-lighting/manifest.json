@@ -1,0 +1,200 @@
+{
+ "version": "dispomat/0",
+ "folders": {
+  "00-lighting": {
+   "code": "00",
+   "key": "lighting",
+   "instrument": "lighting",
+   "abrev": "lx",
+   "family": "lighting",
+   "inherits": "00-orq",
+   "names": {
+    "es": "iluminación",
+    "nb": "lys",
+    "de": "Licht"
+   }
+  }
+ },
+ "techniques": [
+  {
+   "id": "00-lighting/flood",
+   "key": "flood",
+   "name": "cyc / floodlight",
+   "order": 5,
+   "axis": "lighting",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "flood.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <polygon points=\"14,22 86,22 74,78 26,78\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.8\" stroke-linejoin=\"round\"/>\n  <line x1=\"22\" y1=\"36\" x2=\"78\" y2=\"36\" stroke=\"#000\" stroke-width=\"2.6\" stroke-dasharray=\"6 4\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry (USITT RP-2)",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Asymmetric floodlight or cyclorama luminaire (top plan).",
+    "es": "Panorama / asimétrico de ciclorama (planta cenital).",
+    "nb": "Flomlys / rundhorisont (plan).",
+    "de": "Fluter / Horizontleuchte (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-lighting/fresnel",
+   "key": "fresnel",
+   "name": "fresnel spotlight",
+   "order": 2,
+   "axis": "lighting",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "fresnel.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"24\" y=\"24\" width=\"52\" height=\"56\" rx=\"4\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.8\"/>\n  <path d=\"M24 24 Q50 10 76 24\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.8\"/>\n  <line x1=\"32\" y1=\"40\" x2=\"68\" y2=\"40\" stroke=\"#000\" stroke-width=\"2.6\"/>\n  <line x1=\"32\" y1=\"54\" x2=\"68\" y2=\"54\" stroke=\"#000\" stroke-width=\"2.6\"/>\n  <line x1=\"32\" y1=\"68\" x2=\"68\" y2=\"68\" stroke=\"#000\" stroke-width=\"2.6\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry (USITT RP-2)",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Fresnel spotlight (USITT RP-2 top plan).",
+    "es": "Fresnel (planta cenital USITT RP-2).",
+    "nb": "Fresnellyskaster (USITT RP-2 plan).",
+    "de": "Stufenlinsenscheinwerfer / Fresnel (USITT RP-2 Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-lighting/moving-head",
+   "key": "moving-head",
+   "name": "moving head",
+   "order": 6,
+   "axis": "lighting",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "moving-head.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"18\" y=\"18\" width=\"64\" height=\"64\" rx=\"10\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.8\"/>\n  <circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.5\"/>\n  <polygon points=\"44,24 50,12 56,24\" fill=\"#000\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry (USITT RP-2)",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Automated moving-head fixture (USITT RP-2 top plan).",
+    "es": "Cabeza móvil automatizada (planta cenital USITT RP-2).",
+    "nb": "Bevegelig lyskaster (USITT RP-2 plan).",
+    "de": "Moving Head (USITT RP-2 Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-lighting/par",
+   "key": "par",
+   "name": "PAR can",
+   "order": 4,
+   "axis": "lighting",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "par.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <path d=\"M26 22 L74 22 L74 62 Q74 84 50 84 Q26 84 26 62 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.8\"/>\n  <line x1=\"26\" y1=\"22\" x2=\"74\" y2=\"22\" stroke=\"#000\" stroke-width=\"6\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry (USITT RP-2)",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "PAR can fixture (USITT RP-2 top plan).",
+    "es": "PAR 64 / reflector parabólico (planta cenital USITT RP-2).",
+    "nb": "PAR-kanne (USITT RP-2 plan).",
+    "de": "PAR-Scheinwerfer (USITT RP-2 Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-lighting/pc",
+   "key": "pc",
+   "name": "plano-convex (PC) spotlight",
+   "order": 3,
+   "axis": "lighting",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "pc.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"24\" y=\"26\" width=\"52\" height=\"54\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.8\"/>\n  <path d=\"M24 26 Q50 12 76 26\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.8\"/>\n  <circle cx=\"50\" cy=\"54\" r=\"12\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.8\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry (USITT RP-2)",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Plano-convex (PC) spotlight (top plan).",
+    "es": "Foco plano-convexo / PC (planta cenital).",
+    "nb": "Plano-konveks (PC) lyskaster (plan).",
+    "de": "PC-Scheinwerfer (Draufsicht)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-lighting/profile",
+   "key": "profile",
+   "name": "profile / ellipsoidal spot",
+   "order": 1,
+   "axis": "lighting",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "profile.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <rect x=\"30\" y=\"54\" width=\"40\" height=\"34\" rx=\"5\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.8\"/>\n  <polygon points=\"34,54 66,54 60,18 40,18\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.8\" stroke-linejoin=\"round\"/>\n  <line x1=\"36\" y1=\"14\" x2=\"64\" y2=\"14\" stroke=\"#000\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <line x1=\"22\" y1=\"68\" x2=\"78\" y2=\"68\" stroke=\"#000\" stroke-width=\"2.8\"/>\n</svg>"
+    }
+   ],
+   "view": "top",
+   "source": "dispomat original top-plan geometry (USITT RP-2)",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Profile / ellipsoidal spotlight (USITT RP-2 top plan, e.g. 25–50 deg zoom).",
+    "es": "Recorte / elipsoidal (planta cenital USITT RP-2, p. ej. zoom 25–50°).",
+    "nb": "Profillyskaster (USITT RP-2 plan, f.eks. 25–50° zoom).",
+    "de": "Profilscheinwerfer (USITT RP-2 Draufsicht, z. B. 25–50° Zoom)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  }
+ ]
+}

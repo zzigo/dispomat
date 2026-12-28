@@ -1,0 +1,39 @@
+{
+  "version": "pose/0",
+  "hand": "right",
+  "view": {
+    "preset": "front"
+  },
+  "joints": {
+    "rightThumbMetacarpal": [
+      0,
+      0,
+      -0.2419,
+      0.9703
+    ],
+    "rightThumbProximal": [
+      0,
+      0,
+      -0.0872,
+      0.9962
+    ],
+    "rightIndexProximal": [
+      0,
+      0,
+      -0.0872,
+      0.9962
+    ],
+    "rightRingProximal": [
+      0,
+      0,
+      0.0698,
+      0.9976
+    ],
+    "rightLittleProximal": [
+      0,
+      0,
+      0.1564,
+      0.9877
+    ]
+  }
+}

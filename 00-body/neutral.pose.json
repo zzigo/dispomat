@@ -1,0 +1,6 @@
+{
+  "version": "pose/0",
+  "view": { "preset": "front" },
+  "root": [0, 0.9, 0],
+  "joints": {}
+}

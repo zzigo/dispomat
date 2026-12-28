@@ -1,8 +1,49 @@
 // Reads the notes and writes manifest.json: one for the whole vault, one for each folder that has techniques.
 // node build.mjs writes; node build.mjs --check only reports.
-import {readdirSync, readFileSync, writeFileSync, existsSync, unlinkSync} from 'node:fs';
+import {readdirSync, readFileSync, writeFileSync, existsSync, unlinkSync, statSync} from 'node:fs';
 import {join, dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {VRM_BONE_SET, VIEWS, quatNorm, mergePose} from './tools/pose.mjs';
+
+const MAX_GLB_BYTES = 1_000_000;
+const isVec = (v, n) => Array.isArray(v) && v.length === n && v.every(x => typeof x === 'number' && Number.isFinite(x));
+const isUnitQuat = q => isVec(q, 4) && Math.abs(quatNorm(q) - 1) <= 1e-3;
+
+function readPose(folder, file, where) {
+  const full = join(root, folder, file);
+  if (!existsSync(full)) { problems.push(`${where}: pose file ${folder}/${file} does not exist`); return undefined; }
+  let p;
+  try { p = JSON.parse(readFileSync(full, 'utf8')); }
+  catch (e) { problems.push(`${where}: cannot parse ${folder}/${file}: ${e.message}`); return undefined; }
+  if (!p || typeof p !== 'object') { problems.push(`${where}: ${file} must be a JSON object`); return undefined; }
+  if (typeof p.version !== 'string' || !p.version) problems.push(`${where}: ${file} needs a version`);
+  if (p.root !== undefined && !isVec(p.root, 3)) problems.push(`${where}: ${file} root must be [x,y,z] numbers in metres`);
+  if (p.joints !== undefined) {
+    if (!p.joints || typeof p.joints !== 'object' || Array.isArray(p.joints)) problems.push(`${where}: ${file} joints must be an object`);
+    else for (const [bone, q] of Object.entries(p.joints)) {
+      if (!VRM_BONE_SET.has(bone)) problems.push(`${where}: ${file} unknown VRM bone "${bone}"`);
+      else if (!isUnitQuat(q)) problems.push(`${where}: ${file} bone "${bone}" must be a unit quaternion [x,y,z,w]`);
+    }
+  }
+  if (p.view !== undefined) {
+    if (!p.view || typeof p.view !== 'object') problems.push(`${where}: ${file} view must be an object`);
+    else {
+      if (p.view.preset !== undefined && !VIEWS.includes(p.view.preset)) problems.push(`${where}: ${file} view.preset is one of ${VIEWS.join(' ')}`);
+      if (p.view.azimuth !== undefined && (typeof p.view.azimuth !== 'number' || !Number.isFinite(p.view.azimuth))) problems.push(`${where}: ${file} view.azimuth must be a number`);
+      if (p.view.elevation !== undefined && (typeof p.view.elevation !== 'number' || !Number.isFinite(p.view.elevation))) problems.push(`${where}: ${file} view.elevation must be a number`);
+    }
+  }
+  if (p.props !== undefined) {
+    if (!Array.isArray(p.props)) problems.push(`${where}: ${file} props must be an array`);
+    else for (const [i, item] of p.props.entries()) {
+      if (!item || typeof item.prop !== 'string') problems.push(`${where}: ${file} props[${i}] needs a prop id`);
+      if (typeof item.bone !== 'string' || !VRM_BONE_SET.has(item.bone)) problems.push(`${where}: ${file} props[${i}] unknown VRM bone "${item?.bone}"`);
+      if (item.position !== undefined && !isVec(item.position, 3)) problems.push(`${where}: ${file} props[${i}] position must be [x,y,z]`);
+      if (item.rotation !== undefined && !isUnitQuat(item.rotation)) problems.push(`${where}: ${file} props[${i}] rotation must be a unit quaternion [x,y,z,w]`);
+    }
+  }
+  return p;
+}
 
 const root = dirname(fileURLToPath(import.meta.url)), problems = [], LANGS = ['en', 'es', 'nb', 'de'];
 const SIGNS = ['native', 'word', 'glyph', 'dress', 'staff', 'regime'], AUDIO = /\.(ogg|mp3|wav|m4a|flac|mp4|webm)$/i;
@@ -79,7 +120,19 @@ for (const folder of readdirSync(root).filter(f => /^\d\d-/.test(f)).sort()) {
     const own = files.filter(f => f !== file && new RegExp(`^${d.key}(-[\\w-]+)?\\.\\w+$`).test(f) && !longer.some(k => f === `${k}${f.slice(f.lastIndexOf('.'))}` || f.startsWith(`${k}-`)));
     const symbols = own.filter(f => /\.svg$/i.test(f)), media = own.filter(f => AUDIO.test(f));
     for (const f of symbols) if (/<script|\son\w+=|<foreignObject|javascript:|(?:href|src)=["'](?!#)/i.test(readFileSync(join(root, folder, f), 'utf8'))) problems.push(`${folder}/${f}: an SVG holds shapes only, no scripts or outside links`);
-    written.set(`${folder}/${d.key}`, {where, folder, d, text, example: s.example?.match(/^```\w*\n([\s\S]*?)\n```/)?.[1] ?? s.example, symbols: symbols.map(f => ({file: f, svg: readFileSync(join(root, folder, f), 'utf8').trim()})), media: media.map(f => `${folder}/${f}`)});
+    if (d.view && !VIEWS.includes(d.view)) problems.push(`${where}: view is one of ${VIEWS.join(' ')}`);
+    if (d.mirror && !d.of) problems.push(`${where}: mirror: true requires of:`);
+    const pose = d.pose ? readPose(folder, d.pose, where) : undefined;
+    let model;
+    if (d.model) {
+      const mPath = join(root, folder, d.model);
+      if (!/\.glb$/i.test(d.model)) problems.push(`${where}: model must be a .glb file`);
+      else if (!existsSync(mPath)) problems.push(`${where}: model file ${folder}/${d.model} does not exist`);
+      else if (statSync(mPath).size > MAX_GLB_BYTES) problems.push(`${where}: model ${folder}/${d.model} exceeds 1 MB (${statSync(mPath).size} bytes)`);
+      else model = `${folder}/${d.model}`;
+      if (!d.source) problems.push(`${where}: a model needs a source`);
+    }
+    written.set(`${folder}/${d.key}`, {where, folder, d, text, example: s.example?.match(/^```\w*\n([\s\S]*?)\n```/)?.[1] ?? s.example, symbols: symbols.map(f => ({file: f, svg: readFileSync(join(root, folder, f), 'utf8').trim()})), media: media.map(f => `${folder}/${f}`), pose, model});
   }
   if (!folders[folder]?.key) problems.push(`${folder}: needs ${folder}.md`);
 }
@@ -106,17 +159,26 @@ function resolve(id, from = []) {
   if (d.states) symbols = d.states.map(st => ofState(n.symbols, st) ?? ofState(up?.symbols, st) ?? (problems.push(`${where}: no symbol for the state "${st}"`), undefined)).filter(Boolean);
   else if (!symbols.length && !d.print && !d.glyph && !n.example) symbols = up?.symbols ?? [];
   const drawn = symbols.length || d.print || d.glyph, sign = d.sign ?? up?.sign;
+  const pose = (n.pose || up?.pose) ? mergePose(up?.pose, n.pose, Boolean(d.mirror)) : undefined;
+  const model = n.model ?? (n.symbols.length ? undefined : up?.model);
+  const view = d.view ?? pose?.view?.preset ?? up?.view;
+  if (pose?.props) for (const item of pose.props) {
+    if (!item.prop.startsWith('00-props/') || !written.has(item.prop)) problems.push(`${where}: prop "${item.prop}" does not exist in 00-props/`);
+  }
   const t = clean({
     id, key: d.key, of: d.of, alias: d.alias, name: d.name ?? up?.name, term: d.term ?? up?.term, order: Number(d.order ?? up?.order) || undefined, axis: d.axis ?? up?.axis, sign,
     print: d.print ?? (n.symbols.length || d.glyph || n.example || d.states ? undefined : up?.print), states, sco: d.sco, common: d.common,
     glyph: d.glyph ? {set: d.glyph.split(' ')[0], code: d.glyph.split(' ')[1]} : drawn || n.example ? undefined : up?.glyph,
     symbols: symbols.length ? symbols : undefined, media: n.media.length ? n.media : undefined, syno: d.syno,
+    pose, model, view, mirror: d.mirror ? true : undefined,
     link: d.link, example: n.example ?? (drawn ? undefined : up?.example), source: d.source, license: d.license ?? (n.symbols.length ? undefined : up?.license),
     text, draft: [...new Set([...(d.draft ?? []).filter(l => !taken.includes(l)), ...(up?.draft ?? []).filter(l => taken.includes(l))])],
   });
   if (!SIGNS.includes(sign)) problems.push(`${where}: sign is one of ${SIGNS.join(' ')}`);
   if (!text.en) problems.push(`${where}: needs an ## en section, its own or its parent's`);
   if (sign === 'glyph' && !symbols.length && !t.glyph) problems.push(`${where}: a glyph needs ${d.key}.svg or glyph: set code`);
+  if ((pose || model) && !symbols.length) problems.push(`${where}: a pose or prop needs a flat ${d.key}.svg`);
+  if (d.mirror && !n.symbols.length) problems.push(`${where}: a mirrored instance needs its own mirrored ${d.key}.svg`);
   if (up) for (const l of LANGS) if (n.text[l] && n.text[l] === up.text[l]) problems.push(`${where}: ## ${l} repeats ${d.of}; delete it, an instance writes only what changes`);
   resolved.set(id, t);
   return t;

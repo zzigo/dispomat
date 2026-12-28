@@ -5,3 +5,6 @@
 *.sources.md
 # Whole table of a published book: public only with its author's permission. Then delete this line and publish: false in the note.
 09-tu/split-tones.md
+# Not ours to publish (AGENTS.md, section 15)
+_local/
+00-body/hands-rig.*

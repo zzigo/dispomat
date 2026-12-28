@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" data-anchor-x="50" data-anchor-y="50">
+  <path d="M26 22 L74 22 L74 62 Q74 84 50 84 Q26 84 26 62 Z" fill="#fff" stroke="#000" stroke-width="3.8"/>
+  <line x1="26" y1="22" x2="74" y2="22" stroke="#000" stroke-width="6"/>
+</svg>

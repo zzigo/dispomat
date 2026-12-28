@@ -1,0 +1,51 @@
+{
+ "version": "dispomat/0",
+ "folders": {
+  "00-props": {
+   "code": "00",
+   "key": "props",
+   "instrument": "props",
+   "abrev": "prop",
+   "family": "props",
+   "inherits": "00-orq",
+   "names": {
+    "es": "objetos",
+    "nb": "rekvisitter",
+    "de": "Requisiten"
+   }
+  }
+ },
+ "techniques": [
+  {
+   "id": "00-props/pedal",
+   "key": "pedal",
+   "name": "floor pedal",
+   "order": 1,
+   "axis": "contact",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "pedal.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"78\">\n  <line x1=\"8\" y1=\"78\" x2=\"92\" y2=\"78\" stroke=\"#000\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <rect x=\"20\" y=\"68\" width=\"60\" height=\"10\" fill=\"#000\"/>\n  <polygon points=\"24,68 78,44 83,54 29,76\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/>\n</svg>"
+    }
+   ],
+   "model": "00-props/pedal.glb",
+   "view": "side",
+   "source": "dispomat original geometry (after Incursion, 2021-23)",
+   "license": "CC-BY-4.0",
+   "text": {
+    "en": "Floor pedal operated with the foot.",
+    "es": "Pedal de piso accionado con el pie.",
+    "nb": "Gulvpedal betjent med foten.",
+    "de": "Fußpedal am Boden."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  }
+ ]
+}
