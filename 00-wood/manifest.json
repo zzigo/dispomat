@@ -1,0 +1,346 @@
+{
+ "version": "dispomat/0",
+ "folders": {
+  "00-wood": {
+   "code": "00",
+   "key": "wood",
+   "instrument": "woodwinds",
+   "abrev": "wood",
+   "family": "wood",
+   "inherits": "00-orq",
+   "names": {
+    "es": "maderas",
+    "nb": "treblås",
+    "de": "Holzbläser"
+   }
+  }
+ },
+ "techniques": [
+  {
+   "id": "00-wood/air-pressure",
+   "key": "air-pressure",
+   "name": "air pressure",
+   "axis": "intensity",
+   "sign": "glyph",
+   "states": [
+    "very-strong",
+    "strong",
+    "normal",
+    "weak",
+    "very-weak"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "air-pressure-very-strong.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 112.0 73.2\" data-anchor-x=\"56.0\" data-anchor-y=\"36.6\"><path d=\"M6 67.16C39.33 67.16 72.67 67.16 106 67.16C106 46.77 106 26.39 106 6C72.67 6 39.33 6 6 6C6 26.39 6 46.77 6 67.16Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "air-pressure-strong.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 112.0 73.2\" data-anchor-x=\"56.0\" data-anchor-y=\"36.6\"><path d=\"M6 67.16C39.33 67.16 72.67 67.16 106 67.16C106 46.77 106 26.39 106 6C72.67 6 39.33 6 6 6C6 26.39 6 46.77 6 67.16ZM11.13 62.04C11.13 45.06 11.13 28.09 11.13 11.11C18.61 11.11 26.09 11.11 33.57 11.11C33.57 28.09 33.57 45.06 33.57 62.04C26.09 62.04 18.61 62.04 11.13 62.04Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "air-pressure-normal.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 112.0 73.2\" data-anchor-x=\"56.0\" data-anchor-y=\"36.6\"><path d=\"M6 67.16C39.33 67.16 72.67 67.16 106 67.16C106 46.77 106 26.39 106 6C72.67 6 39.33 6 6 6C6 26.39 6 46.77 6 67.16ZM11.12 62.04C11.12 45.06 11.12 28.09 11.12 11.11C26.08 11.11 41.04 11.11 56 11.11C56 28.09 56 45.06 56 62.04C41.04 62.04 26.08 62.04 11.12 62.04Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "air-pressure-very-weak.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 112.0 73.2\" data-anchor-x=\"56.0\" data-anchor-y=\"36.6\"><path d=\"M6 67.16C39.33 67.16 72.67 67.16 106 67.16C106 46.77 106 26.39 106 6C72.67 6 39.33 6 6 6C6 26.39 6 46.77 6 67.16ZM11.11 62.04C11.11 45.06 11.11 28.09 11.11 11.11C41.03 11.11 70.95 11.11 100.87 11.11C100.87 28.09 100.87 45.06 100.87 62.04C70.95 62.04 41.03 62.04 11.11 62.04Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "air-pressure-very-weak.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 112.0 73.2\" data-anchor-x=\"56.0\" data-anchor-y=\"36.6\"><path d=\"M6 67.16C39.33 67.16 72.67 67.16 106 67.16C106 46.77 106 26.39 106 6C72.67 6 39.33 6 6 6C6 26.39 6 46.77 6 67.16ZM11.11 62.04C11.11 45.06 11.11 28.09 11.11 11.11C41.03 11.11 70.95 11.11 100.87 11.11C100.87 28.09 100.87 45.06 100.87 62.04C70.95 62.04 41.03 62.04 11.11 62.04Z\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF",
+   "license": "OFL-1.1",
+   "text": {
+    "en": "Pressure of the air, from very strong to very weak.",
+    "es": "Presión del aire, de muy fuerte a muy débil.",
+    "nb": "Lufttrykk, fra svært sterkt til svært svakt.",
+    "de": "Luftdruck, von sehr stark bis sehr schwach."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-wood/embouchure",
+   "key": "embouchure",
+   "name": "opening of the embouchure",
+   "axis": "embouchure",
+   "sign": "glyph",
+   "states": [
+    "closed",
+    "three-quarter",
+    "half",
+    "quarter",
+    "open"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "embouchure-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 82.0\" data-anchor-x=\"41.0\" data-anchor-y=\"41.0\"><path d=\"M6 76C29.33 76 52.67 76 76 76C76 52.67 76 29.33 76 6C52.67 6 29.33 6 6 6C6 29.33 6 52.67 6 76Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "embouchure-three-quarter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 82.0\" data-anchor-x=\"41.0\" data-anchor-y=\"41.0\"><path d=\"M6 76C29.33 76 52.67 76 76 76C76 52.67 76 29.33 76 6C52.67 6 29.33 6 6 6C6 29.33 6 52.67 6 76ZM11.85 26.44C11.85 21.58 11.85 16.72 11.85 11.87C31.28 11.87 50.71 11.87 70.13 11.87C70.13 16.72 70.13 21.58 70.13 26.44C50.71 26.44 31.28 26.44 11.85 26.44Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "embouchure-half.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 82.0\" data-anchor-x=\"41.0\" data-anchor-y=\"41.0\"><path d=\"M6 76C29.33 76 52.67 76 76 76C76 52.67 76 29.33 76 6C52.67 6 29.33 6 6 6C6 29.33 6 52.67 6 76ZM11.85 41C11.85 31.29 11.85 21.58 11.85 11.86C31.28 11.86 50.71 11.86 70.13 11.86C70.13 21.58 70.13 31.29 70.13 41C50.71 41 31.28 41 11.85 41Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "embouchure-quarter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 82.0\" data-anchor-x=\"41.0\" data-anchor-y=\"41.0\"><path d=\"M6 76C29.33 76 52.67 76 76 76C76 52.67 76 29.33 76 6C52.67 6 29.33 6 6 6C6 29.33 6 52.67 6 76ZM11.85 55.57C11.85 41 11.85 26.43 11.85 11.87C31.28 11.87 50.71 11.87 70.13 11.87C70.13 26.43 70.13 41 70.13 55.57C50.71 55.57 31.28 55.57 11.85 55.57Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "embouchure-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 82.0\" data-anchor-x=\"41.0\" data-anchor-y=\"41.0\"><path d=\"M6 76C29.33 76 52.67 76 76 76C76 52.67 76 29.33 76 6C52.67 6 29.33 6 6 6C6 29.33 6 52.67 6 76ZM11.85 70.13C11.85 50.71 11.85 31.28 11.85 11.85C31.28 11.85 50.71 11.85 70.13 11.85C70.13 31.28 70.13 50.71 70.13 70.13C50.71 70.13 31.28 70.13 11.85 70.13Z\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF",
+   "license": "OFL-1.1",
+   "text": {
+    "en": "How far the embouchure is open: closed, three quarters, half, a quarter, open.",
+    "es": "Cuánto se abre la embocadura: cerrada, tres cuartos, media, un cuarto, abierta.",
+    "nb": "Hvor åpen embouchuren er: lukket, tre fjerdedeler, halv, en fjerdedel, åpen.",
+    "de": "Wie weit der Ansatz offen ist: geschlossen, drei Viertel, halb, ein Viertel, offen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-wood/key",
+   "key": "key",
+   "of": "00-orq/closure",
+   "name": "key of a fingering",
+   "axis": "closure",
+   "sign": "glyph",
+   "states": [
+    "closed",
+    "three-quarter",
+    "half",
+    "quarter",
+    "open",
+    "ring"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "closure-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"35\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "closure-three-quarter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 50L50 18A32 32 0 1 1 18 50Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "closure-half.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 18A32 32 0 0 1 50 82Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "closure-quarter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 50L50 18A32 32 0 0 1 82 50Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "closure-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/></svg>"
+    },
+    {
+     "file": "key-ring.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 78.0 78.0\" data-anchor-x=\"39.0\" data-anchor-y=\"39.0\"><path d=\"M19.08 38.98C19.08 41.71 19.6 44.28 20.64 46.7C21.68 49.12 23.09 51.23 24.87 53.04C26.68 54.85 28.79 56.28 31.21 57.31C33.63 58.35 36.2 58.87 38.93 58.87C41.66 58.87 44.24 58.35 46.65 57.31C49.07 56.28 51.19 54.85 53 53.04C54.81 51.23 56.24 49.12 57.29 46.7C58.34 44.28 58.87 41.71 58.87 38.98C58.87 36.25 58.34 33.67 57.29 31.26C56.24 28.84 54.81 26.74 53 24.96C51.19 23.15 49.07 21.72 46.65 20.66C44.24 19.61 41.66 19.08 38.93 19.08C36.2 19.08 33.63 19.61 31.21 20.66C28.79 21.72 26.68 23.15 24.87 24.96C23.09 26.74 21.68 28.84 20.64 31.26C19.6 33.67 19.08 36.25 19.08 38.98ZM6 39.02C6 42.05 6.39 44.97 7.18 47.79C7.97 50.61 9.07 53.25 10.49 55.71C11.92 58.14 13.63 60.36 15.64 62.36C17.64 64.37 19.86 66.08 22.29 67.51C24.75 68.93 27.38 70.03 30.19 70.82C32.99 71.61 35.92 72 38.98 72C42 72 44.93 71.61 47.75 70.82C50.56 70.03 53.19 68.93 55.62 67.51C58.09 66.08 60.33 64.37 62.34 62.36C64.36 60.36 66.08 58.14 67.51 55.71C68.96 53.25 70.08 50.62 70.87 47.81C71.65 45.01 72.04 42.08 72.04 39.02C72.04 36 71.65 33.07 70.87 30.25C70.08 27.44 68.96 24.81 67.51 22.38C66.08 19.92 64.36 17.68 62.34 15.68C60.33 13.68 58.08 11.96 55.62 10.54C53.19 9.09 50.56 7.97 47.75 7.18C44.93 6.39 42 6 38.98 6C35.95 6 33.03 6.39 30.21 7.18C27.39 7.97 24.75 9.09 22.29 10.54C19.86 11.96 17.64 13.68 15.64 15.68C13.63 17.68 11.92 19.92 10.49 22.38C9.07 24.81 7.97 27.44 7.18 30.25C6.39 33.07 6 36 6 39.02ZM11.52 39.02C11.52 35.22 12.24 31.66 13.68 28.32C15.12 24.98 17.07 22.07 19.53 19.57C22.02 17.08 24.94 15.12 28.27 13.68C31.61 12.24 35.18 11.52 38.98 11.52C41.5 11.52 43.94 11.84 46.3 12.5C48.66 13.15 50.85 14.07 52.86 15.26C54.91 16.44 56.77 17.88 58.45 19.55C60.12 21.23 61.56 23.09 62.74 25.14C63.96 27.15 64.89 29.34 65.55 31.7C66.2 34.06 66.53 36.5 66.53 39.02C66.53 41.54 66.2 43.98 65.55 46.32C64.89 48.66 63.96 50.86 62.74 52.91C61.56 54.95 60.12 56.81 58.45 58.47C56.77 60.13 54.91 61.56 52.86 62.74C50.85 63.93 48.66 64.85 46.3 65.5C43.94 66.16 41.5 66.48 38.98 66.48C35.18 66.48 31.61 65.76 28.27 64.32C24.94 62.88 22.02 60.93 19.53 58.47C17.07 55.98 15.12 53.06 13.68 49.73C12.24 46.39 11.52 42.82 11.52 39.02ZM24.6 38.98C24.6 36.99 24.98 35.13 25.74 33.39C26.49 31.66 27.51 30.14 28.79 28.83C30.09 27.53 31.61 26.49 33.35 25.74C35.08 24.98 36.95 24.6 38.93 24.6C40.92 24.6 42.79 24.98 44.54 25.74C46.29 26.49 47.82 27.53 49.12 28.83C50.43 30.14 51.46 31.66 52.22 33.39C52.97 35.13 53.35 36.99 53.35 38.98C53.35 40.97 52.97 42.83 52.22 44.56C51.46 46.3 50.43 47.82 49.12 49.12C47.82 50.43 46.29 51.46 44.54 52.22C42.79 52.97 40.92 53.35 38.93 53.35C36.95 53.35 35.08 52.97 33.35 52.22C31.61 51.46 30.09 50.43 28.79 49.12C27.51 47.82 26.49 46.3 25.74 44.56C24.98 42.83 24.6 40.97 24.6 38.98Z\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF",
+   "text": {
+    "en": "Key or hole of a fingering: ● closed, ○ open, the filled part in between; the ring alone when the finger presses the ring and leaves the hole open.",
+    "es": "Llave o agujero de una digitación: ● cerrado, ○ abierto, en el medio la parte llena; el anillo solo cuando el dedo baja el anillo y deja abierto el agujero.",
+    "nb": "Klaff eller hull i et grep: ● lukket, ○ åpen, den fylte delen imellom; bare ringen når fingeren trykker ringen og lar hullet stå åpent.",
+    "de": "Klappe oder Loch eines Griffs: ● geschlossen, ○ offen, dazwischen der gefüllte Teil; nur der Ring, wenn der Finger den Ring drückt und das Loch offen lässt."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-wood/lip-pressure",
+   "key": "lip-pressure",
+   "name": "lip pressure",
+   "axis": "embouchure",
+   "sign": "glyph",
+   "states": [
+    "weak",
+    "strong"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "lip-pressure-weak.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 112.0 50.5\" data-anchor-x=\"56.0\" data-anchor-y=\"25.3\"><path d=\"M6 44.55C39.33 44.55 72.67 44.55 106 44.55C106 31.7 106 18.85 106 6C72.67 6 39.33 6 6 6C6 18.85 6 31.7 6 44.55ZM12.39 38.15C12.39 29.56 12.39 20.98 12.39 12.39C41.46 12.39 70.53 12.39 99.6 12.39C99.6 20.98 99.6 29.56 99.6 38.15C70.53 38.15 41.46 38.15 12.39 38.15Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "lip-pressure-strong.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 112.0 50.5\" data-anchor-x=\"56.0\" data-anchor-y=\"25.3\"><path d=\"M6 44.55C39.33 44.55 72.67 44.55 106 44.55C106 31.7 106 18.85 106 6C72.67 6 39.33 6 6 6C6 18.85 6 31.7 6 44.55ZM12.39 29.37C12.39 26.64 12.39 23.9 12.39 21.17C41.46 21.17 70.53 21.17 99.6 21.17C99.6 23.9 99.6 26.64 99.6 29.37C70.53 29.37 41.46 29.37 12.39 29.37Z\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF",
+   "license": "OFL-1.1",
+   "text": {
+    "en": "Pressure of the lips on the reed: weak or strong.",
+    "es": "Presión de los labios sobre la caña: débil o fuerte.",
+    "nb": "Leppetrykk på røret: svakt eller sterkt.",
+    "de": "Druck der Lippen auf das Rohr: schwach oder stark."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-wood/reed",
+   "key": "reed",
+   "name": "reed in the mouth",
+   "axis": "embouchure",
+   "sign": "glyph",
+   "states": [
+    "all",
+    "three-quarter",
+    "half",
+    "quarter",
+    "least"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "reed-all.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 117.7\" data-anchor-x=\"41.0\" data-anchor-y=\"58.8\"><path d=\"M15.88 111.69C32.63 111.69 49.37 111.69 66.12 111.69C69.41 76.46 72.71 41.23 76 6C52.67 6 29.33 6 6 6C9.29 41.23 12.59 76.46 15.88 111.69Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "reed-three-quarter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 117.7\" data-anchor-x=\"41.0\" data-anchor-y=\"58.8\"><path d=\"M15.88 111.69C32.63 111.69 49.37 111.69 66.12 111.69C69.41 76.46 72.71 41.23 76 6C52.67 6 29.33 6 6 6C9.29 41.23 12.59 76.46 15.88 111.69ZM14.95 36.85C14.25 28.86 13.55 20.87 12.86 12.88C31.62 12.88 50.39 12.88 69.16 12.88C68.45 20.87 67.75 28.86 67.05 36.85C49.68 36.85 32.32 36.85 14.95 36.85Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "reed-half.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 117.7\" data-anchor-x=\"41.0\" data-anchor-y=\"58.8\"><path d=\"M15.88 111.69C32.63 111.69 49.37 111.69 66.12 111.69C69.41 76.46 72.71 41.23 76 6C52.67 6 29.33 6 6 6C9.29 41.23 12.59 76.46 15.88 111.69ZM17.04 58.85C15.64 43.54 14.24 28.23 12.84 12.91C31.61 12.91 50.38 12.91 69.14 12.91C67.75 28.23 66.35 43.54 64.95 58.85C48.98 58.85 33.01 58.85 17.04 58.85Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "reed-quarter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 117.7\" data-anchor-x=\"41.0\" data-anchor-y=\"58.8\"><path d=\"M15.88 111.69C32.63 111.69 49.37 111.69 66.12 111.69C69.41 76.46 72.71 41.23 76 6C52.67 6 29.33 6 6 6C9.29 41.23 12.59 76.46 15.88 111.69ZM19.15 80.83C17.05 58.18 14.95 35.53 12.86 12.88C31.62 12.88 50.39 12.88 69.16 12.88C67.06 35.53 64.95 58.18 62.85 80.83C48.28 80.83 33.72 80.83 19.15 80.83Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "reed-least.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 117.7\" data-anchor-x=\"41.0\" data-anchor-y=\"58.8\"><path d=\"M15.88 111.69C32.63 111.69 49.37 111.69 66.12 111.69C69.41 76.46 72.71 41.23 76 6C52.67 6 29.33 6 6 6C9.29 41.23 12.59 76.46 15.88 111.69ZM21.24 104.78C18.44 74.14 15.64 43.51 12.84 12.87C31.61 12.87 50.38 12.87 69.14 12.87C66.35 43.51 63.55 74.14 60.75 104.78C47.58 104.78 34.41 104.78 21.24 104.78Z\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF",
+   "license": "OFL-1.1",
+   "text": {
+    "en": "How much of the reed is in the mouth: all, three quarters, half, a quarter, as little as possible.",
+    "es": "Cuánta caña entra en la boca: toda, tres cuartos, media, un cuarto, lo mínimo.",
+    "nb": "Hvor mye av røret som er i munnen: alt, tre fjerdedeler, halvparten, en fjerdedel, så lite som mulig.",
+    "de": "Wie viel vom Rohr im Mund ist: ganz, drei Viertel, halb, ein Viertel, so wenig wie möglich."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-wood/side-key",
+   "key": "side-key",
+   "name": "small, side and long keys",
+   "axis": "fingers",
+   "sign": "glyph",
+   "states": [
+    "small",
+    "vertical-open",
+    "vertical-closed",
+    "high-vertical-open",
+    "high-vertical-closed",
+    "horizontal-open",
+    "horizontal-closed",
+    "long-open",
+    "long-closed",
+    "lever-left",
+    "lever-right"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "side-key-small.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48.0 48.0\" data-anchor-x=\"24.0\" data-anchor-y=\"24.0\"><path d=\"M40.58 30.87C41.53 28.59 42 26.3 42 24C42 21.7 41.53 19.41 40.58 17.13C39.64 14.85 38.35 12.9 36.73 11.27C35.1 9.65 33.15 8.36 30.87 7.42C28.59 6.47 26.3 6 24 6C21.7 6 19.41 6.47 17.13 7.42C14.85 8.36 12.9 9.65 11.27 11.27C9.65 12.9 8.36 14.85 7.42 17.13C6.47 19.41 6 21.7 6 24C6 26.3 6.47 28.59 7.42 30.87C8.36 33.15 9.65 35.1 11.27 36.73C12.9 38.35 14.85 39.64 17.13 40.58C19.41 41.53 21.7 42 24 42C26.3 42 28.59 41.53 30.87 40.58C33.15 39.64 35.1 38.35 36.73 36.73C38.35 35.1 39.64 33.15 40.58 30.87Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-high-vertical-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 41.2 72.0\" data-anchor-x=\"20.6\" data-anchor-y=\"36.0\"><path d=\"M6 36C6 52.55 12.53 66 20.59 66C28.65 66 35.18 52.56 35.18 36C35.18 19.44 28.64 6 20.59 6C12.53 6 6 19.44 6 36ZM10.81 36C10.81 22.59 15.98 12.58 20.59 12.58C25.21 12.58 30.37 22.6 30.37 36C30.37 49.4 25.21 59.42 20.59 59.42C15.99 59.42 10.81 49.4 10.81 36Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-high-vertical-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 41.2 72.0\" data-anchor-x=\"20.6\" data-anchor-y=\"36.0\"><path d=\"M35.19 36C35.19 28.79 34.07 21.27 30.91 14.79C28.94 10.72 25.11 6 20.59 6C16.08 6 12.25 10.72 10.27 14.79C7.12 21.27 6 28.79 6 36C6 43.21 7.12 50.73 10.27 57.21C12.25 61.28 16.08 66 20.59 66C25.11 66 28.94 61.28 30.91 57.21C34.07 50.73 35.19 43.21 35.19 36Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-high-vertical-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 41.2 72.0\" data-anchor-x=\"20.6\" data-anchor-y=\"36.0\"><path d=\"M6 36C6 52.55 12.53 66 20.59 66C28.65 66 35.18 52.56 35.18 36C35.18 19.44 28.64 6 20.59 6C12.53 6 6 19.44 6 36ZM10.81 36C10.81 22.59 15.98 12.58 20.59 12.58C25.21 12.58 30.37 22.6 30.37 36C30.37 49.4 25.21 59.42 20.59 59.42C15.99 59.42 10.81 49.4 10.81 36Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-high-vertical-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 41.2 72.0\" data-anchor-x=\"20.6\" data-anchor-y=\"36.0\"><path d=\"M35.19 36C35.19 28.79 34.07 21.27 30.91 14.79C28.94 10.72 25.11 6 20.59 6C16.08 6 12.25 10.72 10.27 14.79C7.12 21.27 6 28.79 6 36C6 43.21 7.12 50.73 10.27 57.21C12.25 61.28 16.08 66 20.59 66C25.11 66 28.94 61.28 30.91 57.21C34.07 50.73 35.19 43.21 35.19 36Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-horizontal-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 72.0 41.2\" data-anchor-x=\"36.0\" data-anchor-y=\"20.6\"><path d=\"M6 20.59C6 28.65 19.44 35.18 36 35.18C52.55 35.18 66 28.64 66 20.59C66 12.54 52.57 6 36 6C19.44 6 6 12.53 6 20.59ZM11.74 20.59C11.74 15.81 22.12 10.46 36 10.46C49.88 10.46 60.25 15.81 60.25 20.59C60.25 25.38 49.87 30.72 36 30.72C22.12 30.72 11.74 25.38 11.74 20.59Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-horizontal-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 72.0 41.2\" data-anchor-x=\"36.0\" data-anchor-y=\"20.6\"><path d=\"M66 20.59C66 16.08 61.28 12.25 57.21 10.27C50.73 7.12 43.21 6 36 6C28.79 6 21.27 7.12 14.79 10.27C10.72 12.25 6 16.08 6 20.59C6 25.11 10.72 28.94 14.79 30.91C21.27 34.07 28.79 35.19 36 35.19C43.21 35.19 50.73 34.07 57.21 30.91C61.28 28.94 66 25.11 66 20.59Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-long-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 152.0 69.5\" data-anchor-x=\"76.0\" data-anchor-y=\"34.7\"><path d=\"M33.13 7.32C30.79 6.42 28.42 6 26.11 6C15.44 6.02 6 15.11 6 27.25C6 31.65 6 36.06 6 40.46C6 53.16 15.77 63.45 27.84 63.45C64.34 63.45 100.84 63.45 137.34 63.45C142.89 63.45 146.05 58.8 146.03 54.17C146.01 50.71 144.22 47.25 140.33 45.74C104.6 32.94 68.86 20.13 33.13 7.32ZM139.22 56.85C138.69 57.34 138.07 57.59 137.34 57.6C100.84 57.6 64.34 57.6 27.84 57.6C19.02 57.6 11.85 49.91 11.85 40.47C11.85 36.07 11.85 31.66 11.85 27.26C11.85 18.76 18.26 11.86 26.14 11.86C27.02 11.86 27.76 11.93 28.62 12.1C29.48 12.26 30.2 12.47 31.02 12.79C66.77 25.6 102.52 38.41 138.27 51.23C140.46 52.11 140.22 54.35 140.1 55.02C140.05 55.74 139.76 56.35 139.22 56.85Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-long-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 152.0 69.5\" data-anchor-x=\"76.0\" data-anchor-y=\"34.7\"><path d=\"M33.13 7.32C30.79 6.42 28.42 6 26.11 6C15.44 6.02 6 15.11 6 27.25C6 31.65 6 36.06 6 40.46C6 53.16 15.77 63.45 27.84 63.45C64.34 63.45 100.84 63.45 137.34 63.45C142.89 63.45 146.05 58.8 146.03 54.17C146.01 50.71 144.22 47.25 140.33 45.74C104.6 32.94 68.86 20.13 33.13 7.32Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-lever-left.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 96.8 82.0\" data-anchor-x=\"48.4\" data-anchor-y=\"41.0\"><path d=\"M6 76C34.27 76 62.54 76 90.82 76C90.82 74.04 90.82 72.09 90.82 70.13C64.5 70.13 38.18 70.13 11.87 70.13C11.87 48.76 11.87 27.38 11.87 6C9.91 6 7.96 6 6 6C6 29.33 6 52.67 6 76C6 76 6 76 6 76Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-lever-right.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 96.8 82.0\" data-anchor-x=\"48.4\" data-anchor-y=\"41.0\"><path d=\"M90.82 6C62.54 6 34.27 6 6 6C6 7.96 6 9.91 6 11.87C32.32 11.87 58.63 11.87 84.95 11.87C84.95 33.24 84.95 54.62 84.95 76C86.91 76 88.86 76 90.82 76C90.82 52.67 90.82 29.33 90.82 6C90.82 6 90.82 6 90.82 6Z\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF",
+   "license": "OFL-1.1",
+   "text": {
+    "en": "Keys beside the six holes: small, vertical, horizontal, long and lever keys; filled is pressed, empty is not. Their place in the drawing is their place on the instrument.",
+    "es": "Llaves fuera de los seis agujeros: pequeñas, verticales, horizontales, largas y palancas; llena es apretada, vacía no. Su lugar en el dibujo es su lugar en el instrumento.",
+    "nb": "Klaffer ved siden av de seks hullene: små, loddrette, vannrette, lange og vippeklaffer; fylt er trykket, tom er ikke. Plassen i tegningen er plassen på instrumentet.",
+    "de": "Klappen neben den sechs Löchern: kleine, senkrechte, waagrechte, lange und Hebelklappen; gefüllt ist gedrückt, leer nicht. Ihr Platz in der Zeichnung ist ihr Platz am Instrument."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "version": "dispomat/0",
+ "folders": {
+  "05-fg": {
+   "code": "05",
+   "key": "fg",
+   "instrument": "bassoon",
+   "abrev": "bsn",
+   "family": "wood",
+   "sco": "bn",
+   "inherits": "00-wood",
+   "names": {
+    "es": "fagot",
+    "nb": "fagott",
+    "de": "Fagott"
+   }
+  }
+ },
+ "techniques": [
+  {
+   "id": "05-fg/multiphonic",
+   "key": "multiphonic",
+   "of": "00-orq/multiphonic",
+   "alias": [
+    "mph"
+   ],
+   "name": "multiphonic",
+   "axis": "sound",
+   "sign": "native",
+   "example": "@tu tuba.slide4\n§ 3\nst 0.4-2.8 note F3 ; 0.4-2.8 note C4 ; 0.4-2.8 note E4",
+   "text": {
+    "en": "Several pitches at once from one instrument or one voice.",
+    "es": "Varias alturas a la vez en un solo instrumento o una sola voz.",
+    "nb": "Flere toner samtidig fra ett instrument eller én stemme.",
+    "de": "Mehrere Tonhöhen zugleich auf einem Instrument oder in einer Stimme."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  }
+ ],
+ "datasets": [
+  {
+   "id": "05-fg/multiphonics-gallois",
+   "key": "multiphonics-gallois",
+   "name": "bassoon multiphonics of Gallois",
+   "technique": "05-fg/multiphonic",
+   "data": "https://glip.zztt.org/lib/05-bn/multiphonics/gallois/multiphonics.json",
+   "media": "https://glip.zztt.org/lib/05-bn/multiphonics/gallois/",
+   "count": 33,
+   "unit": "midicents",
+   "source": "Pascal Gallois; recordings Orchidea CSOL",
+   "license": "CC (Orchidea)"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "version": "dispomat/0",
+ "folders": {
+  "02-ob": {
+   "code": "02",
+   "key": "ob",
+   "instrument": "oboe",
+   "abrev": "ob",
+   "family": "wood",
+   "sco": "ob",
+   "inherits": "00-wood",
+   "names": {
+    "es": "oboe",
+    "nb": "obo",
+    "de": "Oboe"
+   }
+  }
+ },
+ "techniques": [
+  {
+   "id": "02-ob/multiphonic",
+   "key": "multiphonic",
+   "of": "00-orq/multiphonic",
+   "alias": [
+    "mph"
+   ],
+   "name": "multiphonic",
+   "axis": "sound",
+   "sign": "word",
+   "print": "M1",
+   "common": false,
+   "source": "Veale & Mahnkopf 1994, The Techniques of Oboe Playing",
+   "text": {
+    "en": "Multiphonic: M and its number in the catalogue of Veale and Mahnkopf, with its fingering. The heads are its strongest partials.",
+    "es": "Multifónico: M y su número en el catálogo de Veale y Mahnkopf, con su digitación. Las cabezas son sus parciales más fuertes.",
+    "nb": "Multifonisk klang: M og nummeret i katalogen til Veale og Mahnkopf, med grepet. Notehodene er de sterkeste deltonene.",
+    "de": "Mehrklang: M und seine Nummer im Katalog von Veale und Mahnkopf, mit Griff. Die Notenköpfe sind seine stärksten Teiltöne."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  }
+ ],
+ "datasets": [
+  {
+   "id": "02-ob/multiphonics-veale",
+   "key": "multiphonics-veale",
+   "name": "oboe multiphonics of Veale and Mahnkopf",
+   "technique": "02-ob/multiphonic",
+   "data": "https://glip.zztt.org/lib/02-ob/multiphonics/veale/multiphonics.json",
+   "media": "https://glip.zztt.org/lib/02-ob/multiphonics/veale/",
+   "drawn": "https://glip.zztt.org/media/multiphonics/02-ob/index.json",
+   "count": 411,
+   "unit": "midicents",
+   "source": "Veale & Mahnkopf 1994, The Techniques of Oboe Playing; recordings Orchidea CSOL, Peter Veale",
+   "license": "CC (Orchidea)"
+  }
+ ]
+}

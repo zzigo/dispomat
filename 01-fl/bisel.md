@@ -1,12 +1,13 @@
 ---
 type: technique
 key: bisel
+of: 00-orq/closure
 name: embouchure hole
 axis: embouchure
 sign: glyph
 alias: [mouthpiece]
 states: [open, half, closed]
-img: "[[bisel-half.svg]]"
+img: "[[closure-half.svg]]"
 sco: 
 common: false
 draft: [nb, de]

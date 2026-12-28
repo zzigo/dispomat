@@ -29,6 +29,7 @@
    "print": "msp",
    "sco": "asp",
    "common": false,
+   "example": "vn[n5 c.asp d]:n4",
    "text": {
     "en": "Bow almost on the bridge.",
     "es": "Arco casi sobre el puente.",
@@ -38,8 +39,7 @@
    "draft": [
     "nb",
     "de"
-   ],
-   "example": "vn[n5 c.asp d]:n4"
+   ]
   },
   {
    "id": "00-strings/mst",
@@ -54,6 +54,7 @@
    "print": "mst",
    "sco": "ast",
    "common": false,
+   "example": "vn[n5 c.ast d]:n4",
    "text": {
     "en": "Bow well over the fingerboard.",
     "es": "Arco bien sobre el diapasón.",
@@ -63,8 +64,7 @@
    "draft": [
     "nb",
     "de"
-   ],
-   "example": "vn[n5 c.ast d]:n4"
+   ]
   },
   {
    "id": "00-strings/ord",
@@ -79,6 +79,7 @@
    "print": "ord",
    "sco": "ord",
    "common": true,
+   "example": "vn[n5 c.sp d.ord]:n4",
    "text": {
     "en": "Bow in the usual place.",
     "es": "Arco en el lugar habitual.",
@@ -88,8 +89,7 @@
    "draft": [
     "nb",
     "de"
-   ],
-   "example": "vn[n5 c.sp d.ord]:n4"
+   ]
   },
   {
    "id": "00-strings/sp",
@@ -105,6 +105,7 @@
    "print": "sp",
    "sco": "sp",
    "common": false,
+   "example": "vn[n5 c.sp d]:n4",
    "text": {
     "en": "Bow close to the bridge.",
     "es": "Arco cerca del puente.",
@@ -114,8 +115,7 @@
    "draft": [
     "nb",
     "de"
-   ],
-   "example": "vn[n5 c.sp d]:n4"
+   ]
   }
  ]
 }

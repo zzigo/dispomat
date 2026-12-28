@@ -32,6 +32,7 @@
      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 14\" data-anchor-x=\"0\" data-anchor-y=\"7\"><g fill=\"none\" stroke=\"#000\" stroke-width=\"0.9\"><circle cx=\"2.6\" cy=\"7\" r=\"2\"/><path d=\"M29 2.5L4.6 7L29 11.5\"/><path d=\"M35 2.5L59.4 7L35 11.5\"/><circle cx=\"61.4\" cy=\"7\" r=\"2\"/></g></svg>"
     }
    ],
+   "example": "vn[n5 c d]:n4 o<mf",
    "text": {
     "en": "Begin from silence, or fade until nothing is heard, where the hairpin has a small circle.",
     "es": "Empezar desde el silencio, o disminuir hasta que no se oiga nada, donde el regulador tiene un círculo pequeño.",
@@ -41,8 +42,148 @@
    "draft": [
     "nb",
     "de"
+   ]
+  },
+  {
+   "id": "00-orq/air",
+   "key": "air",
+   "name": "air",
+   "axis": "sound",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "air.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><rect x=\"25\" y=\"25\" width=\"50\" height=\"50\" fill=\"#000\"/></svg>"
+    }
    ],
-   "example": "vn[n5 c d]:n4 o<mf"
+   "text": {
+    "en": "Breath, with no pitched tone.",
+    "es": "Aire, sin sonido de altura definida.",
+    "nb": "Luft, uten tone med bestemt høyde.",
+    "de": "Luft, ohne Ton mit bestimmter Höhe."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-orq/closure",
+   "key": "closure",
+   "name": "how far it is closed",
+   "axis": "closure",
+   "sign": "glyph",
+   "states": [
+    "open",
+    "quarter",
+    "half",
+    "three-quarter",
+    "closed"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "closure-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/></svg>"
+    },
+    {
+     "file": "closure-quarter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 50L50 18A32 32 0 0 1 82 50Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "closure-half.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 18A32 32 0 0 1 50 82Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "closure-three-quarter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 50L50 18A32 32 0 1 1 18 50Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "closure-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"35\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "text": {
+    "en": "How far a hole, a key, a valve or the mouth is closed: ○ open, ● closed, the filled part in between.",
+    "es": "Cuánto se cierra un agujero, una llave, una válvula o la boca: ○ abierto, ● cerrado; en el medio, la parte llena.",
+    "nb": "Hvor mye et hull, en klaff, en ventil eller munnen er lukket: ○ åpen, ● lukket, den fylte delen imellom.",
+    "de": "Wie weit ein Loch, eine Klappe, ein Ventil oder der Mund geschlossen ist: ○ offen, ● geschlossen, dazwischen der gefüllte Teil."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-orq/envelope",
+   "key": "envelope",
+   "name": "thickness of a line",
+   "axis": "intensity",
+   "sign": "native",
+   "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nst 0.3-1.4 note F3 v1>9 ; 1.4-2.8 note F3 v9>1",
+   "source": "Incursion (2021-23)",
+   "text": {
+    "en": "The thickness of the line is the loudness: it swells and thins with the sound.",
+    "es": "El grosor de la línea es la intensidad: engorda y se afina con el sonido.",
+    "nb": "Tykkelsen på linjen er styrken: den svulmer og smalner med lyden.",
+    "de": "Die Dicke der Linie ist die Lautstärke: Sie schwillt an und wird dünner mit dem Klang."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-orq/mouth-shape",
+   "key": "mouth-shape",
+   "name": "from one sound of the mouth to the next",
+   "order": 5.5,
+   "axis": "embouchure",
+   "sign": "native",
+   "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nbell 0 text \"[o]\" ; 1-2 arrow level ; 2.1 text \"[i]\"",
+   "source": "Incursion (2021-23)",
+   "text": {
+    "en": "Pass gradually from one shape of the mouth to the other; the letters are phonetic (IPA).",
+    "es": "Pasar gradualmente de una forma de la boca a la otra; las letras son fonéticas (AFI).",
+    "nb": "Gå gradvis fra den ene munnformen til den andre; bokstavene er fonetiske (IPA).",
+    "de": "Allmählich von einer Mundform zur anderen übergehen; die Buchstaben sind phonetisch (IPA)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-orq/multiphonic",
+   "key": "multiphonic",
+   "name": "multiphonic",
+   "axis": "sound",
+   "sign": "native",
+   "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nst 0.4-2.8 note F3 ; 0.4-2.8 note C4 ; 0.4-2.8 note E4",
+   "text": {
+    "en": "Several pitches at once from one instrument or one voice.",
+    "es": "Varias alturas a la vez en un solo instrumento o una sola voz.",
+    "nb": "Flere toner samtidig fra ett instrument eller én stemme.",
+    "de": "Mehrere Tonhöhen zugleich auf einem Instrument oder in einer Stimme."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
   },
   {
    "id": "00-orq/resultant",
@@ -53,6 +194,8 @@
    "sign": "native",
    "sco": "resultant",
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nel 0.2-2.8 haze",
+   "source": "Incursion (2021-23); Adler-McKean 2020 p. 92",
    "text": {
     "en": "Resultant tone: nobody plays it, it comes from the sounds that meet (feedback, multiphonics, combination tones).",
     "es": "Tono resultante: nadie lo toca, surge de los sonidos que se encuentran (feedback, multifónicos, tonos de combinación).",
@@ -63,9 +206,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nel 0.2-2.8 haze",
-   "source": "Incursion (2021-23); Adler-McKean 2020 p. 92"
+   ]
   },
   {
    "id": "00-orq/travel",
@@ -87,6 +228,26 @@
     "de": "Allmählich vom ersten zum zweiten Zustand übergehen, entlang des Pfeils."
    },
    "draft": [
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-orq/whistle",
+   "key": "whistle",
+   "name": "whistle",
+   "axis": "voice",
+   "sign": "native",
+   "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.whistle]'2",
+   "text": {
+    "en": "Whistle.",
+    "es": "Silbido.",
+    "nb": "Plystring.",
+    "de": "Pfeifen."
+   },
+   "draft": [
+    "en",
     "nb",
     "de"
    ]

@@ -1,6 +1,7 @@
 ---
 type: technique
 key: valve-part
+of: 00-orq/closure
 name: part of a valve
 axis: valves
 order: 1.6

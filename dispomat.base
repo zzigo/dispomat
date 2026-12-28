@@ -3,8 +3,12 @@ filters:
     - 'type == "technique"'
     - 'type == "phrase"'
     - 'type == "table"'
+    - 'type == "dataset"'
     - 'type == "instrument"'
     - 'type == "family"'
+    - 'file.ext == "svg"'
+formulas:
+  drawing: 'file.asLink()'
 properties:
   note.sco:
     displayName: "SCO"
@@ -24,6 +28,7 @@ views:
       - img
       - name
       - alias
+      - of
       - axis
       - states
       - print
@@ -50,9 +55,24 @@ views:
       - file.name
       - name
       - file.folder
+  - type: cards
+    name: "Gallery"
+    filters: 'file.ext == "svg"'
+    image: formula.drawing
+    imageFit: contain
+    imageAspectRatio: 0.6
+    cardSize: 170
+    groupBy:
+      property: file.folder
+      direction: ASC
+    sort:
+      - property: file.name
+        direction: ASC
+    order:
+      - file.basename
   - type: table
     name: "Instruments"
-    filters: 'type != "technique"'
+    filters: 'file.ext == "md" && type != "technique"'
     sort:
       - property: file.folder
         direction: ASC

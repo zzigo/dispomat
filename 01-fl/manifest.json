@@ -31,6 +31,7 @@
   {
    "id": "01-fl/air",
    "key": "air",
+   "of": "00-orq/air",
    "name": "air attack",
    "axis": "sound",
    "sign": "glyph",
@@ -81,6 +82,7 @@
   {
    "id": "01-fl/bisel",
    "key": "bisel",
+   "of": "00-orq/closure",
    "alias": [
     "mouthpiece"
    ],
@@ -95,15 +97,15 @@
    "common": false,
    "symbols": [
     {
-     "file": "bisel-open.svg",
+     "file": "closure-open.svg",
      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/></svg>"
     },
     {
-     "file": "bisel-half.svg",
+     "file": "closure-half.svg",
      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 18A32 32 0 0 1 50 82Z\" fill=\"#000\"/></svg>"
     },
     {
-     "file": "bisel-closed.svg",
+     "file": "closure-closed.svg",
      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"35\" fill=\"#000\"/></svg>"
     }
    ],

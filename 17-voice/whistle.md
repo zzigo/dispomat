@@ -1,6 +1,7 @@
 ---
 type: technique
 key: whistle
+of: 00-orq/whistle
 name: whistle
 axis: phonation
 order: 11
@@ -11,22 +12,6 @@ source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]
 ---
-
-## en
-
-Whistle.
-
-## es
-
-Silbido.
-
-## nb
-
-Plystring.
-
-## de
-
-Pfeifen.
 
 ## example
 

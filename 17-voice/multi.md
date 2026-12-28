@@ -1,6 +1,7 @@
 ---
 type: technique
 key: multi
+of: 00-orq/multiphonic
 name: multiphonic
 axis: phonation
 order: 9

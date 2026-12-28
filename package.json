@@ -3,5 +3,9 @@
   "private": true,
   "license": "CC-BY-4.0 AND 0BSD",
   "type": "module",
-  "scripts": {"build": "node build.mjs", "test": "node build.mjs --check"}
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs --check",
+    "draw": "node build.mjs && cd ../../26-syno-web && npx tsx scripts/dispomat-draw.ts ../packages/dispomat && cd ../packages/dispomat && python3 tools/outline.py ../../26-syno-web/src/packages/sco/fonts && node build.mjs"
+  }
 }

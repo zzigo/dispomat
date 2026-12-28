@@ -1,6 +1,7 @@
 ---
 type: technique
 key: split-tone
+of: 00-orq/multiphonic
 alias: [split, spaltklang]
 name: split tone
 axis: embouchure

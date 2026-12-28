@@ -1,6 +1,7 @@
 ---
 type: technique
 key: whistle
+of: 00-orq/whistle
 name: whistle
 axis: voice
 order: 7
@@ -11,22 +12,6 @@ source: Incursion (2021-23)
 draft: [en, nb, de]
 tags: [orq/tu]
 ---
-
-## en
-
-Whistle.
-
-## es
-
-Silbido.
-
-## nb
-
-Plystring.
-
-## de
-
-Pfeifen.
 
 ## example
 

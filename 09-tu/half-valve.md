@@ -1,6 +1,7 @@
 ---
 type: technique
 key: half-valve
+of: 00-orq/closure
 name: state of a valve
 axis: valves
 order: 1.5

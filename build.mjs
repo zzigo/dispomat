@@ -1,6 +1,6 @@
 // Reads the notes and writes manifest.json: one for the whole vault, one for each folder that has techniques.
 // node build.mjs writes; node build.mjs --check only reports.
-import {readdirSync, readFileSync, writeFileSync, existsSync} from 'node:fs';
+import {readdirSync, readFileSync, writeFileSync, existsSync, unlinkSync} from 'node:fs';
 import {join, dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
@@ -37,7 +37,9 @@ function rowsOf(body, where) {
   return rows.map(r => Object.fromEntries(names.map((n, i) => [n, r[i]]).filter(([, v]) => v)));
 }
 
-const folders = {}, techniques = [], phrases = [], tables = [];
+/** A note as it is written, before its parent is read: kept apart, so an instance can be told from what it takes. */
+const written = new Map();
+const folders = {}, techniques = [], phrases = [], tables = [], datasets = [];
 for (const folder of readdirSync(root).filter(f => /^\d\d-/.test(f)).sort()) {
   const files = readdirSync(join(root, folder)).sort(), taken = new Map();
   for (const file of files.filter(f => f.endsWith('.md') && !/\.(notes|sources)\.md$/.test(f))) {
@@ -61,34 +63,94 @@ for (const folder of readdirSync(root).filter(f => /^\d\d-/.test(f)).sort()) {
       if (String(d.publish) !== 'false') tables.push(clean({id: `${folder}/${d.key}`, key: d.key, name: d.name, source: d.source, rows: rowsOf(body, where)}));
       continue;
     }
-    if (d.type !== 'technique') { problems.push(`${where}: type is technique, phrase, table, instrument or family`); continue; }
+    // Many items kept elsewhere (411 multiphonics): the note says what they are and where they are read.
+    if (d.type === 'dataset') {
+      if (file !== `${d.key}.md` || !/^https:\/\//.test(d.data ?? '') || !d.license || !d.source) problems.push(`${where}: a dataset is named by its key and has data (https), source and license`);
+      datasets.push(clean({id: `${folder}/${d.key}`, key: d.key, name: d.name, technique: d.technique, data: d.data, media: d.media, drawn: d.drawn, count: Number(d.count) || undefined, unit: d.unit, source: d.source, license: d.license}));
+      continue;
+    }
+    if (d.type !== 'technique') { problems.push(`${where}: type is technique, phrase, table, dataset, instrument or family`); continue; }
     if (!d.key || !/^\w[\w-]*$/.test(d.key)) problems.push(`${where}: key is one word, e.g. msp`);
-    if (!SIGNS.includes(d.sign)) problems.push(`${where}: sign is one of ${SIGNS.join(' ')}`);
+    if (file !== `${d.key}.md`) problems.push(`${where}: a technique is named by its key`);
     for (const k of [d.key, ...(d.alias ?? [])]) { if (taken.has(k)) problems.push(`${where}: "${k}" is already ${taken.get(k)}`); taken.set(k, file); }
     const s = sections(body), text = clean(Object.fromEntries(LANGS.map(l => [l, s[l] || undefined])));
-    if (!text.en) problems.push(`${where}: needs an ## en section`);
-    // Files that share the note's name belong to it: bisel.md, bisel-half.svg, bisel.mp3.
-    const own = files.filter(f => f !== file && new RegExp(`^${d.key}(-[\\w]+)?\\.\\w+$`).test(f));
+    // Files that share the note's name belong to it: bisel.md, bisel-half.svg, bisel.mp3. A longer key takes its own first: air.md, air-pressure.svg.
+    const longer = files.filter(f => f.endsWith('.md') && f.startsWith(`${d.key}-`)).map(f => f.slice(0, -3));
+    const own = files.filter(f => f !== file && new RegExp(`^${d.key}(-[\\w-]+)?\\.\\w+$`).test(f) && !longer.some(k => f === `${k}${f.slice(f.lastIndexOf('.'))}` || f.startsWith(`${k}-`)));
     const symbols = own.filter(f => /\.svg$/i.test(f)), media = own.filter(f => AUDIO.test(f));
-    for (const st of d.states ?? []) if (!symbols.some(f => f.startsWith(`${d.key}-${st}.`))) problems.push(`${where}: no symbol for the state "${st}"`);
-    if (d.sign === 'glyph' && !symbols.length) problems.push(`${where}: a glyph needs ${d.key}.svg`);
-    for (const f of symbols.filter(f => /\.svg$/i.test(f))) if (/<script|\son\w+=|<foreignObject|javascript:|(?:href|src)=["'](?!#)/i.test(readFileSync(join(root, folder, f), 'utf8'))) problems.push(`${folder}/${f}: an SVG holds shapes only, no scripts or outside links`);
-    techniques.push(clean({id: `${folder}/${d.key}`, key: d.key, alias: d.alias, name: d.name, term: d.term, order: d.order ? Number(d.order) : undefined, axis: d.axis, sign: d.sign, print: d.print, states: d.states, sco: d.sco, common: d.common, symbols: symbols.length ? inOrder(symbols, d.states).map(f => ({file: f, svg: readFileSync(join(root, folder, f), 'utf8').trim()})) : undefined, media, link: d.link, text, draft: d.draft, example: s.example?.match(/```sco\n([\s\S]*?)```/)?.[1].trim(), source: d.source, license: d.license}));
+    for (const f of symbols) if (/<script|\son\w+=|<foreignObject|javascript:|(?:href|src)=["'](?!#)/i.test(readFileSync(join(root, folder, f), 'utf8'))) problems.push(`${folder}/${f}: an SVG holds shapes only, no scripts or outside links`);
+    written.set(`${folder}/${d.key}`, {where, folder, d, text, example: s.example?.match(/^```\w*\n([\s\S]*?)\n```/)?.[1] ?? s.example, symbols: symbols.map(f => ({file: f, svg: readFileSync(join(root, folder, f), 'utf8').trim()})), media: media.map(f => `${folder}/${f}`)});
   }
   if (!folders[folder]?.key) problems.push(`${folder}: needs ${folder}.md`);
 }
 for (const [f, v] of Object.entries(folders)) if (v.inherits && !folders[v.inherits]) problems.push(`${f}: inherits from ${v.inherits}, which does not exist`);
 
+/**
+ * of: folder/key makes a note an instance: it takes what it does not write. The picture is one thing (SVG files, print, glyph or example):
+ * one of its own replaces the whole picture of the parent; states: chooses among the parent's drawings, and a drawing of its own wins state by state.
+ * Never taken: key, alias, sco, common, link, and what is its parent's own business.
+ */
+const resolved = new Map();
+function resolve(id, from = []) {
+  if (resolved.has(id)) return resolved.get(id);
+  const n = written.get(id);
+  if (!n) return undefined;
+  const {d, where} = n;
+  if (from.includes(id)) { problems.push(`${where}: of runs in a circle (${[...from, id].join(' > ')})`); return undefined; }
+  const up = d.of ? resolve(d.of, [...from, id]) : undefined;
+  if (d.of && !up) { if (!written.has(d.of)) problems.push(`${where}: of names ${d.of}, which does not exist`); }
+  const taken = LANGS.filter(l => !n.text[l] && up?.text[l]), text = clean(Object.fromEntries(LANGS.map(l => [l, n.text[l] ?? up?.text[l]])));
+  const states = d.states ?? (n.symbols.length || d.print || d.glyph || n.example ? undefined : up?.states);
+  const ofState = (list, st) => list?.find(x => x.file.replace(/\.svg$/i, '').endsWith(`-${st}`));
+  let symbols = n.symbols;
+  if (d.states) symbols = d.states.map(st => ofState(n.symbols, st) ?? ofState(up?.symbols, st) ?? (problems.push(`${where}: no symbol for the state "${st}"`), undefined)).filter(Boolean);
+  else if (!symbols.length && !d.print && !d.glyph && !n.example) symbols = up?.symbols ?? [];
+  const drawn = symbols.length || d.print || d.glyph, sign = d.sign ?? up?.sign;
+  const t = clean({
+    id, key: d.key, of: d.of, alias: d.alias, name: d.name ?? up?.name, term: d.term ?? up?.term, order: Number(d.order ?? up?.order) || undefined, axis: d.axis ?? up?.axis, sign,
+    print: d.print ?? (n.symbols.length || d.glyph || n.example || d.states ? undefined : up?.print), states, sco: d.sco, common: d.common,
+    glyph: d.glyph ? {set: d.glyph.split(' ')[0], code: d.glyph.split(' ')[1]} : drawn || n.example ? undefined : up?.glyph,
+    symbols: symbols.length ? symbols : undefined, media: n.media.length ? n.media : undefined, syno: d.syno,
+    link: d.link, example: n.example ?? (drawn ? undefined : up?.example), source: d.source, license: d.license ?? (n.symbols.length ? undefined : up?.license),
+    text, draft: [...new Set([...(d.draft ?? []).filter(l => !taken.includes(l)), ...(up?.draft ?? []).filter(l => taken.includes(l))])],
+  });
+  if (!SIGNS.includes(sign)) problems.push(`${where}: sign is one of ${SIGNS.join(' ')}`);
+  if (!text.en) problems.push(`${where}: needs an ## en section, its own or its parent's`);
+  if (sign === 'glyph' && !symbols.length && !t.glyph) problems.push(`${where}: a glyph needs ${d.key}.svg or glyph: set code`);
+  if (up) for (const l of LANGS) if (n.text[l] && n.text[l] === up.text[l]) problems.push(`${where}: ## ${l} repeats ${d.of}; delete it, an instance writes only what changes`);
+  resolved.set(id, t);
+  return t;
+}
+for (const id of written.keys()) { const t = resolve(id); if (t) techniques.push(t); }
+// The same drawing or the same words in two notes that do not know each other is a copy waiting to drift apart.
+const seen = new Map(), family = id => { let at = id; for (const been = new Set(); written.get(at)?.d.of && !been.has(at); at = written.get(at).d.of) been.add(at); return at; };
+const warnings = [];
+for (const [id, n] of written) for (const [what, value] of [...n.symbols.map(x => [x.file, x.svg]), ...LANGS.filter(l => n.text[l]).map(l => [`## ${l}`, n.text[l]])]) {
+  const first = seen.get(value);
+  if (!first) seen.set(value, {id, what});
+  else if (first.id !== id) warnings.push(`${id} ${what} repeats ${first.id} ${first.what}${family(first.id) === family(id) ? '' : ': one should be an instance (of:) of the other'}`);
+}
+
 phrases.sort((a, b) => a.order - b.order);
-const out = {'manifest.json': {version: 'dispomat/0', folders, techniques, phrases, ...(tables.length ? {tables} : {})}};
+const out = {'manifest.json': {version: 'dispomat/0', folders, techniques, phrases, ...(tables.length ? {tables} : {}), ...(datasets.length ? {datasets} : {})}};
 if (phrases.length) out['00-globals/manifest.json'] = {version: 'dispomat/0', folders: {'00-globals': folders['00-globals']}, techniques: [], phrases};
-for (const f of new Set(techniques.map(t => t.id.split('/')[0]))) out[`${f}/manifest.json`] = {version: 'dispomat/0', folders: {[f]: folders[f]}, techniques: techniques.filter(t => t.id.startsWith(f + '/')), ...(tables.some(t => t.id.startsWith(f + '/')) ? {tables: tables.filter(t => t.id.startsWith(f + '/'))} : {})};
-const check = process.argv.includes('--check');
+for (const f of new Set(techniques.map(t => t.id.split('/')[0]))) out[`${f}/manifest.json`] = {version: 'dispomat/0', folders: {[f]: folders[f]}, techniques: techniques.filter(t => t.id.startsWith(f + '/')), ...(tables.some(t => t.id.startsWith(f + '/')) ? {tables: tables.filter(t => t.id.startsWith(f + '/'))} : {}), ...(datasets.some(t => t.id.startsWith(f + '/')) ? {datasets: datasets.filter(t => t.id.startsWith(f + '/'))} : {})};
+// How SCO draws the techniques that have no drawing of their own (tools/, npm run draw), for whoever shows the catalogue without SCO.
+const pictured = techniques.filter(t => !t.symbols && !t.print && !t.glyph && t.example), checking = process.argv.includes('--check');
+const drawings = (existsSync(join(root, 'previews')) ? readdirSync(join(root, 'previews')).filter(f => f.endsWith('.svg')).sort() : []).filter(f => {
+  if (pictured.some(t => `${t.id.replace('/', '--')}.svg` === f)) return true;
+  // A generated picture nobody needs any more.
+  if (checking) problems.push(`previews/${f}: no technique needs it, run npm run build`); else unlinkSync(join(root, 'previews', f));
+  return false;
+});
+for (const t of pictured) if (!drawings.includes(`${t.id.replace('/', '--')}.svg`)) warnings.push(`${t.id} has no preview: npm run draw`);
+out['previews.json'] = Object.fromEntries(drawings.map(f => [f.slice(0, -4).replace('--', '/'), readFileSync(join(root, 'previews', f), 'utf8').trim()]));
 for (const [p, v] of Object.entries(out)) {
   const text = JSON.stringify(v, null, 1) + '\n', at = join(root, p);
-  if (check) { if (!existsSync(at) || readFileSync(at, 'utf8') !== text) problems.push(`${p}: out of date, run npm run build`); }
+  if (checking) { if (!existsSync(at) || readFileSync(at, 'utf8') !== text) problems.push(`${p}: out of date, run npm run build`); }
   else if (!problems.length) writeFileSync(at, text);
 }
 for (const p of problems) console.error(p);
-console.log(`${Object.keys(folders).length} folders, ${techniques.length} techniques, ${phrases.length} phrases, ${tables.length} tables, ${problems.length} problems`);
+for (const w of warnings) console.error(`? ${w}`);
+console.log(`${Object.keys(folders).length} folders, ${techniques.length} techniques, ${phrases.length} phrases, ${tables.length} tables, ${datasets.length} datasets, ${techniques.filter(t => t.of).length} instances, ${warnings.length} warnings, ${problems.length} problems`);
 process.exit(problems.length ? 1 : 0);

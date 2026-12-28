@@ -1,6 +1,7 @@
 ---
 type: technique
 key: voice
+of: 17-voice/sing
 name: voice
 axis: voice
 order: 6

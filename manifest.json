@@ -38,6 +38,19 @@
     "de": "alle"
    }
   },
+  "00-sonova": {
+   "code": "00",
+   "key": "sonova",
+   "instrument": "sound objects",
+   "abrev": "sonova",
+   "family": "electronics",
+   "inherits": "00-orq",
+   "names": {
+    "es": "objetos sonoros",
+    "nb": "lydobjekter",
+    "de": "Klangobjekte"
+   }
+  },
   "00-strings": {
    "code": "00",
    "key": "strings",
@@ -418,6 +431,23 @@
     "nb": "kontrabass",
     "de": "Kontrabass"
    }
+  },
+  "30-el": {
+   "code": "30",
+   "key": "el",
+   "instrument": "electronics",
+   "abrev": "el",
+   "family": "electronics",
+   "sco": [
+    "el",
+    "els"
+   ],
+   "inherits": "00-sonova",
+   "names": {
+    "es": "electrónica",
+    "nb": "elektronikk",
+    "de": "Elektronik"
+   }
   }
  },
  "techniques": [
@@ -438,6 +468,7 @@
      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 14\" data-anchor-x=\"0\" data-anchor-y=\"7\"><g fill=\"none\" stroke=\"#000\" stroke-width=\"0.9\"><circle cx=\"2.6\" cy=\"7\" r=\"2\"/><path d=\"M29 2.5L4.6 7L29 11.5\"/><path d=\"M35 2.5L59.4 7L35 11.5\"/><circle cx=\"61.4\" cy=\"7\" r=\"2\"/></g></svg>"
     }
    ],
+   "example": "vn[n5 c d]:n4 o<mf",
    "text": {
     "en": "Begin from silence, or fade until nothing is heard, where the hairpin has a small circle.",
     "es": "Empezar desde el silencio, o disminuir hasta que no se oiga nada, donde el regulador tiene un círculo pequeño.",
@@ -447,8 +478,148 @@
    "draft": [
     "nb",
     "de"
+   ]
+  },
+  {
+   "id": "00-orq/air",
+   "key": "air",
+   "name": "air",
+   "axis": "sound",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "air.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><rect x=\"25\" y=\"25\" width=\"50\" height=\"50\" fill=\"#000\"/></svg>"
+    }
    ],
-   "example": "vn[n5 c d]:n4 o<mf"
+   "text": {
+    "en": "Breath, with no pitched tone.",
+    "es": "Aire, sin sonido de altura definida.",
+    "nb": "Luft, uten tone med bestemt høyde.",
+    "de": "Luft, ohne Ton mit bestimmter Höhe."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-orq/closure",
+   "key": "closure",
+   "name": "how far it is closed",
+   "axis": "closure",
+   "sign": "glyph",
+   "states": [
+    "open",
+    "quarter",
+    "half",
+    "three-quarter",
+    "closed"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "closure-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/></svg>"
+    },
+    {
+     "file": "closure-quarter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 50L50 18A32 32 0 0 1 82 50Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "closure-half.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 18A32 32 0 0 1 50 82Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "closure-three-quarter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 50L50 18A32 32 0 1 1 18 50Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "closure-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"35\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "text": {
+    "en": "How far a hole, a key, a valve or the mouth is closed: ○ open, ● closed, the filled part in between.",
+    "es": "Cuánto se cierra un agujero, una llave, una válvula o la boca: ○ abierto, ● cerrado; en el medio, la parte llena.",
+    "nb": "Hvor mye et hull, en klaff, en ventil eller munnen er lukket: ○ åpen, ● lukket, den fylte delen imellom.",
+    "de": "Wie weit ein Loch, eine Klappe, ein Ventil oder der Mund geschlossen ist: ○ offen, ● geschlossen, dazwischen der gefüllte Teil."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-orq/envelope",
+   "key": "envelope",
+   "name": "thickness of a line",
+   "axis": "intensity",
+   "sign": "native",
+   "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nst 0.3-1.4 note F3 v1>9 ; 1.4-2.8 note F3 v9>1",
+   "source": "Incursion (2021-23)",
+   "text": {
+    "en": "The thickness of the line is the loudness: it swells and thins with the sound.",
+    "es": "El grosor de la línea es la intensidad: engorda y se afina con el sonido.",
+    "nb": "Tykkelsen på linjen er styrken: den svulmer og smalner med lyden.",
+    "de": "Die Dicke der Linie ist die Lautstärke: Sie schwillt an und wird dünner mit dem Klang."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-orq/mouth-shape",
+   "key": "mouth-shape",
+   "name": "from one sound of the mouth to the next",
+   "order": 5.5,
+   "axis": "embouchure",
+   "sign": "native",
+   "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nbell 0 text \"[o]\" ; 1-2 arrow level ; 2.1 text \"[i]\"",
+   "source": "Incursion (2021-23)",
+   "text": {
+    "en": "Pass gradually from one shape of the mouth to the other; the letters are phonetic (IPA).",
+    "es": "Pasar gradualmente de una forma de la boca a la otra; las letras son fonéticas (AFI).",
+    "nb": "Gå gradvis fra den ene munnformen til den andre; bokstavene er fonetiske (IPA).",
+    "de": "Allmählich von einer Mundform zur anderen übergehen; die Buchstaben sind phonetisch (IPA)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-orq/multiphonic",
+   "key": "multiphonic",
+   "name": "multiphonic",
+   "axis": "sound",
+   "sign": "native",
+   "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nst 0.4-2.8 note F3 ; 0.4-2.8 note C4 ; 0.4-2.8 note E4",
+   "text": {
+    "en": "Several pitches at once from one instrument or one voice.",
+    "es": "Varias alturas a la vez en un solo instrumento o una sola voz.",
+    "nb": "Flere toner samtidig fra ett instrument eller én stemme.",
+    "de": "Mehrere Tonhöhen zugleich auf einem Instrument oder in einer Stimme."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
   },
   {
    "id": "00-orq/resultant",
@@ -459,6 +630,8 @@
    "sign": "native",
    "sco": "resultant",
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nel 0.2-2.8 haze",
+   "source": "Incursion (2021-23); Adler-McKean 2020 p. 92",
    "text": {
     "en": "Resultant tone: nobody plays it, it comes from the sounds that meet (feedback, multiphonics, combination tones).",
     "es": "Tono resultante: nadie lo toca, surge de los sonidos que se encuentran (feedback, multifónicos, tonos de combinación).",
@@ -469,9 +642,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nel 0.2-2.8 haze",
-   "source": "Incursion (2021-23); Adler-McKean 2020 p. 92"
+   ]
   },
   {
    "id": "00-orq/travel",
@@ -498,6 +669,951 @@
    ]
   },
   {
+   "id": "00-orq/whistle",
+   "key": "whistle",
+   "name": "whistle",
+   "axis": "voice",
+   "sign": "native",
+   "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.whistle]'2",
+   "text": {
+    "en": "Whistle.",
+    "es": "Silbido.",
+    "nb": "Plystring.",
+    "de": "Pfeifen."
+   },
+   "draft": [
+    "en",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-sonova/accumulation-complex",
+   "key": "accumulation-complex",
+   "name": "complex",
+   "order": 35,
+   "axis": "accumulation",
+   "sign": "glyph",
+   "sco": "sonova E049",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E049"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E049",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Accumulation: complex.",
+    "es": "Acumulación: compleja."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/accumulation-dystonic",
+   "key": "accumulation-dystonic",
+   "name": "dystonic",
+   "order": 34,
+   "axis": "accumulation",
+   "sign": "glyph",
+   "sco": "sonova E046",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E046"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E046",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Accumulation: dystonic.",
+    "es": "Acumulación: distónica."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/accumulation-pitched",
+   "key": "accumulation-pitched",
+   "name": "pitched",
+   "order": 33,
+   "axis": "accumulation",
+   "sign": "glyph",
+   "sco": "sonova E043",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E043"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E043",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Accumulation: pitched.",
+    "es": "Acumulación: tónica."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/brightness-dark",
+   "key": "brightness-dark",
+   "name": "dark",
+   "order": 27,
+   "axis": "brightness",
+   "sign": "glyph",
+   "sco": "sonova E0B2",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E0B2"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E0B2",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Spectral brightness: dark.",
+    "es": "Brillo espectral: oscuro."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/brightness-middle",
+   "key": "brightness-middle",
+   "name": "middle",
+   "order": 28,
+   "axis": "brightness",
+   "sign": "glyph",
+   "sco": "sonova E0B3",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E0B3"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E0B3",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Spectral brightness: middle.",
+    "es": "Brillo espectral: medio."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/brightness-very-bright",
+   "key": "brightness-very-bright",
+   "name": "very bright",
+   "order": 29,
+   "axis": "brightness",
+   "sign": "glyph",
+   "sco": "sonova E0B4",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E0B4"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E0B4",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Spectral brightness: very bright.",
+    "es": "Brillo espectral: muy brillante."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/complex-component",
+   "key": "complex-component",
+   "name": "complex component",
+   "order": 6,
+   "axis": "mass",
+   "sign": "glyph",
+   "sco": "sonova E015",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E015"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E015",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Mass: complex component.",
+    "es": "Masa: componente complejo."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/complex",
+   "key": "complex",
+   "name": "complex",
+   "order": 3,
+   "axis": "mass",
+   "sign": "glyph",
+   "sco": "sonova E012",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E012"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E012",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Mass: complex.",
+    "es": "Masa: compleja."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/double-thickness",
+   "key": "double-thickness",
+   "name": "double thickness",
+   "order": 10,
+   "axis": "sustain",
+   "sign": "glyph",
+   "sco": "sonova E073",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E073"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E073",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Sustain: double thickness.",
+    "es": "Prolongación: doble grosor."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/dystonic-component",
+   "key": "dystonic-component",
+   "name": "dystonic component",
+   "order": 5,
+   "axis": "mass",
+   "sign": "glyph",
+   "sco": "sonova E014",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E014"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E014",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Mass: dystonic component.",
+    "es": "Masa: componente distónico."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/dystonic",
+   "key": "dystonic",
+   "name": "dystonic",
+   "order": 2,
+   "axis": "mass",
+   "sign": "glyph",
+   "sco": "sonova E011",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E011"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E011",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Mass: dystonic.",
+    "es": "Masa: distónica."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/ending-resonating",
+   "key": "ending-resonating",
+   "name": "resonating ending",
+   "order": 26,
+   "axis": "onset",
+   "sign": "glyph",
+   "sco": "sonova E0AD",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E0AD"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E0AD",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Onset and ending: resonating ending.",
+    "es": "Ataque y final: final resonante."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/ending-soft",
+   "key": "ending-soft",
+   "name": "soft ending",
+   "order": 25,
+   "axis": "onset",
+   "sign": "glyph",
+   "sco": "sonova E0AC",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E0AC"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E0AC",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Onset and ending: soft ending.",
+    "es": "Ataque y final: final suave."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/glissando-down",
+   "key": "glissando-down",
+   "name": "glissando down",
+   "order": 12,
+   "axis": "sustain",
+   "sign": "glyph",
+   "sco": "sonova E075",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E075"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E075",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Sustain: glissando down.",
+    "es": "Prolongación: glissando ↓."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/glissando-up",
+   "key": "glissando-up",
+   "name": "glissando up",
+   "order": 11,
+   "axis": "sustain",
+   "sign": "glyph",
+   "sco": "sonova E074",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E074"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E074",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Sustain: glissando up.",
+    "es": "Prolongación: glissando ↑."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/grain-large",
+   "key": "grain-large",
+   "name": "large",
+   "order": 32,
+   "axis": "grain",
+   "sign": "glyph",
+   "sco": "sonova E0C7",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E0C7"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E0C7",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Grain: large.",
+    "es": "Grano: grande."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/grain-moderate",
+   "key": "grain-moderate",
+   "name": "moderate",
+   "order": 31,
+   "axis": "grain",
+   "sign": "glyph",
+   "sco": "sonova E0C4",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E0C4"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E0C4",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Grain: moderate.",
+    "es": "Grano: moderado."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/grain-small",
+   "key": "grain-small",
+   "name": "small",
+   "order": 30,
+   "axis": "grain",
+   "sign": "glyph",
+   "sco": "sonova E0C1",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E0C1"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E0C1",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Grain: small.",
+    "es": "Grano: pequeño."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/impulse-gliss-down",
+   "key": "impulse-gliss-down",
+   "name": "impulse gliss. down",
+   "order": 17,
+   "axis": "impulse",
+   "sign": "glyph",
+   "sco": "sonova E055",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E055"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E055",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Impulse: impulse gliss. down.",
+    "es": "Impulso: impulso gliss. ↓."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/impulse-gliss-up",
+   "key": "impulse-gliss-up",
+   "name": "impulse gliss. up",
+   "order": 16,
+   "axis": "impulse",
+   "sign": "glyph",
+   "sco": "sonova E054",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E054"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E054",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Impulse: impulse gliss. up.",
+    "es": "Impulso: impulso gliss. ↑."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/iterated-gliss-down",
+   "key": "iterated-gliss-down",
+   "name": "iterated gliss. down",
+   "order": 14,
+   "axis": "sustain",
+   "sign": "glyph",
+   "sco": "sonova E07B",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E07B"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E07B",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Sustain: iterated gliss. down.",
+    "es": "Prolongación: iterada gliss. ↓."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/iterated-gliss-up",
+   "key": "iterated-gliss-up",
+   "name": "iterated gliss. up",
+   "order": 13,
+   "axis": "sustain",
+   "sign": "glyph",
+   "sco": "sonova E07A",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E07A"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E07A",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Sustain: iterated gliss. up.",
+    "es": "Prolongación: iterada gliss. ↑."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/iterated",
+   "key": "iterated",
+   "name": "iterated",
+   "order": 9,
+   "axis": "sustain",
+   "sign": "glyph",
+   "sco": "sonova E071",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E071"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E071",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Sustain: iterated.",
+    "es": "Prolongación: iterada."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/onset-brusque",
+   "key": "onset-brusque",
+   "name": "brusque",
+   "order": 19,
+   "axis": "onset",
+   "sign": "glyph",
+   "sco": "sonova E0A0",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E0A0"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E0A0",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Onset and ending: brusque.",
+    "es": "Ataque y final: brusco."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/onset-gradual",
+   "key": "onset-gradual",
+   "name": "gradual",
+   "order": 23,
+   "axis": "onset",
+   "sign": "glyph",
+   "sco": "sonova E0A4",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E0A4"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E0A4",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Onset and ending: gradual.",
+    "es": "Ataque y final: gradual."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/onset-marked",
+   "key": "onset-marked",
+   "name": "marked",
+   "order": 21,
+   "axis": "onset",
+   "sign": "glyph",
+   "sco": "sonova E0A2",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E0A2"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E0A2",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Onset and ending: marked.",
+    "es": "Ataque y final: marcado."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/onset-none",
+   "key": "onset-none",
+   "name": "no onset",
+   "order": 24,
+   "axis": "onset",
+   "sign": "glyph",
+   "sco": "sonova E0A5",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E0A5"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E0A5",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Onset and ending: no onset.",
+    "es": "Ataque y final: sin ataque."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/onset-sharp",
+   "key": "onset-sharp",
+   "name": "sharp",
+   "order": 20,
+   "axis": "onset",
+   "sign": "glyph",
+   "sco": "sonova E0A1",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E0A1"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E0A1",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Onset and ending: sharp.",
+    "es": "Ataque y final: agudo."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/onset-swelled",
+   "key": "onset-swelled",
+   "name": "swelled",
+   "order": 22,
+   "axis": "onset",
+   "sign": "glyph",
+   "sco": "sonova E0A3",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E0A3"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E0A3",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Onset and ending: swelled.",
+    "es": "Ataque y final: hinchado."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/pitched-component",
+   "key": "pitched-component",
+   "name": "pitched component",
+   "order": 4,
+   "axis": "mass",
+   "sign": "glyph",
+   "sco": "sonova E013",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E013"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E013",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Mass: pitched component.",
+    "es": "Masa: componente tónico."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/pitched",
+   "key": "pitched",
+   "name": "pitched",
+   "order": 1,
+   "axis": "mass",
+   "sign": "glyph",
+   "sco": "sonova E010",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E010"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E010",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Mass: pitched.",
+    "es": "Masa: tónica."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/repetition",
+   "key": "repetition",
+   "name": "repetition",
+   "order": 18,
+   "axis": "impulse",
+   "sign": "glyph",
+   "sco": "sonova E088",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E088"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E088",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Impulse: repetition.",
+    "es": "Impulso: repetición."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/staccato-point",
+   "key": "staccato-point",
+   "name": "staccato point",
+   "order": 15,
+   "axis": "impulse",
+   "sign": "glyph",
+   "sco": "sonova E080",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E080"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E080",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Impulse: staccato point.",
+    "es": "Impulso: staccato."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/sustained",
+   "key": "sustained",
+   "name": "sustained",
+   "order": 8,
+   "axis": "sustain",
+   "sign": "glyph",
+   "sco": "sonova E070",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E070"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E070",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Sustain: sustained.",
+    "es": "Prolongación: sostenida."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/vacillating-iterated",
+   "key": "vacillating-iterated",
+   "name": "iterated",
+   "order": 37,
+   "axis": "vacillating",
+   "sign": "glyph",
+   "sco": "sonova E03A",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E03A"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E03A",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Vacillating sustain: iterated.",
+    "es": "Prolongación vacilante: iterada."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/vacillating-sustained",
+   "key": "vacillating-sustained",
+   "name": "sustained",
+   "order": 36,
+   "axis": "vacillating",
+   "sign": "glyph",
+   "sco": "sonova E037",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E037"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E037",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Vacillating sustain: sustained.",
+    "es": "Prolongación vacilante: sostenida."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "id": "00-sonova/white-noise",
+   "key": "white-noise",
+   "name": "white noise",
+   "order": 7,
+   "axis": "mass",
+   "sign": "glyph",
+   "sco": "sonova E02E",
+   "common": false,
+   "glyph": {
+    "set": "sonova",
+    "code": "E02E"
+   },
+   "example": "@el el\n§ 2\nel 0.2-1.8 sonova E02E",
+   "source": "Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms",
+   "license": "used with permission, outline not distributed",
+   "text": {
+    "en": "Mass: white noise.",
+    "es": "Masa: ruido blanco."
+   },
+   "draft": [
+    "en",
+    "es"
+   ]
+  },
+  {
    "id": "00-strings/msp",
    "key": "msp",
    "alias": [
@@ -510,6 +1626,7 @@
    "print": "msp",
    "sco": "asp",
    "common": false,
+   "example": "vn[n5 c.asp d]:n4",
    "text": {
     "en": "Bow almost on the bridge.",
     "es": "Arco casi sobre el puente.",
@@ -519,8 +1636,7 @@
    "draft": [
     "nb",
     "de"
-   ],
-   "example": "vn[n5 c.asp d]:n4"
+   ]
   },
   {
    "id": "00-strings/mst",
@@ -535,6 +1651,7 @@
    "print": "mst",
    "sco": "ast",
    "common": false,
+   "example": "vn[n5 c.ast d]:n4",
    "text": {
     "en": "Bow well over the fingerboard.",
     "es": "Arco bien sobre el diapasón.",
@@ -544,8 +1661,7 @@
    "draft": [
     "nb",
     "de"
-   ],
-   "example": "vn[n5 c.ast d]:n4"
+   ]
   },
   {
    "id": "00-strings/ord",
@@ -560,6 +1676,7 @@
    "print": "ord",
    "sco": "ord",
    "common": true,
+   "example": "vn[n5 c.sp d.ord]:n4",
    "text": {
     "en": "Bow in the usual place.",
     "es": "Arco en el lugar habitual.",
@@ -569,8 +1686,7 @@
    "draft": [
     "nb",
     "de"
-   ],
-   "example": "vn[n5 c.sp d.ord]:n4"
+   ]
   },
   {
    "id": "00-strings/sp",
@@ -586,6 +1702,7 @@
    "print": "sp",
    "sco": "sp",
    "common": false,
+   "example": "vn[n5 c.sp d]:n4",
    "text": {
     "en": "Bow close to the bridge.",
     "es": "Arco cerca del puente.",
@@ -595,12 +1712,338 @@
    "draft": [
     "nb",
     "de"
+   ]
+  },
+  {
+   "id": "00-wood/air-pressure",
+   "key": "air-pressure",
+   "name": "air pressure",
+   "axis": "intensity",
+   "sign": "glyph",
+   "states": [
+    "very-strong",
+    "strong",
+    "normal",
+    "weak",
+    "very-weak"
    ],
-   "example": "vn[n5 c.sp d]:n4"
+   "common": false,
+   "symbols": [
+    {
+     "file": "air-pressure-very-strong.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 112.0 73.2\" data-anchor-x=\"56.0\" data-anchor-y=\"36.6\"><path d=\"M6 67.16C39.33 67.16 72.67 67.16 106 67.16C106 46.77 106 26.39 106 6C72.67 6 39.33 6 6 6C6 26.39 6 46.77 6 67.16Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "air-pressure-strong.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 112.0 73.2\" data-anchor-x=\"56.0\" data-anchor-y=\"36.6\"><path d=\"M6 67.16C39.33 67.16 72.67 67.16 106 67.16C106 46.77 106 26.39 106 6C72.67 6 39.33 6 6 6C6 26.39 6 46.77 6 67.16ZM11.13 62.04C11.13 45.06 11.13 28.09 11.13 11.11C18.61 11.11 26.09 11.11 33.57 11.11C33.57 28.09 33.57 45.06 33.57 62.04C26.09 62.04 18.61 62.04 11.13 62.04Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "air-pressure-normal.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 112.0 73.2\" data-anchor-x=\"56.0\" data-anchor-y=\"36.6\"><path d=\"M6 67.16C39.33 67.16 72.67 67.16 106 67.16C106 46.77 106 26.39 106 6C72.67 6 39.33 6 6 6C6 26.39 6 46.77 6 67.16ZM11.12 62.04C11.12 45.06 11.12 28.09 11.12 11.11C26.08 11.11 41.04 11.11 56 11.11C56 28.09 56 45.06 56 62.04C41.04 62.04 26.08 62.04 11.12 62.04Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "air-pressure-very-weak.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 112.0 73.2\" data-anchor-x=\"56.0\" data-anchor-y=\"36.6\"><path d=\"M6 67.16C39.33 67.16 72.67 67.16 106 67.16C106 46.77 106 26.39 106 6C72.67 6 39.33 6 6 6C6 26.39 6 46.77 6 67.16ZM11.11 62.04C11.11 45.06 11.11 28.09 11.11 11.11C41.03 11.11 70.95 11.11 100.87 11.11C100.87 28.09 100.87 45.06 100.87 62.04C70.95 62.04 41.03 62.04 11.11 62.04Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "air-pressure-very-weak.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 112.0 73.2\" data-anchor-x=\"56.0\" data-anchor-y=\"36.6\"><path d=\"M6 67.16C39.33 67.16 72.67 67.16 106 67.16C106 46.77 106 26.39 106 6C72.67 6 39.33 6 6 6C6 26.39 6 46.77 6 67.16ZM11.11 62.04C11.11 45.06 11.11 28.09 11.11 11.11C41.03 11.11 70.95 11.11 100.87 11.11C100.87 28.09 100.87 45.06 100.87 62.04C70.95 62.04 41.03 62.04 11.11 62.04Z\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF",
+   "license": "OFL-1.1",
+   "text": {
+    "en": "Pressure of the air, from very strong to very weak.",
+    "es": "Presión del aire, de muy fuerte a muy débil.",
+    "nb": "Lufttrykk, fra svært sterkt til svært svakt.",
+    "de": "Luftdruck, von sehr stark bis sehr schwach."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-wood/embouchure",
+   "key": "embouchure",
+   "name": "opening of the embouchure",
+   "axis": "embouchure",
+   "sign": "glyph",
+   "states": [
+    "closed",
+    "three-quarter",
+    "half",
+    "quarter",
+    "open"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "embouchure-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 82.0\" data-anchor-x=\"41.0\" data-anchor-y=\"41.0\"><path d=\"M6 76C29.33 76 52.67 76 76 76C76 52.67 76 29.33 76 6C52.67 6 29.33 6 6 6C6 29.33 6 52.67 6 76Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "embouchure-three-quarter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 82.0\" data-anchor-x=\"41.0\" data-anchor-y=\"41.0\"><path d=\"M6 76C29.33 76 52.67 76 76 76C76 52.67 76 29.33 76 6C52.67 6 29.33 6 6 6C6 29.33 6 52.67 6 76ZM11.85 26.44C11.85 21.58 11.85 16.72 11.85 11.87C31.28 11.87 50.71 11.87 70.13 11.87C70.13 16.72 70.13 21.58 70.13 26.44C50.71 26.44 31.28 26.44 11.85 26.44Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "embouchure-half.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 82.0\" data-anchor-x=\"41.0\" data-anchor-y=\"41.0\"><path d=\"M6 76C29.33 76 52.67 76 76 76C76 52.67 76 29.33 76 6C52.67 6 29.33 6 6 6C6 29.33 6 52.67 6 76ZM11.85 41C11.85 31.29 11.85 21.58 11.85 11.86C31.28 11.86 50.71 11.86 70.13 11.86C70.13 21.58 70.13 31.29 70.13 41C50.71 41 31.28 41 11.85 41Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "embouchure-quarter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 82.0\" data-anchor-x=\"41.0\" data-anchor-y=\"41.0\"><path d=\"M6 76C29.33 76 52.67 76 76 76C76 52.67 76 29.33 76 6C52.67 6 29.33 6 6 6C6 29.33 6 52.67 6 76ZM11.85 55.57C11.85 41 11.85 26.43 11.85 11.87C31.28 11.87 50.71 11.87 70.13 11.87C70.13 26.43 70.13 41 70.13 55.57C50.71 55.57 31.28 55.57 11.85 55.57Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "embouchure-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 82.0\" data-anchor-x=\"41.0\" data-anchor-y=\"41.0\"><path d=\"M6 76C29.33 76 52.67 76 76 76C76 52.67 76 29.33 76 6C52.67 6 29.33 6 6 6C6 29.33 6 52.67 6 76ZM11.85 70.13C11.85 50.71 11.85 31.28 11.85 11.85C31.28 11.85 50.71 11.85 70.13 11.85C70.13 31.28 70.13 50.71 70.13 70.13C50.71 70.13 31.28 70.13 11.85 70.13Z\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF",
+   "license": "OFL-1.1",
+   "text": {
+    "en": "How far the embouchure is open: closed, three quarters, half, a quarter, open.",
+    "es": "Cuánto se abre la embocadura: cerrada, tres cuartos, media, un cuarto, abierta.",
+    "nb": "Hvor åpen embouchuren er: lukket, tre fjerdedeler, halv, en fjerdedel, åpen.",
+    "de": "Wie weit der Ansatz offen ist: geschlossen, drei Viertel, halb, ein Viertel, offen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-wood/key",
+   "key": "key",
+   "of": "00-orq/closure",
+   "name": "key of a fingering",
+   "axis": "closure",
+   "sign": "glyph",
+   "states": [
+    "closed",
+    "three-quarter",
+    "half",
+    "quarter",
+    "open",
+    "ring"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "closure-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"35\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "closure-three-quarter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 50L50 18A32 32 0 1 1 18 50Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "closure-half.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 18A32 32 0 0 1 50 82Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "closure-quarter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 50L50 18A32 32 0 0 1 82 50Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "closure-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/></svg>"
+    },
+    {
+     "file": "key-ring.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 78.0 78.0\" data-anchor-x=\"39.0\" data-anchor-y=\"39.0\"><path d=\"M19.08 38.98C19.08 41.71 19.6 44.28 20.64 46.7C21.68 49.12 23.09 51.23 24.87 53.04C26.68 54.85 28.79 56.28 31.21 57.31C33.63 58.35 36.2 58.87 38.93 58.87C41.66 58.87 44.24 58.35 46.65 57.31C49.07 56.28 51.19 54.85 53 53.04C54.81 51.23 56.24 49.12 57.29 46.7C58.34 44.28 58.87 41.71 58.87 38.98C58.87 36.25 58.34 33.67 57.29 31.26C56.24 28.84 54.81 26.74 53 24.96C51.19 23.15 49.07 21.72 46.65 20.66C44.24 19.61 41.66 19.08 38.93 19.08C36.2 19.08 33.63 19.61 31.21 20.66C28.79 21.72 26.68 23.15 24.87 24.96C23.09 26.74 21.68 28.84 20.64 31.26C19.6 33.67 19.08 36.25 19.08 38.98ZM6 39.02C6 42.05 6.39 44.97 7.18 47.79C7.97 50.61 9.07 53.25 10.49 55.71C11.92 58.14 13.63 60.36 15.64 62.36C17.64 64.37 19.86 66.08 22.29 67.51C24.75 68.93 27.38 70.03 30.19 70.82C32.99 71.61 35.92 72 38.98 72C42 72 44.93 71.61 47.75 70.82C50.56 70.03 53.19 68.93 55.62 67.51C58.09 66.08 60.33 64.37 62.34 62.36C64.36 60.36 66.08 58.14 67.51 55.71C68.96 53.25 70.08 50.62 70.87 47.81C71.65 45.01 72.04 42.08 72.04 39.02C72.04 36 71.65 33.07 70.87 30.25C70.08 27.44 68.96 24.81 67.51 22.38C66.08 19.92 64.36 17.68 62.34 15.68C60.33 13.68 58.08 11.96 55.62 10.54C53.19 9.09 50.56 7.97 47.75 7.18C44.93 6.39 42 6 38.98 6C35.95 6 33.03 6.39 30.21 7.18C27.39 7.97 24.75 9.09 22.29 10.54C19.86 11.96 17.64 13.68 15.64 15.68C13.63 17.68 11.92 19.92 10.49 22.38C9.07 24.81 7.97 27.44 7.18 30.25C6.39 33.07 6 36 6 39.02ZM11.52 39.02C11.52 35.22 12.24 31.66 13.68 28.32C15.12 24.98 17.07 22.07 19.53 19.57C22.02 17.08 24.94 15.12 28.27 13.68C31.61 12.24 35.18 11.52 38.98 11.52C41.5 11.52 43.94 11.84 46.3 12.5C48.66 13.15 50.85 14.07 52.86 15.26C54.91 16.44 56.77 17.88 58.45 19.55C60.12 21.23 61.56 23.09 62.74 25.14C63.96 27.15 64.89 29.34 65.55 31.7C66.2 34.06 66.53 36.5 66.53 39.02C66.53 41.54 66.2 43.98 65.55 46.32C64.89 48.66 63.96 50.86 62.74 52.91C61.56 54.95 60.12 56.81 58.45 58.47C56.77 60.13 54.91 61.56 52.86 62.74C50.85 63.93 48.66 64.85 46.3 65.5C43.94 66.16 41.5 66.48 38.98 66.48C35.18 66.48 31.61 65.76 28.27 64.32C24.94 62.88 22.02 60.93 19.53 58.47C17.07 55.98 15.12 53.06 13.68 49.73C12.24 46.39 11.52 42.82 11.52 39.02ZM24.6 38.98C24.6 36.99 24.98 35.13 25.74 33.39C26.49 31.66 27.51 30.14 28.79 28.83C30.09 27.53 31.61 26.49 33.35 25.74C35.08 24.98 36.95 24.6 38.93 24.6C40.92 24.6 42.79 24.98 44.54 25.74C46.29 26.49 47.82 27.53 49.12 28.83C50.43 30.14 51.46 31.66 52.22 33.39C52.97 35.13 53.35 36.99 53.35 38.98C53.35 40.97 52.97 42.83 52.22 44.56C51.46 46.3 50.43 47.82 49.12 49.12C47.82 50.43 46.29 51.46 44.54 52.22C42.79 52.97 40.92 53.35 38.93 53.35C36.95 53.35 35.08 52.97 33.35 52.22C31.61 51.46 30.09 50.43 28.79 49.12C27.51 47.82 26.49 46.3 25.74 44.56C24.98 42.83 24.6 40.97 24.6 38.98Z\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF",
+   "text": {
+    "en": "Key or hole of a fingering: ● closed, ○ open, the filled part in between; the ring alone when the finger presses the ring and leaves the hole open.",
+    "es": "Llave o agujero de una digitación: ● cerrado, ○ abierto, en el medio la parte llena; el anillo solo cuando el dedo baja el anillo y deja abierto el agujero.",
+    "nb": "Klaff eller hull i et grep: ● lukket, ○ åpen, den fylte delen imellom; bare ringen når fingeren trykker ringen og lar hullet stå åpent.",
+    "de": "Klappe oder Loch eines Griffs: ● geschlossen, ○ offen, dazwischen der gefüllte Teil; nur der Ring, wenn der Finger den Ring drückt und das Loch offen lässt."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-wood/lip-pressure",
+   "key": "lip-pressure",
+   "name": "lip pressure",
+   "axis": "embouchure",
+   "sign": "glyph",
+   "states": [
+    "weak",
+    "strong"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "lip-pressure-weak.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 112.0 50.5\" data-anchor-x=\"56.0\" data-anchor-y=\"25.3\"><path d=\"M6 44.55C39.33 44.55 72.67 44.55 106 44.55C106 31.7 106 18.85 106 6C72.67 6 39.33 6 6 6C6 18.85 6 31.7 6 44.55ZM12.39 38.15C12.39 29.56 12.39 20.98 12.39 12.39C41.46 12.39 70.53 12.39 99.6 12.39C99.6 20.98 99.6 29.56 99.6 38.15C70.53 38.15 41.46 38.15 12.39 38.15Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "lip-pressure-strong.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 112.0 50.5\" data-anchor-x=\"56.0\" data-anchor-y=\"25.3\"><path d=\"M6 44.55C39.33 44.55 72.67 44.55 106 44.55C106 31.7 106 18.85 106 6C72.67 6 39.33 6 6 6C6 18.85 6 31.7 6 44.55ZM12.39 29.37C12.39 26.64 12.39 23.9 12.39 21.17C41.46 21.17 70.53 21.17 99.6 21.17C99.6 23.9 99.6 26.64 99.6 29.37C70.53 29.37 41.46 29.37 12.39 29.37Z\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF",
+   "license": "OFL-1.1",
+   "text": {
+    "en": "Pressure of the lips on the reed: weak or strong.",
+    "es": "Presión de los labios sobre la caña: débil o fuerte.",
+    "nb": "Leppetrykk på røret: svakt eller sterkt.",
+    "de": "Druck der Lippen auf das Rohr: schwach oder stark."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-wood/reed",
+   "key": "reed",
+   "name": "reed in the mouth",
+   "axis": "embouchure",
+   "sign": "glyph",
+   "states": [
+    "all",
+    "three-quarter",
+    "half",
+    "quarter",
+    "least"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "reed-all.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 117.7\" data-anchor-x=\"41.0\" data-anchor-y=\"58.8\"><path d=\"M15.88 111.69C32.63 111.69 49.37 111.69 66.12 111.69C69.41 76.46 72.71 41.23 76 6C52.67 6 29.33 6 6 6C9.29 41.23 12.59 76.46 15.88 111.69Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "reed-three-quarter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 117.7\" data-anchor-x=\"41.0\" data-anchor-y=\"58.8\"><path d=\"M15.88 111.69C32.63 111.69 49.37 111.69 66.12 111.69C69.41 76.46 72.71 41.23 76 6C52.67 6 29.33 6 6 6C9.29 41.23 12.59 76.46 15.88 111.69ZM14.95 36.85C14.25 28.86 13.55 20.87 12.86 12.88C31.62 12.88 50.39 12.88 69.16 12.88C68.45 20.87 67.75 28.86 67.05 36.85C49.68 36.85 32.32 36.85 14.95 36.85Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "reed-half.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 117.7\" data-anchor-x=\"41.0\" data-anchor-y=\"58.8\"><path d=\"M15.88 111.69C32.63 111.69 49.37 111.69 66.12 111.69C69.41 76.46 72.71 41.23 76 6C52.67 6 29.33 6 6 6C9.29 41.23 12.59 76.46 15.88 111.69ZM17.04 58.85C15.64 43.54 14.24 28.23 12.84 12.91C31.61 12.91 50.38 12.91 69.14 12.91C67.75 28.23 66.35 43.54 64.95 58.85C48.98 58.85 33.01 58.85 17.04 58.85Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "reed-quarter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 117.7\" data-anchor-x=\"41.0\" data-anchor-y=\"58.8\"><path d=\"M15.88 111.69C32.63 111.69 49.37 111.69 66.12 111.69C69.41 76.46 72.71 41.23 76 6C52.67 6 29.33 6 6 6C9.29 41.23 12.59 76.46 15.88 111.69ZM19.15 80.83C17.05 58.18 14.95 35.53 12.86 12.88C31.62 12.88 50.39 12.88 69.16 12.88C67.06 35.53 64.95 58.18 62.85 80.83C48.28 80.83 33.72 80.83 19.15 80.83Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "reed-least.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 82.0 117.7\" data-anchor-x=\"41.0\" data-anchor-y=\"58.8\"><path d=\"M15.88 111.69C32.63 111.69 49.37 111.69 66.12 111.69C69.41 76.46 72.71 41.23 76 6C52.67 6 29.33 6 6 6C9.29 41.23 12.59 76.46 15.88 111.69ZM21.24 104.78C18.44 74.14 15.64 43.51 12.84 12.87C31.61 12.87 50.38 12.87 69.14 12.87C66.35 43.51 63.55 74.14 60.75 104.78C47.58 104.78 34.41 104.78 21.24 104.78Z\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF",
+   "license": "OFL-1.1",
+   "text": {
+    "en": "How much of the reed is in the mouth: all, three quarters, half, a quarter, as little as possible.",
+    "es": "Cuánta caña entra en la boca: toda, tres cuartos, media, un cuarto, lo mínimo.",
+    "nb": "Hvor mye av røret som er i munnen: alt, tre fjerdedeler, halvparten, en fjerdedel, så lite som mulig.",
+    "de": "Wie viel vom Rohr im Mund ist: ganz, drei Viertel, halb, ein Viertel, so wenig wie möglich."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-wood/side-key",
+   "key": "side-key",
+   "name": "small, side and long keys",
+   "axis": "fingers",
+   "sign": "glyph",
+   "states": [
+    "small",
+    "vertical-open",
+    "vertical-closed",
+    "high-vertical-open",
+    "high-vertical-closed",
+    "horizontal-open",
+    "horizontal-closed",
+    "long-open",
+    "long-closed",
+    "lever-left",
+    "lever-right"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "side-key-small.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48.0 48.0\" data-anchor-x=\"24.0\" data-anchor-y=\"24.0\"><path d=\"M40.58 30.87C41.53 28.59 42 26.3 42 24C42 21.7 41.53 19.41 40.58 17.13C39.64 14.85 38.35 12.9 36.73 11.27C35.1 9.65 33.15 8.36 30.87 7.42C28.59 6.47 26.3 6 24 6C21.7 6 19.41 6.47 17.13 7.42C14.85 8.36 12.9 9.65 11.27 11.27C9.65 12.9 8.36 14.85 7.42 17.13C6.47 19.41 6 21.7 6 24C6 26.3 6.47 28.59 7.42 30.87C8.36 33.15 9.65 35.1 11.27 36.73C12.9 38.35 14.85 39.64 17.13 40.58C19.41 41.53 21.7 42 24 42C26.3 42 28.59 41.53 30.87 40.58C33.15 39.64 35.1 38.35 36.73 36.73C38.35 35.1 39.64 33.15 40.58 30.87Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-high-vertical-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 41.2 72.0\" data-anchor-x=\"20.6\" data-anchor-y=\"36.0\"><path d=\"M6 36C6 52.55 12.53 66 20.59 66C28.65 66 35.18 52.56 35.18 36C35.18 19.44 28.64 6 20.59 6C12.53 6 6 19.44 6 36ZM10.81 36C10.81 22.59 15.98 12.58 20.59 12.58C25.21 12.58 30.37 22.6 30.37 36C30.37 49.4 25.21 59.42 20.59 59.42C15.99 59.42 10.81 49.4 10.81 36Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-high-vertical-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 41.2 72.0\" data-anchor-x=\"20.6\" data-anchor-y=\"36.0\"><path d=\"M35.19 36C35.19 28.79 34.07 21.27 30.91 14.79C28.94 10.72 25.11 6 20.59 6C16.08 6 12.25 10.72 10.27 14.79C7.12 21.27 6 28.79 6 36C6 43.21 7.12 50.73 10.27 57.21C12.25 61.28 16.08 66 20.59 66C25.11 66 28.94 61.28 30.91 57.21C34.07 50.73 35.19 43.21 35.19 36Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-high-vertical-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 41.2 72.0\" data-anchor-x=\"20.6\" data-anchor-y=\"36.0\"><path d=\"M6 36C6 52.55 12.53 66 20.59 66C28.65 66 35.18 52.56 35.18 36C35.18 19.44 28.64 6 20.59 6C12.53 6 6 19.44 6 36ZM10.81 36C10.81 22.59 15.98 12.58 20.59 12.58C25.21 12.58 30.37 22.6 30.37 36C30.37 49.4 25.21 59.42 20.59 59.42C15.99 59.42 10.81 49.4 10.81 36Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-high-vertical-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 41.2 72.0\" data-anchor-x=\"20.6\" data-anchor-y=\"36.0\"><path d=\"M35.19 36C35.19 28.79 34.07 21.27 30.91 14.79C28.94 10.72 25.11 6 20.59 6C16.08 6 12.25 10.72 10.27 14.79C7.12 21.27 6 28.79 6 36C6 43.21 7.12 50.73 10.27 57.21C12.25 61.28 16.08 66 20.59 66C25.11 66 28.94 61.28 30.91 57.21C34.07 50.73 35.19 43.21 35.19 36Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-horizontal-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 72.0 41.2\" data-anchor-x=\"36.0\" data-anchor-y=\"20.6\"><path d=\"M6 20.59C6 28.65 19.44 35.18 36 35.18C52.55 35.18 66 28.64 66 20.59C66 12.54 52.57 6 36 6C19.44 6 6 12.53 6 20.59ZM11.74 20.59C11.74 15.81 22.12 10.46 36 10.46C49.88 10.46 60.25 15.81 60.25 20.59C60.25 25.38 49.87 30.72 36 30.72C22.12 30.72 11.74 25.38 11.74 20.59Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-horizontal-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 72.0 41.2\" data-anchor-x=\"36.0\" data-anchor-y=\"20.6\"><path d=\"M66 20.59C66 16.08 61.28 12.25 57.21 10.27C50.73 7.12 43.21 6 36 6C28.79 6 21.27 7.12 14.79 10.27C10.72 12.25 6 16.08 6 20.59C6 25.11 10.72 28.94 14.79 30.91C21.27 34.07 28.79 35.19 36 35.19C43.21 35.19 50.73 34.07 57.21 30.91C61.28 28.94 66 25.11 66 20.59Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-long-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 152.0 69.5\" data-anchor-x=\"76.0\" data-anchor-y=\"34.7\"><path d=\"M33.13 7.32C30.79 6.42 28.42 6 26.11 6C15.44 6.02 6 15.11 6 27.25C6 31.65 6 36.06 6 40.46C6 53.16 15.77 63.45 27.84 63.45C64.34 63.45 100.84 63.45 137.34 63.45C142.89 63.45 146.05 58.8 146.03 54.17C146.01 50.71 144.22 47.25 140.33 45.74C104.6 32.94 68.86 20.13 33.13 7.32ZM139.22 56.85C138.69 57.34 138.07 57.59 137.34 57.6C100.84 57.6 64.34 57.6 27.84 57.6C19.02 57.6 11.85 49.91 11.85 40.47C11.85 36.07 11.85 31.66 11.85 27.26C11.85 18.76 18.26 11.86 26.14 11.86C27.02 11.86 27.76 11.93 28.62 12.1C29.48 12.26 30.2 12.47 31.02 12.79C66.77 25.6 102.52 38.41 138.27 51.23C140.46 52.11 140.22 54.35 140.1 55.02C140.05 55.74 139.76 56.35 139.22 56.85Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-long-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 152.0 69.5\" data-anchor-x=\"76.0\" data-anchor-y=\"34.7\"><path d=\"M33.13 7.32C30.79 6.42 28.42 6 26.11 6C15.44 6.02 6 15.11 6 27.25C6 31.65 6 36.06 6 40.46C6 53.16 15.77 63.45 27.84 63.45C64.34 63.45 100.84 63.45 137.34 63.45C142.89 63.45 146.05 58.8 146.03 54.17C146.01 50.71 144.22 47.25 140.33 45.74C104.6 32.94 68.86 20.13 33.13 7.32Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-lever-left.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 96.8 82.0\" data-anchor-x=\"48.4\" data-anchor-y=\"41.0\"><path d=\"M6 76C34.27 76 62.54 76 90.82 76C90.82 74.04 90.82 72.09 90.82 70.13C64.5 70.13 38.18 70.13 11.87 70.13C11.87 48.76 11.87 27.38 11.87 6C9.91 6 7.96 6 6 6C6 29.33 6 52.67 6 76C6 76 6 76 6 76Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "side-key-lever-right.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 96.8 82.0\" data-anchor-x=\"48.4\" data-anchor-y=\"41.0\"><path d=\"M90.82 6C62.54 6 34.27 6 6 6C6 7.96 6 9.91 6 11.87C32.32 11.87 58.63 11.87 84.95 11.87C84.95 33.24 84.95 54.62 84.95 76C86.91 76 88.86 76 90.82 76C90.82 52.67 90.82 29.33 90.82 6C90.82 6 90.82 6 90.82 6Z\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF",
+   "license": "OFL-1.1",
+   "text": {
+    "en": "Keys beside the six holes: small, vertical, horizontal, long and lever keys; filled is pressed, empty is not. Their place in the drawing is their place on the instrument.",
+    "es": "Llaves fuera de los seis agujeros: pequeñas, verticales, horizontales, largas y palancas; llena es apretada, vacía no. Su lugar en el dibujo es su lugar en el instrumento.",
+    "nb": "Klaffer ved siden av de seks hullene: små, loddrette, vannrette, lange og vippeklaffer; fylt er trykket, tom er ikke. Plassen i tegningen er plassen på instrumentet.",
+    "de": "Klappen neben den sechs Löchern: kleine, senkrechte, waagrechte, lange und Hebelklappen; gefüllt ist gedrückt, leer nicht. Ihr Platz in der Zeichnung ist ihr Platz am Instrument."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
   },
   {
    "id": "01-fl/air",
    "key": "air",
+   "of": "00-orq/air",
    "name": "air attack",
    "axis": "sound",
    "sign": "glyph",
@@ -651,6 +2094,7 @@
   {
    "id": "01-fl/bisel",
    "key": "bisel",
+   "of": "00-orq/closure",
    "alias": [
     "mouthpiece"
    ],
@@ -665,15 +2109,15 @@
    "common": false,
    "symbols": [
     {
-     "file": "bisel-open.svg",
+     "file": "closure-open.svg",
      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/></svg>"
     },
     {
-     "file": "bisel-half.svg",
+     "file": "closure-half.svg",
      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 18A32 32 0 0 1 50 82Z\" fill=\"#000\"/></svg>"
     },
     {
-     "file": "bisel-closed.svg",
+     "file": "closure-closed.svg",
      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"35\" fill=\"#000\"/></svg>"
     }
    ],
@@ -689,8 +2133,59 @@
    ]
   },
   {
+   "id": "02-ob/multiphonic",
+   "key": "multiphonic",
+   "of": "00-orq/multiphonic",
+   "alias": [
+    "mph"
+   ],
+   "name": "multiphonic",
+   "axis": "sound",
+   "sign": "word",
+   "print": "M1",
+   "common": false,
+   "source": "Veale & Mahnkopf 1994, The Techniques of Oboe Playing",
+   "text": {
+    "en": "Multiphonic: M and its number in the catalogue of Veale and Mahnkopf, with its fingering. The heads are its strongest partials.",
+    "es": "Multifónico: M y su número en el catálogo de Veale y Mahnkopf, con su digitación. Las cabezas son sus parciales más fuertes.",
+    "nb": "Multifonisk klang: M og nummeret i katalogen til Veale og Mahnkopf, med grepet. Notehodene er de sterkeste deltonene.",
+    "de": "Mehrklang: M und seine Nummer im Katalog von Veale und Mahnkopf, mit Griff. Die Notenköpfe sind seine stärksten Teiltöne."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "05-fg/multiphonic",
+   "key": "multiphonic",
+   "of": "00-orq/multiphonic",
+   "alias": [
+    "mph"
+   ],
+   "name": "multiphonic",
+   "axis": "sound",
+   "sign": "native",
+   "example": "@tu tuba.slide4\n§ 3\nst 0.4-2.8 note F3 ; 0.4-2.8 note C4 ; 0.4-2.8 note E4",
+   "text": {
+    "en": "Several pitches at once from one instrument or one voice.",
+    "es": "Varias alturas a la vez en un solo instrumento o una sola voz.",
+    "nb": "Flere toner samtidig fra ett instrument eller én stemme.",
+    "de": "Mehrere Tonhöhen zugleich auf einem Instrument oder in einer Stimme."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
    "id": "09-tu/air",
    "key": "air",
+   "of": "00-orq/air",
    "name": "air over the mouthpiece",
    "order": 5,
    "axis": "embouchure",
@@ -702,6 +2197,8 @@
     "head.square"
    ],
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nbell 0.3-2.7 wedge #blue",
+   "source": "Incursion (2021-23); Adler-McKean 2020 pp. 99-100",
    "text": {
     "en": "Air over the mouthpiece.",
     "es": "Aire sobre la boquilla.",
@@ -712,9 +2209,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nbell 0.3-2.7 wedge #blue",
-   "source": "Incursion (2021-23); Adler-McKean 2020 pp. 99-100"
+   ]
   },
   {
    "id": "09-tu/approach",
@@ -725,6 +2220,8 @@
    "sign": "native",
    "sco": "bell.arrow down",
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nbell 0.3-2.7 arrow down",
+   "source": "Incursion (2021-23); Adler-McKean 2020 p. 100",
    "text": {
     "en": "Bring the lips to the mouthpiece, over a few millimetres.",
     "es": "Acercar los labios a la boquilla, en un recorrido de milímetros.",
@@ -735,19 +2232,20 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nbell 0.3-2.7 arrow down",
-   "source": "Incursion (2021-23); Adler-McKean 2020 p. 100"
+   ]
   },
   {
    "id": "09-tu/freeze",
    "key": "freeze",
+   "of": "30-el/freeze",
    "name": "freeze",
    "order": 8,
    "axis": "electronics",
    "sign": "native",
    "sco": "pd",
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\npd 0.5-2.8 key \"F\"",
+   "source": "Incursion (2021-23)",
    "text": {
     "en": "F: freeze pedal. The line shows how long the frozen sound is held; [ ] goes on from the line before.",
     "es": "F: pedal de freeze. La línea indica cuánto se sostiene el sonido congelado; [ ] continúa del sistema anterior.",
@@ -759,9 +2257,7 @@
     "es",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\npd 0.5-2.8 key \"F\"",
-   "source": "Incursion (2021-23)"
+   ]
   },
   {
    "id": "09-tu/go-on",
@@ -772,6 +2268,8 @@
    "sign": "native",
    "sco": "v.arrow level",
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nv1 0.3-2.7 arrow level",
+   "source": "Incursion (2021-23)",
    "text": {
     "en": "Go on in the same way until the arrow ends.",
     "es": "Seguir del mismo modo hasta el final de la flecha.",
@@ -783,13 +2281,12 @@
     "es",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nv1 0.3-2.7 arrow level",
-   "source": "Incursion (2021-23)"
+   ]
   },
   {
    "id": "09-tu/half-valve",
    "key": "half-valve",
+   "of": "00-orq/closure",
    "name": "state of a valve",
    "order": 1.5,
    "axis": "valves",
@@ -800,6 +2297,8 @@
     "v.ring"
    ],
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nv1 0.3-2.7 half>dot",
+   "source": "Incursion (2021-23); Adler-McKean 2020 pp. 140-143",
    "text": {
     "en": "Valve: ○ released, ◑ half pressed, ● fully pressed. Along the dashed arrow, pass gradually from one to the other.",
     "es": "Válvula: ○ suelta, ◑ a medias, ● a fondo. Con la flecha punteada, pasar gradualmente de una a otra.",
@@ -810,9 +2309,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nv1 0.3-2.7 half>dot",
-   "source": "Incursion (2021-23); Adler-McKean 2020 pp. 140-143"
+   ]
   },
   {
    "id": "09-tu/metal-mic",
@@ -823,6 +2320,8 @@
    "sign": "native",
    "sco": "mic",
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nmic 1-2.8 dash #grey thin",
+   "source": "Incursion (2021-23)",
    "text": {
     "en": "M: metal on top of the microphone.",
     "es": "M: metal sobre el micrófono.",
@@ -834,19 +2333,20 @@
     "es",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nmic 1-2.8 dash #grey thin",
-   "source": "Incursion (2021-23)"
+   ]
   },
   {
    "id": "09-tu/mouth-shape",
    "key": "mouth-shape",
+   "of": "00-orq/mouth-shape",
    "name": "from one sound of the mouth to the next",
    "order": 5.5,
    "axis": "embouchure",
    "sign": "native",
    "sco": "bell.arrow level",
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nbell 0 text \"[o]\" ; 1-2 arrow level ; 2.1 text \"[i]\"",
+   "source": "Incursion (2021-23)",
    "text": {
     "en": "Pass gradually from one shape of the mouth to the other; the letters are phonetic (IPA).",
     "es": "Pasar gradualmente de una forma de la boca a la otra; las letras son fonéticas (AFI).",
@@ -858,9 +2358,7 @@
     "es",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nbell 0 text \"[o]\" ; 1-2 arrow level ; 2.1 text \"[i]\"",
-   "source": "Incursion (2021-23)"
+   ]
   },
   {
    "id": "09-tu/mouthpiece",
@@ -874,6 +2372,8 @@
     "bell.dot"
    ],
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nbell 0.5 ring ; 2.3 dot",
+   "source": "Incursion (2021-23); Adler-McKean 2020 p. 103",
    "text": {
     "en": "Mouthpiece: ○ open, ● closed by the lips.",
     "es": "Boquilla: ○ abierta, ● cerrada por los labios.",
@@ -884,9 +2384,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nbell 0.5 ring ; 2.3 dot",
-   "source": "Incursion (2021-23); Adler-McKean 2020 p. 103"
+   ]
   },
   {
    "id": "09-tu/plastic",
@@ -897,6 +2395,8 @@
    "sign": "native",
    "sco": "sl.plastic",
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nsl 0.2-2.8 curve 0.2:0.1 1.5:0.5 2.8:0.9",
+   "source": "Incursion (2021-23)",
    "text": {
     "en": "Plastic zone: in feedback, with the valve near the half, the edges of its opening give very high inharmonic partials. The more magenta the line, the nearer to the middle.",
     "es": "Zona PLASTIC: en feedback, con la válvula cerca de la mitad, los bordes de la apertura dan parciales inarmónicos muy agudos. Cuanto más magenta la línea, más cerca del centro.",
@@ -907,19 +2407,20 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nsl 0.2-2.8 curve 0.2:0.1 1.5:0.5 2.8:0.9",
-   "source": "Incursion (2021-23)"
+   ]
   },
   {
    "id": "09-tu/snapshot",
    "key": "snapshot",
+   "of": "30-el/snapshot",
    "name": "snapshot",
    "order": 8.2,
    "axis": "electronics",
    "sign": "native",
    "sco": "sn",
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nsn 0.3 key \"S\" small ; 1 ring small ; 1.5 dot small #ff0000 ; 2 dot small #8fff00 ; 2.5 dot small #00c2ff",
+   "source": "Incursion (2021-23)",
    "text": {
     "en": "S: button of the pedal. Each press goes on to the next of four snapshots, in a cycle: white, red, green, blue.",
     "es": "S: botón de la pedalera. Cada pulsación pasa al siguiente de cuatro snapshots, en ciclo: blanco, rojo, verde, azul.",
@@ -931,13 +2432,12 @@
     "es",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nsn 0.3 key \"S\" small ; 1 ring small ; 1.5 dot small #ff0000 ; 2 dot small #8fff00 ; 2.5 dot small #00c2ff",
-   "source": "Incursion (2021-23)"
+   ]
   },
   {
    "id": "09-tu/split-tone",
    "key": "split-tone",
+   "of": "00-orq/multiphonic",
    "alias": [
     "split",
     "spaltklang"
@@ -947,6 +2447,8 @@
    "axis": "embouchure",
    "sign": "native",
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nst 0.4-2.8 note F3 v4>1 ; 0.4-2.8 note G3+50 v4>1",
+   "source": "Adler-McKean 2020 pp. 112-114; Incursion (2021-23)",
    "text": {
     "en": "Split tone (lip multiphonic): play the higher partial and bend it down until the lower one speaks with it. 7/6 names the two partials.",
     "es": "Split tone (multifónico de labios): tocar el parcial superior y bajarlo con los labios hasta que hable también el inferior. 7/6 nombra los dos parciales.",
@@ -958,19 +2460,20 @@
     "es",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nst 0.4-2.8 note F3 v4>1 ; 0.4-2.8 note G3+50 v4>1",
-   "source": "Adler-McKean 2020 pp. 112-114; Incursion (2021-23)"
+   ]
   },
   {
    "id": "09-tu/valve-part",
    "key": "valve-part",
+   "of": "00-orq/closure",
    "name": "part of a valve",
    "order": 1.6,
    "axis": "valves",
    "sign": "native",
    "sco": "v.pie",
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nv1 0.4 pie .25 ; 1.5 pie .75 ; 2.6 pie .88",
+   "source": "Incursion (2021-23)",
    "text": {
     "en": "The filled part of the circle is how far the valve goes down, from ○ released to ● fully pressed.",
     "es": "La parte llena del círculo indica cuánto baja la válvula, de ○ suelta a ● a fondo.",
@@ -982,9 +2485,7 @@
     "es",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nv1 0.4 pie .25 ; 1.5 pie .75 ; 2.6 pie .88",
-   "source": "Incursion (2021-23)"
+   ]
   },
   {
    "id": "09-tu/valve",
@@ -998,6 +2499,8 @@
     "v.dash"
    ],
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nv1 0.2-2.8 bar",
+   "source": "Incursion (2021-23)",
    "text": {
     "en": "Valve held down for as long as the line lasts.",
     "es": "Válvula presionada mientras dure la línea.",
@@ -1009,9 +2512,7 @@
     "es",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nv1 0.2-2.8 bar",
-   "source": "Incursion (2021-23)"
+   ]
   },
   {
    "id": "09-tu/valve4",
@@ -1022,6 +2523,8 @@
    "sign": "native",
    "sco": "sl.curve",
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nsl 0.2-2.8 curve 0.2:0.1 1.1:0.8 2:0.4 2.8:0.9 #black",
+   "source": "Incursion (2021-23); Adler-McKean 2020 pp. 140-143",
    "text": {
     "en": "Fourth valve, moved continuously: at the top it is open, at the bottom fully pressed.",
     "es": "Cuarta válvula, en movimiento continuo: arriba está abierta, abajo presionada hasta el fondo.",
@@ -1033,19 +2536,20 @@
     "es",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nsl 0.2-2.8 curve 0.2:0.1 1.1:0.8 2:0.4 2.8:0.9 #black",
-   "source": "Incursion (2021-23); Adler-McKean 2020 pp. 140-143"
+   ]
   },
   {
    "id": "09-tu/voice",
    "key": "voice",
+   "of": "17-voice/sing",
    "name": "voice",
    "order": 6,
    "axis": "voice",
    "sign": "native",
    "sco": "#green",
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nst 0.3-2.7 note E3 <> #green",
+   "source": "Incursion (2021-23)",
    "text": {
     "en": "Voice, sung into the instrument.",
     "es": "Voz cantada dentro del instrumento.",
@@ -1056,9 +2560,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nst 0.3-2.7 note E3 <> #green",
-   "source": "Incursion (2021-23)"
+   ]
   },
   {
    "id": "09-tu/water-valve",
@@ -1069,6 +2571,8 @@
    "sign": "native",
    "sco": "wv",
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nwv 0.9-2.8 half>dot",
+   "source": "Incursion (2021-23)",
    "text": {
     "en": "WV: water valve. It appears only while it is used; ◑ half open, ● fully open.",
     "es": "WV: llave de agua. Aparece solo mientras se usa; ◑ a medias, ● abierta del todo.",
@@ -1079,13 +2583,12 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nwv 0.9-2.8 half>dot",
-   "source": "Incursion (2021-23)"
+   ]
   },
   {
    "id": "09-tu/whistle",
    "key": "whistle",
+   "of": "00-orq/whistle",
    "name": "whistle",
    "order": 7,
    "axis": "voice",
@@ -1096,6 +2599,8 @@
     "head.tri"
    ],
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nst 0.3-2.7 note F4 #orange",
+   "source": "Incursion (2021-23)",
    "text": {
     "en": "Whistle.",
     "es": "Silbido.",
@@ -1106,9 +2611,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nst 0.3-2.7 note F4 #orange",
-   "source": "Incursion (2021-23)"
+   ]
   },
   {
    "id": "09-tu/withdraw",
@@ -1119,6 +2622,8 @@
    "sign": "native",
    "sco": "bell.arrow",
    "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nbell 0.3-2.7 arrow",
+   "source": "Incursion (2021-23); Adler-McKean 2020 p. 100",
    "text": {
     "en": "Move the lips a few millimetres away from the mouthpiece. When singing, the air between the lips and the mouthpiece makes the sound more complex.",
     "es": "Alejar los labios unos milímetros de la boquilla. Al cantar, el aire entre los labios y la boquilla vuelve más complejo el sonido.",
@@ -1129,13 +2634,12 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@tu tuba.slide4\n§ 3\nbell 0.3-2.7 arrow",
-   "source": "Incursion (2021-23); Adler-McKean 2020 p. 100"
+   ]
   },
   {
    "id": "17-voice/air",
    "key": "air",
+   "of": "00-orq/air",
    "name": "air",
    "order": 1,
    "axis": "phonation",
@@ -1145,6 +2649,8 @@
     "head.squareWhite"
    ],
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.air]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Whispered voice.",
     "es": "Voz susurrada.",
@@ -1155,9 +2661,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.air]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/continuous",
@@ -1168,6 +2672,8 @@
    "sign": "native",
    "sco": "head.x",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b{<x>}]'.2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "s, z, d, n, l, v, f, j, h, g, r: every phonetic action that makes a continuous sound.",
     "es": "s, z, d, n, l, v, f, j, h, g, r: todas las acciones fonéticas que generan sonidos continuos.",
@@ -1178,9 +2684,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b{<x>}]'.2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/cut",
@@ -1191,6 +2695,8 @@
    "sign": "native",
    "sco": "cut",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.cut]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Tremolo or pulse of air, very cut.",
     "es": "Trémolo o pulso de aire, muy cortado.",
@@ -1201,9 +2707,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.cut]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/fry",
@@ -1217,6 +2721,8 @@
     "head.triDown"
    ],
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.fry]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Laryngeal diphonic singing (fry), without pitch, at the back of the vocal tract.",
     "es": "Canto difónico laríngeo (fry) sin altura, atrás del tracto vocal.",
@@ -1227,9 +2733,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.fry]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/growl",
@@ -1240,6 +2744,8 @@
    "sign": "native",
    "sco": "growl",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.growl]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Very compressed fry, almost a growl, without much air.",
     "es": "Fry muy comprimido, casi gruñido, sin mucho aire.",
@@ -1250,9 +2756,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.growl]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/half",
@@ -1266,6 +2770,8 @@
     "head.squareHalf"
    ],
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.half]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "50% whispered, 50% spoken.",
     "es": "50% susurro, 50% hablado.",
@@ -1276,9 +2782,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.half]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/hum",
@@ -1289,6 +2793,8 @@
    "sign": "native",
    "sco": "hum",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.hum]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Bocca chiusa, inner singing, mezza voce.",
     "es": "Bocca chiusa, canto interior, mezza voce.",
@@ -1299,9 +2805,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.hum]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/in",
@@ -1312,6 +2816,8 @@
    "sign": "native",
    "sco": "in",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.in]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Every event under the bracket is inhaled.",
     "es": "Todos los eventos son inspirados dentro del corchete.",
@@ -1322,19 +2828,20 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.in]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/multi",
    "key": "multi",
+   "of": "00-orq/multiphonic",
    "name": "multiphonic",
    "order": 9,
    "axis": "phonation",
    "sign": "native",
    "sco": "multi",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.multi]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Pitched diphonic singing, multiphonic.",
     "es": "Canto difónico entonado, multifónico.",
@@ -1345,9 +2852,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.multi]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/nasal",
@@ -1358,6 +2863,8 @@
    "sign": "native",
    "sco": "nasal",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.nasal]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Extremely nasal.",
     "es": "Nasal extremo.",
@@ -1368,9 +2875,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.nasal]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/plosive-p",
@@ -1381,6 +2886,8 @@
    "sign": "native",
    "sco": "head.dot",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b{<dot>}]'.2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "‘p’, very dry and compressed, close to the microphone.",
     "es": "‘p’ muy seca y comprimida, cercana al micrófono.",
@@ -1391,9 +2898,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b{<dot>}]'.2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/plosive-tk",
@@ -1404,6 +2909,8 @@
    "sign": "native",
    "sco": "head.tri",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b{<tri>}]'.2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Plosive t and k, with a great deal of articulation and a stroke of the palate.",
     "es": "t y k plosivas, con muchísima articulación y golpe de paladar.",
@@ -1414,9 +2921,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b{<tri>}]'.2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/press",
@@ -1427,6 +2932,8 @@
    "sign": "native",
    "sco": "press",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing{v1>9}]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "The thickness of a line is its intensity: the thicker, the more air, voice, compression (red) or fry (violet).",
     "es": "El grosor de la línea es intensidad: cuanto más gruesa, más aire, voz, compresión (roja) o fry (violeta).",
@@ -1437,9 +2944,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing{v1>9}]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/sing",
@@ -1450,6 +2955,8 @@
    "sign": "native",
    "sco": "sing",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Sung.",
     "es": "Cantado.",
@@ -1460,9 +2967,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/stop",
@@ -1473,6 +2978,8 @@
    "sign": "native",
    "sco": "stop",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.stop]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Glottal vibrato: interrupt the sound with the epiglottis, more marked with the mouth open.",
     "es": "Vibrato glotal: interrumpir el sonido con la epiglotis, más marcadamente con posición de boca abierta.",
@@ -1483,9 +2990,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.stop]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/swallow",
@@ -1496,6 +3001,8 @@
    "sign": "native",
    "sco": "head.box",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b{<box>}]'.2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Swallow: a laryngeal-glottal stroke.",
     "es": "Tragar: golpe laríngeo-glotal.",
@@ -1506,9 +3013,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b{<box>}]'.2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/talk",
@@ -1522,6 +3027,8 @@
     "head.square"
    ],
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.talk]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Spoken.",
     "es": "Hablado.",
@@ -1532,9 +3039,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.talk]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/tongue",
@@ -1545,6 +3050,8 @@
    "sign": "native",
    "sco": "tongue",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing{ʒ}]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Position of the tongue: the height is relative, not tempered, and follows the vertical position.",
     "es": "Implica posición de la lengua: altura relativa no temperada según posición vertical.",
@@ -1555,9 +3062,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing{ʒ}]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/vent",
@@ -1568,6 +3073,8 @@
    "sign": "native",
    "sco": "vent",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.vent]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Ventricular, stressed.",
     "es": "Ventricular, estresada.",
@@ -1578,9 +3085,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.vent]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/vib1",
@@ -1591,6 +3096,8 @@
    "sign": "native",
    "sco": "vib1",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.vib1]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Vibrato of a quarter tone, about one wave in a beat.",
     "es": "Vibrato de un cuarto de tono, una onda por pulso, aproximadamente.",
@@ -1601,9 +3108,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.vib1]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/vib2",
@@ -1614,6 +3119,8 @@
    "sign": "native",
    "sco": "vib2",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.vib2]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Vibrato of a third of a tone, about two waves in a beat.",
     "es": "Vibrato de un tercio de tono, dos ondas por pulso, aproximadamente.",
@@ -1624,9 +3131,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.vib2]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/vib3",
@@ -1637,6 +3142,8 @@
    "sign": "native",
    "sco": "vib3",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.vib3]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Vibrato of a quarter tone, about three waves in a beat.",
     "es": "Vibrato de un cuarto de tono, tres ondas por pulso, aproximadamente.",
@@ -1647,9 +3154,7 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.vib3]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/vib6",
@@ -1660,6 +3165,8 @@
    "sign": "native",
    "sco": "vib6",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.vib6]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Vibrato of a quarter tone, about six waves in a beat.",
     "es": "Vibrato de un cuarto de tono, seis ondas por pulso, aproximadamente.",
@@ -1670,19 +3177,20 @@
     "en",
     "nb",
     "de"
-   ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.sing.vib6]'2",
-   "source": "Jacquard (2017)"
+   ]
   },
   {
    "id": "17-voice/whistle",
    "key": "whistle",
+   "of": "00-orq/whistle",
    "name": "whistle",
    "order": 11,
    "axis": "phonation",
    "sign": "native",
    "sco": "whistle",
    "common": false,
+   "example": "@E vox \"E\"\n§ 2\nE[n4 b.whistle]'2",
+   "source": "Jacquard (2017)",
    "text": {
     "en": "Whistle.",
     "es": "Silbido.",
@@ -1693,9 +3201,633 @@
     "en",
     "nb",
     "de"
+   ]
+  },
+  {
+   "id": "30-el/bus",
+   "key": "bus",
+   "name": "bus",
+   "order": 17,
+   "axis": "routing",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "bus.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 -99.04 187 224.04\"><g transform=\"translate(0 22)\"><polygon points=\"26,78 28.9,68.5 31.7,70.3 34.5,71.9 37.4,71.9 40.3,71.9 43.1,71.9 46,71.9 48.8,71.9 51.6,71.9 54.5,71.9 57.4,71.9 60.2,71.9 63.1,71.9 65.9,71.9 68.8,71.9 71.6,71.9 74.5,71.9 77.3,71.9 80.2,71.9 83,71.9 85.9,71.9 88.7,71.9 91.5,71.9 94.4,71.9 97.3,71.9 100.1,71.9 103,71.9 105.8,71.9 108.7,71.9 111.5,71.9 114.4,71.9 117.2,71.9 120,71.9 122.9,71.9 125.8,71.9 128.6,71.9 131.5,71.9 134.3,71.9 137.2,71.9 140,71.9 142.8,72.2 145.7,73.1 148.6,73.9 151.4,74.7 154.3,75.5 157.1,76.4 160,77.2 162.8,78 162.8,78 160,78.8 157.1,79.6 154.3,80.5 151.4,81.3 148.6,82.1 145.7,82.9 142.8,83.8 140,84.1 137.2,84.1 134.3,84.1 131.5,84.1 128.6,84.1 125.8,84.1 122.9,84.1 120,84.1 117.2,84.1 114.4,84.1 111.5,84.1 108.7,84.1 105.8,84.1 103,84.1 100.1,84.1 97.3,84.1 94.4,84.1 91.5,84.1 88.7,84.1 85.9,84.1 83,84.1 80.2,84.1 77.3,84.1 74.5,84.1 71.6,84.1 68.8,84.1 65.9,84.1 63.1,84.1 60.2,84.1 57.4,84.1 54.5,84.1 51.6,84.1 48.8,84.1 46,84.1 43.1,84.1 40.3,84.1 37.4,84.1 34.5,84.1 31.7,85.7 28.9,87.5 26,78\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,78 28.9,78 31.7,78 34.5,78 37.4,78 40.3,78 43.1,78 46,78 48.8,78 51.6,78 54.5,78 57.4,78 60.2,78 63.1,78 65.9,78 68.8,78 71.6,78 74.5,78 77.3,78 80.2,78 83,78 85.9,78 88.7,78 91.5,78 94.4,78 97.3,78 100.1,78 103,78 105.8,78 108.7,78 111.5,78 114.4,78 117.2,78 120,78 122.9,78 125.8,78 128.6,78 131.5,78 134.3,78 137.2,78 140,78 142.8,78 145.7,78 148.6,78 151.4,78 154.3,78 157.1,78 160,78 162.8,78\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"78\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,78 14.4,76.6 15.2,75.2 16,74 16.7,72.9 17.5,72 18.3,71.3 19.1,70.9 19.8,70.8 20.6,70.9 21.4,71.3 22.1,72 22.9,72.9 23.7,74 24.5,75.2 25.2,76.6 26,78 26.8,79.4 27.5,80.8 28.3,82 29.1,83.1 29.9,84 30.6,84.7 31.4,85.1 32.2,85.2 32.9,85.1 33.7,84.7 34.5,84 35.3,83.1 36,82 36.8,80.8 37.6,79.4 38.4,78\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><polygon points=\"26,52 28.9,42.5 31.7,44.3 34.5,45.9 37.4,45.9 40.3,45.9 43.1,45.9 46,45.9 48.8,45.9 51.6,45.9 54.5,45.9 57.4,45.9 60.2,45.9 63.1,45.9 65.9,45.9 68.8,45.9 71.6,45.9 74.5,45.9 77.3,45.9 80.2,45.9 83,45.9 85.9,45.9 88.7,45.9 91.5,45.9 94.4,45.9 97.3,45.9 100.1,45.9 103,45.9 105.8,45.9 108.7,45.9 111.5,45.9 114.4,45.9 117.2,45.9 120,45.9 122.9,45.9 125.8,45.9 128.6,45.9 131.5,45.9 134.3,45.9 137.2,45.9 140,45.9 142.8,46.2 145.7,47.1 148.6,47.9 151.4,48.7 154.3,49.5 157.1,50.4 160,51.2 162.8,52 162.8,52 160,52.8 157.1,53.6 154.3,54.5 151.4,55.3 148.6,56.1 145.7,56.9 142.8,57.8 140,58.1 137.2,58.1 134.3,58.1 131.5,58.1 128.6,58.1 125.8,58.1 122.9,58.1 120,58.1 117.2,58.1 114.4,58.1 111.5,58.1 108.7,58.1 105.8,58.1 103,58.1 100.1,58.1 97.3,58.1 94.4,58.1 91.5,58.1 88.7,58.1 85.9,58.1 83,58.1 80.2,58.1 77.3,58.1 74.5,58.1 71.6,58.1 68.8,58.1 65.9,58.1 63.1,58.1 60.2,58.1 57.4,58.1 54.5,58.1 51.6,58.1 48.8,58.1 46,58.1 43.1,58.1 40.3,58.1 37.4,58.1 34.5,58.1 31.7,59.7 28.9,61.5 26,52\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,52 28.9,52 31.7,52 34.5,52 37.4,52 40.3,52 43.1,52 46,52 48.8,52 51.6,52 54.5,52 57.4,52 60.2,52 63.1,52 65.9,52 68.8,52 71.6,52 74.5,52 77.3,52 80.2,52 83,52 85.9,52 88.7,52 91.5,52 94.4,52 97.3,52 100.1,52 103,52 105.8,52 108.7,52 111.5,52 114.4,52 117.2,52 120,52 122.9,52 125.8,52 128.6,52 131.5,52 134.3,52 137.2,52 140,52 142.8,52 145.7,52 148.6,52 151.4,52 154.3,52 157.1,52 160,52 162.8,52\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"52\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,52 14.4,50.6 15.2,49.2 16,48 16.7,46.9 17.5,46 18.3,45.3 19.1,44.9 19.8,44.8 20.6,44.9 21.4,45.3 22.1,46 22.9,46.9 23.7,48 24.5,49.2 25.2,50.6 26,52 26.8,53.4 27.5,54.8 28.3,56 29.1,57.1 29.9,58 30.6,58.7 31.4,59.1 32.2,59.2 32.9,59.1 33.7,58.7 34.5,58 35.3,57.1 36,56 36.8,54.8 37.6,53.4 38.4,52\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><line x1=\"26\" y1=\"60.8\" x2=\"88.4\" y2=\"-45.5\" stroke=\"#000\" stroke-width=\"2.1\" stroke-dasharray=\"7.8 5.2\"/><line x1=\"26\" y1=\"34.8\" x2=\"88.4\" y2=\"-45.5\" stroke=\"#000\" stroke-width=\"2.1\" stroke-dasharray=\"7.8 5.2\"/><rect x=\"66.3\" y=\"-89.7\" width=\"44.2\" height=\"44.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.1\"/><path d=\"M91.41 -75.65C94.06 -75.65 94.59 -73.91 95.37 -71.47C95.83 -71.4 96.26 -71.5 96.54 -71.65C96.4 -73.35 96.26 -75.04 95.8 -77.13H82.59L79.02 -77.17C78.88 -76.96 78.91 -76.25 79.02 -76.04C79.87 -75.89 80.4 -75.5 81 -74.69L87.9 -65.27L87.83 -65.24L80.01 -56.14C79.69 -55.75 79.37 -55.5 78.98 -55.4C78.88 -55.15 78.84 -54.48 78.98 -54.23C78.98 -54.23 80.51 -54.3 81.5 -54.3H96.29C96.83 -56.21 97.04 -58.16 97.21 -60.14C96.9 -60.32 96.44 -60.39 96.05 -60.32C95.34 -57.77 94.42 -55.82 91.69 -55.82H81.89L91.09 -65.73L91.13 -65.91L83.41 -75.65Z\" fill=\"#000\"/><line x1=\"110.5\" y1=\"-67.6\" x2=\"136.5\" y2=\"-67.6\" stroke=\"#000\" stroke-width=\"2.6\"/><rect x=\"136.5\" y=\"-89.7\" width=\"44.2\" height=\"44.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.6\"/><path d=\"M 151.3 -72.6 A 6.6 6.6 0 0 1 151.3 -62.6\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.6\"/><path d=\"M 157.3 -77.5 A 13.3 13.3 0 0 1 157.3 -57.7\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.6\"/><path d=\"M 163.2 -82.5 A 19.9 19.9 0 0 1 163.2 -52.7\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.6\"/><path d=\"M156.55 -107.5 156.23 -105.53H158.25C160.35 -105.53 161.42 -104.59 161.42 -103.01C161.42 -102.76 161.37 -102.44 161.32 -102.14C161 -100.22 159.64 -99.2 157.37 -99.2C155.12 -99.2 154.25 -100.19 153.59 -101.5L151.73 -100.29C152.55 -98.73 153.93 -97.2 157.17 -97.2C161.39 -97.2 163.86 -99.77 163.86 -102.79C163.86 -104.93 162.55 -106.22 160.8 -106.49L160.82 -106.61C163.44 -107.18 164.92 -108.99 164.92 -111.16C164.92 -113.63 162.95 -115.04 159.98 -115.04C157.17 -115.04 155.54 -113.78 154.3 -112.25L155.78 -110.86C156.7 -112.12 157.93 -113.04 159.71 -113.04C161.34 -113.04 162.43 -112.27 162.43 -110.94C162.43 -110.69 162.38 -110.44 162.33 -110.17C162.03 -108.57 160.72 -107.5 158.43 -107.5Z\" fill=\"#000\"/></g></svg>"
+    }
    ],
-   "example": "@E vox \"E\"\n§ 2\nE[n4 b.whistle]'2",
-   "source": "Jacquard (2017)"
+   "syno": "{s880'2 s1320'2}r3",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Bus Σ: several sounds go through one process together.",
+    "es": "Bus Σ: varios sonidos pasan juntos por un mismo proceso.",
+    "nb": "Buss Σ: flere lyder går sammen gjennom én prosess.",
+    "de": "Bus Σ: Mehrere Klänge laufen gemeinsam durch einen Prozess."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/comb",
+   "key": "comb",
+   "name": "comb",
+   "order": 10,
+   "axis": "processor",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "comb.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 55.36 169.35 69.64\"><g transform=\"translate(0 -69)\"><polygon points=\"26,169 28.9,159.5 31.7,161.3 34.5,162.9 37.4,162.9 40.3,162.9 43.1,162.9 46,162.9 48.8,162.9 51.6,162.9 54.5,162.9 57.4,162.9 60.2,162.9 63.1,162.9 65.9,162.9 68.8,162.9 71.6,162.9 74.5,162.9 77.3,162.9 80.2,162.9 83,162.9 85.9,162.9 88.7,162.9 91.5,162.9 94.4,162.9 97.3,162.9 100.1,162.9 103,162.9 105.8,162.9 108.7,162.9 111.5,162.9 114.4,162.9 117.2,162.9 120,162.9 122.9,162.9 125.8,162.9 128.6,162.9 131.5,162.9 134.3,162.9 137.2,162.9 140,162.9 142.8,163.2 145.7,164.1 148.6,164.9 151.4,165.7 154.3,166.5 157.1,167.4 160,168.2 162.8,169 162.8,169 160,169.8 157.1,170.6 154.3,171.5 151.4,172.3 148.6,173.1 145.7,173.9 142.8,174.8 140,175.1 137.2,175.1 134.3,175.1 131.5,175.1 128.6,175.1 125.8,175.1 122.9,175.1 120,175.1 117.2,175.1 114.4,175.1 111.5,175.1 108.7,175.1 105.8,175.1 103,175.1 100.1,175.1 97.3,175.1 94.4,175.1 91.5,175.1 88.7,175.1 85.9,175.1 83,175.1 80.2,175.1 77.3,175.1 74.5,175.1 71.6,175.1 68.8,175.1 65.9,175.1 63.1,175.1 60.2,175.1 57.4,175.1 54.5,175.1 51.6,175.1 48.8,175.1 46,175.1 43.1,175.1 40.3,175.1 37.4,175.1 34.5,175.1 31.7,176.7 28.9,178.5 26,169\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,169 28.9,169 31.7,169 34.5,169 37.4,169 40.3,169 43.1,169 46,169 48.8,169 51.6,169 54.5,169 57.4,169 60.2,169 63.1,169 65.9,169 68.8,169 71.6,169 74.5,169 77.3,169 80.2,169 83,169 85.9,169 88.7,169 91.5,169 94.4,169 97.3,169 100.1,169 103,169 105.8,169 108.7,169 111.5,169 114.4,169 117.2,169 120,169 122.9,169 125.8,169 128.6,169 131.5,169 134.3,169 137.2,169 140,169 142.8,169 145.7,169 148.6,169 151.4,169 154.3,169 157.1,169 160,169 162.8,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"169\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,169 14.4,167.6 15.2,166.2 16,165 16.7,163.9 17.5,163 18.3,162.3 19.1,161.9 19.8,161.8 20.6,161.9 21.4,162.3 22.1,163 22.9,163.9 23.7,165 24.5,166.2 25.2,167.6 26,169 26.8,170.4 27.5,171.8 28.3,173 29.1,174.1 29.9,175 30.6,175.7 31.4,176.1 32.2,176.2 32.9,176.1 33.7,175.7 34.5,175 35.3,174.1 36,173 36.8,171.8 37.6,170.4 38.4,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><rect x=\"73.6\" y=\"155.7\" width=\"26.5\" height=\"26.5\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.6\"/><path d=\"M 78.9 165.8 V 172.2 M 78.9 169 H 94.8 M 94.8 165.8 V 172.2\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><path d=\"M 94.8 165 C 91.6 157.1 82.1 157.1 79.7 164.2\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><path d=\"M63.51 148.15C64.87 148.15 65.48 147.5 65.66 146.59C65.73 146.2 65.78 145.9 65.78 145.7C65.78 145.03 65.29 144.49 64.03 144.49C62.67 144.49 62.05 145.13 61.88 146.05C61.8 146.42 61.75 146.71 61.75 146.91C61.75 147.6 62.25 148.15 63.51 148.15ZM84.58 145.9H75.61L80.85 141.9C83.93 139.6 85.74 137.62 85.74 134.83C85.74 132.19 83.84 130.36 80.65 130.36C77.39 130.36 75.54 132.19 74.52 134.46L76.55 135.25C77.29 133.7 78.4 132.39 80.4 132.39C82.23 132.39 83.27 133.4 83.27 134.88C83.27 135.13 83.24 135.35 83.19 135.65C82.9 137.45 82.21 138.39 79.54 140.47L72.99 145.55L72.62 147.9H84.26ZM94.14 142.22C95.49 142.22 96.11 141.58 96.28 140.66C96.36 140.29 96.41 139.97 96.41 139.77C96.41 139.11 95.91 138.56 94.65 138.56C93.3 138.56 92.68 139.21 92.51 140.12C92.43 140.49 92.38 140.81 92.38 141.01C92.38 141.68 92.88 142.22 94.14 142.22ZM111.99 147.9 112.56 144.54H115.08L115.38 142.64H112.88L114.88 130.66H111.82L102.31 142.37L101.94 144.54H110.31L109.77 147.9ZM112.12 133.13H112.24L110.64 142.64H104.39Z\" fill=\"#000\"/></g></svg>"
+    }
+   ],
+   "syno": "s220'2dc.2,4",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Comb: a delay that returns into itself; its time and how long it rings, in seconds.",
+    "es": "Comb: un delay que vuelve sobre sí; su tiempo y cuánto resuena, en segundos.",
+    "nb": "Kamfilter: en forsinkelse som går tilbake i seg selv; tiden og etterklangen i sekunder.",
+    "de": "Kammfilter: eine Verzögerung, die in sich zurückläuft; ihre Zeit und ihr Nachklang in Sekunden."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/delay",
+   "key": "delay",
+   "name": "delay",
+   "order": 9,
+   "axis": "processor",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "delay.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 55.36 169.35 69.64\"><g transform=\"translate(0 -69)\"><polygon points=\"26,169 28.9,159.5 31.7,161.3 34.5,162.9 37.4,162.9 40.3,162.9 43.1,162.9 46,162.9 48.8,162.9 51.6,162.9 54.5,162.9 57.4,162.9 60.2,162.9 63.1,162.9 65.9,162.9 68.8,162.9 71.6,162.9 74.5,162.9 77.3,162.9 80.2,162.9 83,162.9 85.9,162.9 88.7,162.9 91.5,162.9 94.4,162.9 97.3,162.9 100.1,162.9 103,162.9 105.8,162.9 108.7,162.9 111.5,162.9 114.4,162.9 117.2,162.9 120,162.9 122.9,162.9 125.8,162.9 128.6,162.9 131.5,162.9 134.3,162.9 137.2,162.9 140,162.9 142.8,163.2 145.7,164.1 148.6,164.9 151.4,165.7 154.3,166.5 157.1,167.4 160,168.2 162.8,169 162.8,169 160,169.8 157.1,170.6 154.3,171.5 151.4,172.3 148.6,173.1 145.7,173.9 142.8,174.8 140,175.1 137.2,175.1 134.3,175.1 131.5,175.1 128.6,175.1 125.8,175.1 122.9,175.1 120,175.1 117.2,175.1 114.4,175.1 111.5,175.1 108.7,175.1 105.8,175.1 103,175.1 100.1,175.1 97.3,175.1 94.4,175.1 91.5,175.1 88.7,175.1 85.9,175.1 83,175.1 80.2,175.1 77.3,175.1 74.5,175.1 71.6,175.1 68.8,175.1 65.9,175.1 63.1,175.1 60.2,175.1 57.4,175.1 54.5,175.1 51.6,175.1 48.8,175.1 46,175.1 43.1,175.1 40.3,175.1 37.4,175.1 34.5,175.1 31.7,176.7 28.9,178.5 26,169\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,169 28.9,169 31.7,169 34.5,169 37.4,169 40.3,169 43.1,169 46,169 48.8,169 51.6,169 54.5,169 57.4,169 60.2,169 63.1,169 65.9,169 68.8,169 71.6,169 74.5,169 77.3,169 80.2,169 83,169 85.9,169 88.7,169 91.5,169 94.4,169 97.3,169 100.1,169 103,169 105.8,169 108.7,169 111.5,169 114.4,169 117.2,169 120,169 122.9,169 125.8,169 128.6,169 131.5,169 134.3,169 137.2,169 140,169 142.8,169 145.7,169 148.6,169 151.4,169 154.3,169 157.1,169 160,169 162.8,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"169\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,169 14.4,167.6 15.2,166.2 16,165 16.7,163.9 17.5,163 18.3,162.3 19.1,161.9 19.8,161.8 20.6,161.9 21.4,162.3 22.1,163 22.9,163.9 23.7,165 24.5,166.2 25.2,167.6 26,169 26.8,170.4 27.5,171.8 28.3,173 29.1,174.1 29.9,175 30.6,175.7 31.4,176.1 32.2,176.2 32.9,176.1 33.7,175.7 34.5,175 35.3,174.1 36,173 36.8,171.8 37.6,170.4 38.4,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><rect x=\"58.8\" y=\"155.7\" width=\"26.5\" height=\"26.5\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.6\"/><path d=\"M 64.1 165.8 V 172.2 M 64.1 169 H 80 M 80 165.8 V 172.2\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><path d=\"M63.53 148.15C64.89 148.15 65.5 147.5 65.68 146.59C65.75 146.2 65.8 145.9 65.8 145.7C65.8 145.03 65.31 144.49 64.05 144.49C62.69 144.49 62.07 145.13 61.9 146.05C61.82 146.42 61.77 146.71 61.77 146.91C61.77 147.6 62.27 148.15 63.53 148.15ZM77.36 137.9 77.04 139.87H79.06C81.16 139.87 82.23 140.81 82.23 142.39C82.23 142.64 82.18 142.96 82.13 143.26C81.81 145.18 80.45 146.2 78.17 146.2C75.93 146.2 75.06 145.21 74.4 143.9L72.54 145.11C73.36 146.66 74.74 148.2 77.98 148.2C82.2 148.2 84.67 145.63 84.67 142.61C84.67 140.47 83.36 139.18 81.61 138.91L81.63 138.79C84.25 138.22 85.73 136.41 85.73 134.24C85.73 131.77 83.76 130.36 80.79 130.36C77.98 130.36 76.35 131.62 75.11 133.15L76.59 134.54C77.51 133.28 78.74 132.36 80.52 132.36C82.15 132.36 83.24 133.13 83.24 134.46C83.24 134.71 83.19 134.96 83.14 135.23C82.84 136.83 81.53 137.9 79.24 137.9Z\" fill=\"#000\"/></g></svg>"
+    }
+   ],
+   "syno": "s220'2d.3",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Delay; the figure is its time in seconds.",
+    "es": "Delay; la cifra es su tiempo en segundos.",
+    "nb": "Forsinkelse; tallet er tiden i sekunder.",
+    "de": "Verzögerung; die Zahl ist die Zeit in Sekunden."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/distortion",
+   "key": "distortion",
+   "name": "distortion",
+   "order": 12,
+   "axis": "processor",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "distortion.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 55.36 169.35 69.64\"><g transform=\"translate(0 -69)\"><polygon points=\"26,169 28.9,159.5 31.7,161.3 34.5,162.9 37.4,162.9 40.3,162.9 43.1,162.9 46,162.9 48.8,162.9 51.6,162.9 54.5,162.9 57.4,162.9 60.2,162.9 63.1,162.9 65.9,162.9 68.8,162.9 71.6,162.9 74.5,162.9 77.3,162.9 80.2,162.9 83,162.9 85.9,162.9 88.7,162.9 91.5,162.9 94.4,162.9 97.3,162.9 100.1,162.9 103,162.9 105.8,162.9 108.7,162.9 111.5,162.9 114.4,162.9 117.2,162.9 120,162.9 122.9,162.9 125.8,162.9 128.6,162.9 131.5,162.9 134.3,162.9 137.2,162.9 140,162.9 142.8,163.2 145.7,164.1 148.6,164.9 151.4,165.7 154.3,166.5 157.1,167.4 160,168.2 162.8,169 162.8,169 160,169.8 157.1,170.6 154.3,171.5 151.4,172.3 148.6,173.1 145.7,173.9 142.8,174.8 140,175.1 137.2,175.1 134.3,175.1 131.5,175.1 128.6,175.1 125.8,175.1 122.9,175.1 120,175.1 117.2,175.1 114.4,175.1 111.5,175.1 108.7,175.1 105.8,175.1 103,175.1 100.1,175.1 97.3,175.1 94.4,175.1 91.5,175.1 88.7,175.1 85.9,175.1 83,175.1 80.2,175.1 77.3,175.1 74.5,175.1 71.6,175.1 68.8,175.1 65.9,175.1 63.1,175.1 60.2,175.1 57.4,175.1 54.5,175.1 51.6,175.1 48.8,175.1 46,175.1 43.1,175.1 40.3,175.1 37.4,175.1 34.5,175.1 31.7,176.7 28.9,178.5 26,169\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,169 28.9,169 31.7,169 34.5,169 37.4,169 40.3,169 43.1,169 46,169 48.8,169 51.6,169 54.5,169 57.4,169 60.2,169 63.1,169 65.9,169 68.8,169 71.6,169 74.5,169 77.3,169 80.2,169 83,169 85.9,169 88.7,169 91.5,169 94.4,169 97.3,169 100.1,169 103,169 105.8,169 108.7,169 111.5,169 114.4,169 117.2,169 120,169 122.9,169 125.8,169 128.6,169 131.5,169 134.3,169 137.2,169 140,169 142.8,169 145.7,169 148.6,169 151.4,169 154.3,169 157.1,169 160,169 162.8,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"169\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,169 14.4,167.6 15.2,166.2 16,165 16.7,163.9 17.5,163 18.3,162.3 19.1,161.9 19.8,161.8 20.6,161.9 21.4,162.3 22.1,163 22.9,163.9 23.7,165 24.5,166.2 25.2,167.6 26,169 26.8,170.4 27.5,171.8 28.3,173 29.1,174.1 29.9,175 30.6,175.7 31.4,176.1 32.2,176.2 32.9,176.1 33.7,175.7 34.5,175 35.3,174.1 36,173 36.8,171.8 37.6,170.4 38.4,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><rect x=\"57.2\" y=\"155.7\" width=\"26.5\" height=\"26.5\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.6\"/><polyline points=\"62.5,169 63.2,166 63.8,163.2 64.5,162.6 65.2,162.6 65.8,162.6 66.5,162.6 67.1,162.6 67.8,162.6 68.5,162.6 69.1,163.2 69.8,166 70.5,169 71.1,172 71.8,174.8 72.4,175.4 73.1,175.4 73.8,175.4 74.4,175.4 75.1,175.4 75.8,175.4 76.4,175.4 77.1,174.8 77.8,172 78.4,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><path d=\"M68.45 137.9 68.13 139.87H70.15C72.25 139.87 73.32 140.81 73.32 142.39C73.32 142.64 73.27 142.96 73.22 143.26C72.9 145.18 71.54 146.2 69.27 146.2C67.02 146.2 66.15 145.21 65.49 143.9L63.63 145.11C64.45 146.66 65.83 148.2 69.07 148.2C73.29 148.2 75.76 145.63 75.76 142.61C75.76 140.47 74.45 139.18 72.7 138.91L72.72 138.79C75.34 138.22 76.82 136.41 76.82 134.24C76.82 131.77 74.85 130.36 71.88 130.36C69.07 130.36 67.44 131.62 66.2 133.15L67.68 134.54C68.6 133.28 69.83 132.36 71.61 132.36C73.24 132.36 74.33 133.13 74.33 134.46C74.33 134.71 74.28 134.96 74.23 135.23C73.93 136.83 72.62 137.9 70.33 137.9Z\" fill=\"#000\"/></g></svg>"
+    }
+   ],
+   "syno": "s220'2x3",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Distortion: the wave is cut.",
+    "es": "Distorsión: la onda se recorta.",
+    "nb": "Forvrengning: bølgen kuttes.",
+    "de": "Verzerrung: Die Welle wird beschnitten."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/envelope",
+   "key": "envelope",
+   "of": "00-orq/envelope",
+   "name": "thickness of a line",
+   "order": 7.5,
+   "axis": "intensity",
+   "sign": "native",
+   "symbols": [
+    {
+     "file": "envelope.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 75 169.35 50\"><g transform=\"translate(0 -69)\"><polygon points=\"26,169 28.9,166.3 31.7,163.7 34.5,161 37.4,158.4 40.3,160.4 43.1,160.4 46,160.4 48.8,160.4 51.6,160.4 54.5,160.4 57.4,160.4 60.2,160.4 63.1,160.4 65.9,160.4 68.8,160.4 71.6,160.4 74.5,160.4 77.3,160.4 80.2,160.4 83,160.4 85.9,160.4 88.7,160.4 91.5,160.4 94.4,160.4 97.3,160.4 100.1,160.4 103,160.4 105.8,160.4 108.7,160.4 111.5,160.4 114.4,160.4 117.2,160.4 120,160.4 122.9,160.4 125.8,160.4 128.6,160.4 131.5,160.4 134.3,160.4 137.2,160.4 140,160.4 142.8,160.4 145.7,160.4 148.6,160.4 151.4,160.4 154.3,160.4 157.1,160.4 160,160.9 162.8,169 162.8,169 160,177.1 157.1,177.6 154.3,177.6 151.4,177.6 148.6,177.6 145.7,177.6 142.8,177.6 140,177.6 137.2,177.6 134.3,177.6 131.5,177.6 128.6,177.6 125.8,177.6 122.9,177.6 120,177.6 117.2,177.6 114.4,177.6 111.5,177.6 108.7,177.6 105.8,177.6 103,177.6 100.1,177.6 97.3,177.6 94.4,177.6 91.5,177.6 88.7,177.6 85.9,177.6 83,177.6 80.2,177.6 77.3,177.6 74.5,177.6 71.6,177.6 68.8,177.6 65.9,177.6 63.1,177.6 60.2,177.6 57.4,177.6 54.5,177.6 51.6,177.6 48.8,177.6 46,177.6 43.1,177.6 40.3,177.6 37.4,179.6 34.5,177 31.7,174.3 28.9,171.7 26,169\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,169 28.9,169 31.7,169 34.5,169 37.4,169 40.3,169 43.1,169 46,169 48.8,169 51.6,169 54.5,169 57.4,169 60.2,169 63.1,169 65.9,169 68.8,169 71.6,169 74.5,169 77.3,169 80.2,169 83,169 85.9,169 88.7,169 91.5,169 94.4,169 97.3,169 100.1,169 103,169 105.8,169 108.7,169 111.5,169 114.4,169 117.2,169 120,169 122.9,169 125.8,169 128.6,169 131.5,169 134.3,169 137.2,169 140,169 142.8,169 145.7,169 148.6,169 151.4,169 154.3,169 157.1,169 160,169 162.8,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"169\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,169 14.4,167.6 15.2,166.2 16,165 16.7,163.9 17.5,163 18.3,162.3 19.1,161.9 19.8,161.8 20.6,161.9 21.4,162.3 22.1,163 22.9,163.9 23.7,165 24.5,166.2 25.2,167.6 26,169 26.8,170.4 27.5,171.8 28.3,173 29.1,174.1 29.9,175 30.6,175.7 31.4,176.1 32.2,176.2 32.9,176.1 33.7,175.7 34.5,175 35.3,174.1 36,173 36.8,171.8 37.6,170.4 38.4,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/></g></svg>"
+    }
+   ],
+   "syno": "s220'2e5070",
+   "source": "syNo electronics, ELECTRO.md",
+   "text": {
+    "en": "The thickness of the line is the loudness: it swells and thins with the sound.",
+    "es": "El grosor de la línea es la intensidad: engorda y se afina con el sonido.",
+    "nb": "Tykkelsen på linjen er styrken: den svulmer og smalner med lyden.",
+    "de": "Die Dicke der Linie ist die Lautstärke: Sie schwillt an und wird dünner mit dem Klang."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/feedback",
+   "key": "feedback",
+   "name": "feedback",
+   "order": 18,
+   "axis": "routing",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "feedback.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 -80.15 273.24 231.15\"><g transform=\"translate(0 48)\"><polygon points=\"26,52 28.9,42.5 31.7,44.3 34.5,45.9 37.4,45.9 40.3,45.9 43.1,45.9 46,45.9 48.8,45.9 51.6,45.9 54.5,45.9 57.4,45.9 60.2,45.9 63.1,45.9 65.9,45.9 68.8,45.9 71.6,45.9 74.5,45.9 77.3,45.9 80.2,45.9 83,45.9 85.9,45.9 88.7,45.9 91.5,45.9 94.4,45.9 97.3,45.9 100.1,45.9 103,45.9 105.8,45.9 108.7,45.9 111.5,45.9 114.4,45.9 117.2,45.9 120,45.9 122.9,45.9 125.8,45.9 128.6,45.9 131.5,45.9 134.3,45.9 137.2,45.9 140,45.9 142.8,46.2 145.7,47.1 148.6,47.9 151.4,48.7 154.3,49.5 157.1,50.4 160,51.2 162.8,52 162.8,52 160,52.8 157.1,53.6 154.3,54.5 151.4,55.3 148.6,56.1 145.7,56.9 142.8,57.8 140,58.1 137.2,58.1 134.3,58.1 131.5,58.1 128.6,58.1 125.8,58.1 122.9,58.1 120,58.1 117.2,58.1 114.4,58.1 111.5,58.1 108.7,58.1 105.8,58.1 103,58.1 100.1,58.1 97.3,58.1 94.4,58.1 91.5,58.1 88.7,58.1 85.9,58.1 83,58.1 80.2,58.1 77.3,58.1 74.5,58.1 71.6,58.1 68.8,58.1 65.9,58.1 63.1,58.1 60.2,58.1 57.4,58.1 54.5,58.1 51.6,58.1 48.8,58.1 46,58.1 43.1,58.1 40.3,58.1 37.4,58.1 34.5,58.1 31.7,59.7 28.9,61.5 26,52\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,52 28.9,52 31.7,52 34.5,52 37.4,52 40.3,52 43.1,52 46,52 48.8,52 51.6,52 54.5,52 57.4,52 60.2,52 63.1,52 65.9,52 68.8,52 71.6,52 74.5,52 77.3,52 80.2,52 83,52 85.9,52 88.7,52 91.5,52 94.4,52 97.3,52 100.1,52 103,52 105.8,52 108.7,52 111.5,52 114.4,52 117.2,52 120,52 122.9,52 125.8,52 128.6,52 131.5,52 134.3,52 137.2,52 140,52 142.8,52 145.7,52 148.6,52 151.4,52 154.3,52 157.1,52 160,52 162.8,52\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"52\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,52 14.4,50.6 15.2,49.2 16,48 16.7,46.9 17.5,46 18.3,45.3 19.1,44.9 19.8,44.8 20.6,44.9 21.4,45.3 22.1,46 22.9,46.9 23.7,48 24.5,49.2 25.2,50.6 26,52 26.8,53.4 27.5,54.8 28.3,56 29.1,57.1 29.9,58 30.6,58.7 31.4,59.1 32.2,59.2 32.9,59.1 33.7,58.7 34.5,58 35.3,57.1 36,56 36.8,54.8 37.6,53.4 38.4,52\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><polygon points=\"26,78 28.9,68.5 31.7,70.3 34.5,71.9 37.4,71.9 40.3,71.9 43.1,71.9 46,71.9 48.8,71.9 51.6,71.9 54.5,71.9 57.4,71.9 60.2,71.9 63.1,71.9 65.9,71.9 68.8,71.9 71.6,71.9 74.5,71.9 77.3,71.9 80.2,71.9 83,71.9 85.9,71.9 88.7,71.9 91.5,71.9 94.4,71.9 97.3,71.9 100.1,71.9 103,71.9 105.8,71.9 108.7,71.9 111.5,71.9 114.4,71.9 117.2,71.9 120,71.9 122.9,71.9 125.8,71.9 128.6,71.9 131.5,71.9 134.3,71.9 137.2,71.9 140,71.9 142.8,72.2 145.7,73.1 148.6,73.9 151.4,74.7 154.3,75.5 157.1,76.4 160,77.2 162.8,78 162.8,78 160,78.8 157.1,79.6 154.3,80.5 151.4,81.3 148.6,82.1 145.7,82.9 142.8,83.8 140,84.1 137.2,84.1 134.3,84.1 131.5,84.1 128.6,84.1 125.8,84.1 122.9,84.1 120,84.1 117.2,84.1 114.4,84.1 111.5,84.1 108.7,84.1 105.8,84.1 103,84.1 100.1,84.1 97.3,84.1 94.4,84.1 91.5,84.1 88.7,84.1 85.9,84.1 83,84.1 80.2,84.1 77.3,84.1 74.5,84.1 71.6,84.1 68.8,84.1 65.9,84.1 63.1,84.1 60.2,84.1 57.4,84.1 54.5,84.1 51.6,84.1 48.8,84.1 46,84.1 43.1,84.1 40.3,84.1 37.4,84.1 34.5,84.1 31.7,85.7 28.9,87.5 26,78\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,78 28.9,78 31.7,78 34.5,78 37.4,78 40.3,78 43.1,78 46,78 48.8,78 51.6,78 54.5,78 57.4,78 60.2,78 63.1,78 65.9,78 68.8,78 71.6,78 74.5,78 77.3,78 80.2,78 83,78 85.9,78 88.7,78 91.5,78 94.4,78 97.3,78 100.1,78 103,78 105.8,78 108.7,78 111.5,78 114.4,78 117.2,78 120,78 122.9,78 125.8,78 128.6,78 131.5,78 134.3,78 137.2,78 140,78 142.8,78 145.7,78 148.6,78 151.4,78 154.3,78 157.1,78 160,78 162.8,78\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"78\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,78 14.4,76.6 15.2,75.2 16,74 16.7,72.9 17.5,72 18.3,71.3 19.1,70.9 19.8,70.8 20.6,70.9 21.4,71.3 22.1,72 22.9,72.9 23.7,74 24.5,75.2 25.2,76.6 26,78 26.8,79.4 27.5,80.8 28.3,82 29.1,83.1 29.9,84 30.6,84.7 31.4,85.1 32.2,85.2 32.9,85.1 33.7,84.7 34.5,84 35.3,83.1 36,82 36.8,80.8 37.6,79.4 38.4,78\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><line x1=\"26\" y1=\"34.8\" x2=\"88.4\" y2=\"-45.5\" stroke=\"#000\" stroke-width=\"2.1\" stroke-dasharray=\"7.8 5.2\"/><line x1=\"26\" y1=\"60.8\" x2=\"88.4\" y2=\"-45.5\" stroke=\"#000\" stroke-width=\"2.1\" stroke-dasharray=\"7.8 5.2\"/><rect x=\"66.3\" y=\"-89.7\" width=\"44.2\" height=\"44.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"88.4\" cy=\"-67.6\" r=\"9.7\" fill=\"#000\"/><path d=\"M 110.5 -67.6 C 145.9 -67.6 137 -120.6 88.4 -120.6 S 30.9 -67.6 62.4 -67.6\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><path d=\"M 53.3 -76.7 L 66.3 -67.6 L 53.3 -58.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><path d=\"M156.65 -98.25C158.01 -98.25 158.62 -98.9 158.8 -99.81C158.87 -100.2 158.92 -100.5 158.92 -100.7C158.92 -101.37 158.43 -101.91 157.17 -101.91C155.81 -101.91 155.19 -101.27 155.02 -100.35C154.94 -99.98 154.89 -99.69 154.89 -99.49C154.89 -98.8 155.39 -98.25 156.65 -98.25ZM171.62 -98.2C177.64 -98.2 179.3 -105.44 179.3 -110.03C179.3 -113.86 177.72 -116.04 174.21 -116.04C168.21 -116.04 166.53 -108.8 166.53 -104.21C166.53 -100.38 168.13 -98.2 171.62 -98.2ZM171.74 -100.18C169.69 -100.18 168.8 -101.49 168.8 -103.71C168.8 -104.28 168.85 -104.95 168.97 -105.69L169.44 -108.58C170.01 -111.96 171.52 -114.06 174.09 -114.06C176.16 -114.06 177.05 -112.75 177.05 -110.53C177.05 -109.96 177 -109.29 176.88 -108.55L176.38 -105.66C175.82 -102.28 174.31 -100.18 171.74 -100.18ZM172.7 -105.69C173.84 -105.69 174.31 -106.18 174.43 -106.92C174.48 -107.22 174.51 -107.47 174.51 -107.61C174.51 -108.16 174.11 -108.55 173.12 -108.55C171.99 -108.55 171.52 -108.06 171.39 -107.32C171.34 -107.02 171.32 -106.77 171.32 -106.63C171.32 -106.08 171.71 -105.69 172.7 -105.69ZM192.61 -98.5 192.93 -100.5H188.54L191.1 -115.74H187.33L182.19 -111.25L183.45 -109.81L188.26 -113.99H188.46L186.21 -100.5H181.32L181 -98.5ZM202.1 -104.18C203.45 -104.18 204.07 -104.82 204.24 -105.74C204.32 -106.11 204.37 -106.43 204.37 -106.63C204.37 -107.29 203.87 -107.84 202.61 -107.84C201.26 -107.84 200.64 -107.19 200.47 -106.28C200.39 -105.91 200.34 -105.59 200.34 -105.39C200.34 -104.72 200.84 -104.18 202.1 -104.18ZM214.87 -93.26C218.18 -93.26 220.5 -94.84 221.16 -98.67L223.26 -111.25H220.99L220.62 -109H220.52C220.03 -110.65 218.79 -111.54 216.87 -111.54C212.64 -111.54 210.91 -107.05 210.91 -103.49C210.91 -100.43 212.25 -98.65 214.89 -98.65C217.11 -98.65 218.4 -99.93 219.36 -101.96H219.48L218.99 -99.04C218.5 -96.18 217.19 -95.17 214.96 -95.17C213.48 -95.17 212.45 -95.63 211.75 -96.5L210.27 -95.04C211.23 -93.83 212.77 -93.26 214.87 -93.26ZM215.73 -100.55C214.05 -100.55 213.21 -101.61 213.21 -103.46C213.21 -103.86 213.26 -104.16 213.33 -104.58L213.56 -105.86C213.93 -108.11 215.29 -109.64 217.56 -109.64C219.41 -109.64 220.57 -108.65 220.3 -107L219.93 -104.7C219.71 -103.37 219.06 -102.48 218.57 -101.91C217.73 -100.95 216.74 -100.55 215.73 -100.55ZM230.75 -98.25C232.11 -98.25 232.72 -98.9 232.9 -99.81C232.97 -100.2 233.02 -100.5 233.02 -100.7C233.02 -101.37 232.53 -101.91 231.27 -101.91C229.91 -101.91 229.29 -101.27 229.12 -100.35C229.04 -99.98 228.99 -99.69 228.99 -99.49C228.99 -98.8 229.49 -98.25 230.75 -98.25ZM245.59 -98.2C250.11 -98.2 252.53 -100.77 252.53 -103.64C252.53 -105.76 251.5 -106.95 249.67 -107.44L249.69 -107.64C252.06 -108.4 253.37 -110.21 253.37 -112.18C253.37 -114.51 251.64 -116.04 248.43 -116.04C244.23 -116.04 242.09 -113.52 242.09 -111.05C242.09 -109.42 242.95 -108.21 244.46 -107.66L244.43 -107.47C241.74 -106.77 240.16 -104.9 240.16 -102.48C240.16 -99.98 241.94 -98.2 245.59 -98.2ZM245.86 -100.13C243.76 -100.13 242.6 -101.04 242.6 -102.6C242.6 -102.95 242.63 -103.17 242.7 -103.64C243 -105.44 244.46 -106.6 246.85 -106.6C248.95 -106.6 250.11 -105.71 250.11 -104.13C250.11 -103.79 250.09 -103.56 250.01 -103.09C249.72 -101.29 248.26 -100.13 245.86 -100.13ZM247.25 -108.45C245.39 -108.45 244.36 -109.24 244.36 -110.65C244.36 -110.9 244.38 -111.15 244.43 -111.47C244.68 -113.02 245.96 -114.11 248.11 -114.11C249.96 -114.11 251 -113.3 251 -111.89C251 -111.67 250.98 -111.39 250.93 -111.1C250.68 -109.52 249.4 -108.45 247.25 -108.45ZM268.24 -115.74H258.66L256.46 -106.21L258.39 -105.96C259.23 -106.7 260.14 -107.37 261.72 -107.37C263.72 -107.37 264.76 -106.33 264.76 -104.63C264.76 -104.23 264.74 -104.01 264.66 -103.56C264.32 -101.46 262.91 -100.2 260.63 -100.2C258.61 -100.2 257.74 -101.17 257.03 -102.5L255.08 -101.22C255.89 -99.69 257.55 -98.2 260.41 -98.2C264.96 -98.2 267.28 -101.39 267.28 -104.77C267.28 -107.59 265.4 -109.29 262.66 -109.29C260.83 -109.29 259.82 -108.53 258.81 -107.29H258.66L260.21 -113.72H267.9Z\" fill=\"#000\"/></g></svg>"
+    }
+   ],
+   "syno": "{s1320'2 s880'2}g",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Feedback: what comes out goes in again.",
+    "es": "Feedback: lo que sale vuelve a entrar.",
+    "nb": "Tilbakekobling: det som kommer ut, går inn igjen.",
+    "de": "Rückkopplung: Was herauskommt, geht wieder hinein."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/filter-modulation",
+   "key": "filter-modulation",
+   "name": "modulated filter",
+   "order": 16,
+   "axis": "modulation",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "filter-modulation.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 55.36 219.57 123.61\"><g transform=\"translate(0 -69)\"><polygon points=\"26,169 28.9,159.5 31.7,161.3 34.5,162.9 37.4,162.9 40.3,162.9 43.1,162.9 46,162.9 48.8,162.9 51.6,162.9 54.5,162.9 57.4,162.9 60.2,162.9 63.1,162.9 65.9,162.9 68.8,162.9 71.6,162.9 74.5,162.9 77.3,162.9 80.2,162.9 83,162.9 85.9,162.9 88.7,162.9 91.5,162.9 94.4,162.9 97.3,162.9 100.1,162.9 103,162.9 105.8,162.9 108.7,162.9 111.5,162.9 114.4,162.9 117.2,162.9 120,162.9 122.9,162.9 125.8,162.9 128.6,162.9 131.5,162.9 134.3,162.9 137.2,162.9 140,162.9 142.8,163.2 145.7,164.1 148.6,164.9 151.4,165.7 154.3,166.5 157.1,167.4 160,168.2 162.8,169 162.8,169 160,169.8 157.1,170.6 154.3,171.5 151.4,172.3 148.6,173.1 145.7,173.9 142.8,174.8 140,175.1 137.2,175.1 134.3,175.1 131.5,175.1 128.6,175.1 125.8,175.1 122.9,175.1 120,175.1 117.2,175.1 114.4,175.1 111.5,175.1 108.7,175.1 105.8,175.1 103,175.1 100.1,175.1 97.3,175.1 94.4,175.1 91.5,175.1 88.7,175.1 85.9,175.1 83,175.1 80.2,175.1 77.3,175.1 74.5,175.1 71.6,175.1 68.8,175.1 65.9,175.1 63.1,175.1 60.2,175.1 57.4,175.1 54.5,175.1 51.6,175.1 48.8,175.1 46,175.1 43.1,175.1 40.3,175.1 37.4,175.1 34.5,175.1 31.7,176.7 28.9,178.5 26,169\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,169 28.9,169 31.7,169 34.5,169 37.4,169 40.3,169 43.1,169 46,169 48.8,169 51.6,169 54.5,169 57.4,169 60.2,169 63.1,169 65.9,169 68.8,169 71.6,169 74.5,169 77.3,169 80.2,169 83,169 85.9,169 88.7,169 91.5,169 94.4,169 97.3,169 100.1,169 103,169 105.8,169 108.7,169 111.5,169 114.4,169 117.2,169 120,169 122.9,169 125.8,169 128.6,169 131.5,169 134.3,169 137.2,169 140,169 142.8,169 145.7,169 148.6,169 151.4,169 154.3,169 157.1,169 160,169 162.8,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"169\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,169 14.4,167.6 15.2,166.2 16,165 16.7,163.9 17.5,163 18.3,162.3 19.1,161.9 19.8,161.8 20.6,161.9 21.4,162.3 22.1,163 22.9,163.9 23.7,165 24.5,166.2 25.2,167.6 26,169 26.8,170.4 27.5,171.8 28.3,173 29.1,174.1 29.9,175 30.6,175.7 31.4,176.1 32.2,176.2 32.9,176.1 33.7,175.7 34.5,175 35.3,174.1 36,173 36.8,171.8 37.6,170.4 38.4,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><rect x=\"66.2\" y=\"155.7\" width=\"26.5\" height=\"26.5\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.6\"/><path d=\"M 71.5 162.6 C 75.5 158.7 77.4 158.7 79.4 162.6 S 83.4 166.6 87.4 162.6\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><path d=\"M 71.5 169 C 75.5 165 77.4 165 79.4 169 S 83.4 173 87.4 169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><path d=\"M 71.5 175.4 C 75.5 171.4 77.4 171.4 79.4 175.4 S 83.4 179.3 87.4 175.4\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><line x1=\"76.6\" y1=\"166.2\" x2=\"82.2\" y2=\"159.1\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><path d=\"M63.54 148.2C68.06 148.2 70.48 145.63 70.48 142.76C70.48 140.64 69.45 139.45 67.62 138.96L67.64 138.76C70.01 138 71.32 136.19 71.32 134.22C71.32 131.89 69.59 130.36 66.38 130.36C62.18 130.36 60.04 132.88 60.04 135.35C60.04 136.98 60.9 138.19 62.41 138.74L62.38 138.93C59.69 139.63 58.11 141.5 58.11 143.92C58.11 146.42 59.89 148.2 63.54 148.2ZM63.81 146.27C61.71 146.27 60.55 145.36 60.55 143.8C60.55 143.45 60.58 143.23 60.65 142.76C60.95 140.96 62.41 139.8 64.8 139.8C66.9 139.8 68.06 140.69 68.06 142.27C68.06 142.61 68.04 142.84 67.96 143.31C67.67 145.11 66.21 146.27 63.81 146.27ZM65.2 137.95C63.34 137.95 62.31 137.16 62.31 135.75C62.31 135.5 62.33 135.25 62.38 134.93C62.63 133.38 63.91 132.29 66.06 132.29C67.91 132.29 68.95 133.1 68.95 134.51C68.95 134.73 68.93 135.01 68.88 135.3C68.63 136.88 67.35 137.95 65.2 137.95ZM78.49 148.2C84.51 148.2 86.17 140.96 86.17 136.37C86.17 132.54 84.59 130.36 81.08 130.36C75.08 130.36 73.4 137.6 73.4 142.19C73.4 146.02 75 148.2 78.49 148.2ZM78.61 146.22C76.56 146.22 75.67 144.91 75.67 142.69C75.67 142.12 75.72 141.45 75.84 140.71L76.31 137.82C76.88 134.44 78.39 132.34 80.96 132.34C83.03 132.34 83.92 133.65 83.92 135.87C83.92 136.44 83.87 137.11 83.75 137.85L83.25 140.74C82.69 144.12 81.18 146.22 78.61 146.22ZM79.57 140.71C80.71 140.71 81.18 140.22 81.3 139.48C81.35 139.18 81.38 138.93 81.38 138.79C81.38 138.24 80.98 137.85 79.99 137.85C78.86 137.85 78.39 138.34 78.26 139.08C78.21 139.38 78.19 139.63 78.19 139.77C78.19 140.32 78.58 140.71 79.57 140.71ZM93.31 148.2C99.33 148.2 100.99 140.96 100.99 136.37C100.99 132.54 99.41 130.36 95.9 130.36C89.9 130.36 88.22 137.6 88.22 142.19C88.22 146.02 89.82 148.2 93.31 148.2ZM93.43 146.22C91.38 146.22 90.49 144.91 90.49 142.69C90.49 142.12 90.54 141.45 90.66 140.71L91.13 137.82C91.7 134.44 93.21 132.34 95.78 132.34C97.85 132.34 98.74 133.65 98.74 135.87C98.74 136.44 98.69 137.11 98.57 137.85L98.07 140.74C97.51 144.12 96 146.22 93.43 146.22ZM94.39 140.71C95.53 140.71 96 140.22 96.12 139.48C96.17 139.18 96.2 138.93 96.2 138.79C96.2 138.24 95.8 137.85 94.81 137.85C93.68 137.85 93.21 138.34 93.08 139.08C93.03 139.38 93.01 139.63 93.01 139.77C93.01 140.32 93.4 140.71 94.39 140.71Z\" fill=\"#000\"/><line x1=\"79.4\" y1=\"182.3\" x2=\"79.4\" y2=\"206.4\" stroke=\"#000\" stroke-width=\"2.1\" stroke-dasharray=\"7.8 5.2\"/><circle cx=\"79.4\" cy=\"217.6\" r=\"11.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.6\"/><polyline points=\"71.4,217.6 71.9,216.7 72.4,215.8 72.9,215 73.4,214.3 73.9,213.7 74.4,213.3 74.9,213 75.4,212.9 75.9,213 76.4,213.3 76.9,213.7 77.4,214.3 77.9,215 78.4,215.8 78.9,216.7 79.4,217.6 79.9,218.5 80.4,219.4 80.9,220.2 81.4,220.9 81.9,221.5 82.4,221.9 82.9,222.2 83.4,222.3 83.9,222.2 84.4,221.9 85,221.5 85.5,220.9 86,220.2 86.5,219.4 87,218.5 87.5,217.6\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M101.48 241.92C102.7 241.92 103.25 241.35 103.4 240.53C103.47 240.18 103.51 239.91 103.51 239.73C103.51 239.14 103.07 238.65 101.94 238.65C100.73 238.65 100.18 239.22 100.02 240.04C99.95 240.37 99.91 240.64 99.91 240.82C99.91 241.43 100.35 241.92 101.48 241.92ZM121.77 226.27H113.19L111.23 234.8L112.95 235.03C113.7 234.36 114.52 233.77 115.93 233.77C117.72 233.77 118.65 234.69 118.65 236.22C118.65 236.57 118.63 236.77 118.56 237.17C118.25 239.05 116.99 240.18 114.96 240.18C113.15 240.18 112.38 239.31 111.73 238.12L109.99 239.27C110.72 240.64 112.2 241.97 114.76 241.97C118.83 241.97 120.91 239.11 120.91 236.09C120.91 233.57 119.23 232.04 116.77 232.04C115.14 232.04 114.23 232.73 113.33 233.83H113.19L114.59 228.09H121.46ZM130.81 241.7H132.91L135.49 226.27H133.39L132.27 232.97H126.65L127.78 226.27H125.68L123.09 241.7H125.19L126.34 234.78H131.98ZM144.93 241.92C146.39 241.92 147.25 240.93 147.25 239.87C147.25 239.18 147.01 238.36 146.65 237.59L146.3 236.75L144.93 237.28L145.61 240.06L145.37 240.33L139.98 239.11L147.74 232.15L148.02 230.3H146.08L145.86 231.73L145.75 231.82L145.37 231.6C143.71 230.5 142.45 230.03 141.19 230.03C139.01 230.03 137.72 231.42 137.72 233.92V234.16H139.31C139.31 232.82 139.65 231.69 141.17 231.69C142.03 231.69 142.98 231.98 144.6 232.84L136.84 239.8L136.57 241.7H138.5L138.74 240.22L138.85 240.13L142.48 241.41C143.47 241.79 144.22 241.92 144.93 241.92ZM169.3 238.25 170.01 233.96H174.3L174.59 232.29H170.3L171.01 228H169.15L168.44 232.29H164.16L163.87 233.96H168.16L167.45 238.25ZM173.02 241.7 173.3 240.02H162.85L162.56 241.7ZM184.64 241.7 185.15 238.69H187.4L187.67 236.99H185.44L187.23 226.27H184.49L175.98 236.75L175.65 238.69H183.14L182.65 241.7ZM184.75 228.48H184.86L183.43 236.99H177.84ZM194.43 241.97C199.82 241.97 201.31 235.49 201.31 231.38C201.31 227.95 199.89 226.01 196.75 226.01C191.38 226.01 189.88 232.48 189.88 236.59C189.88 240.02 191.32 241.97 194.43 241.97ZM194.54 240.2C192.71 240.2 191.91 239.03 191.91 237.04C191.91 236.53 191.96 235.93 192.07 235.27L192.49 232.68C193 229.66 194.34 227.78 196.64 227.78C198.5 227.78 199.29 228.95 199.29 230.94C199.29 231.45 199.25 232.04 199.14 232.71L198.7 235.29C198.19 238.32 196.84 240.2 194.54 240.2ZM195.4 235.27C196.42 235.27 196.84 234.83 196.95 234.16C197 233.9 197.02 233.68 197.02 233.55C197.02 233.06 196.66 232.71 195.78 232.71C194.76 232.71 194.34 233.15 194.23 233.81C194.19 234.08 194.17 234.3 194.17 234.43C194.17 234.92 194.52 235.27 195.4 235.27ZM207.69 241.97C213.08 241.97 214.57 235.49 214.57 231.38C214.57 227.95 213.15 226.01 210.01 226.01C204.64 226.01 203.14 232.48 203.14 236.59C203.14 240.02 204.58 241.97 207.69 241.97ZM207.8 240.2C205.97 240.2 205.17 239.03 205.17 237.04C205.17 236.53 205.22 235.93 205.33 235.27L205.75 232.68C206.26 229.66 207.6 227.78 209.9 227.78C211.76 227.78 212.55 228.95 212.55 230.94C212.55 231.45 212.51 232.04 212.4 232.71L211.96 235.29C211.45 238.32 210.1 240.2 207.8 240.2ZM208.66 235.27C209.68 235.27 210.1 234.83 210.21 234.16C210.26 233.9 210.28 233.68 210.28 233.55C210.28 233.06 209.92 232.71 209.04 232.71C208.02 232.71 207.6 233.15 207.49 233.81C207.45 234.08 207.43 234.3 207.43 234.43C207.43 234.92 207.78 235.27 208.66 235.27Z\" fill=\"#000\"/></g></svg>"
+    }
+   ],
+   "syno": "s220f800:s.5i400'2",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Modulated filter: the satellite moves the frequency of the filter.",
+    "es": "Filtro modulado: el satélite mueve la frecuencia del filtro.",
+    "nb": "Modulert filter: satellitten flytter filterets frekvens.",
+    "de": "Moduliertes Filter: Der Satellit bewegt die Frequenz des Filters."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/filter-sweep",
+   "key": "filter-sweep",
+   "of": "30-el/filter",
+   "name": "filter that moves",
+   "order": 8.5,
+   "axis": "processor",
+   "sign": "native",
+   "symbols": [
+    {
+     "file": "filter-sweep.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 55.36 180.14 69.64\"><g transform=\"translate(0 -69)\"><polygon points=\"26,169 28.9,159.5 31.7,161.3 34.5,162.9 37.4,162.9 40.3,162.9 43.1,162.9 46,162.9 48.8,162.9 51.6,162.9 54.5,162.9 57.4,162.9 60.2,162.9 63.1,162.9 65.9,162.9 68.8,162.9 71.6,162.9 74.5,162.9 77.3,162.9 80.2,162.9 83,162.9 85.9,162.9 88.7,162.9 91.5,162.9 94.4,162.9 97.3,162.9 100.1,162.9 103,162.9 105.8,162.9 108.7,162.9 111.5,162.9 114.4,162.9 117.2,162.9 120,162.9 122.9,162.9 125.8,162.9 128.6,162.9 131.5,162.9 134.3,162.9 137.2,162.9 140,162.9 142.8,163.2 145.7,164.1 148.6,164.9 151.4,165.7 154.3,166.5 157.1,167.4 160,168.2 162.8,169 162.8,169 160,169.8 157.1,170.6 154.3,171.5 151.4,172.3 148.6,173.1 145.7,173.9 142.8,174.8 140,175.1 137.2,175.1 134.3,175.1 131.5,175.1 128.6,175.1 125.8,175.1 122.9,175.1 120,175.1 117.2,175.1 114.4,175.1 111.5,175.1 108.7,175.1 105.8,175.1 103,175.1 100.1,175.1 97.3,175.1 94.4,175.1 91.5,175.1 88.7,175.1 85.9,175.1 83,175.1 80.2,175.1 77.3,175.1 74.5,175.1 71.6,175.1 68.8,175.1 65.9,175.1 63.1,175.1 60.2,175.1 57.4,175.1 54.5,175.1 51.6,175.1 48.8,175.1 46,175.1 43.1,175.1 40.3,175.1 37.4,175.1 34.5,175.1 31.7,176.7 28.9,178.5 26,169\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,169 28.9,169 31.7,169 34.5,169 37.4,169 40.3,169 43.1,169 46,169 48.8,169 51.6,169 54.5,169 57.4,169 60.2,169 63.1,169 65.9,169 68.8,169 71.6,169 74.5,169 77.3,169 80.2,169 83,169 85.9,169 88.7,169 91.5,169 94.4,169 97.3,169 100.1,169 103,169 105.8,169 108.7,169 111.5,169 114.4,169 117.2,169 120,169 122.9,169 125.8,169 128.6,169 131.5,169 134.3,169 137.2,169 140,169 142.8,169 145.7,169 148.6,169 151.4,169 154.3,169 157.1,169 160,169 162.8,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"169\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,169 14.4,167.6 15.2,166.2 16,165 16.7,163.9 17.5,163 18.3,162.3 19.1,161.9 19.8,161.8 20.6,161.9 21.4,162.3 22.1,163 22.9,163.9 23.7,165 24.5,166.2 25.2,167.6 26,169 26.8,170.4 27.5,171.8 28.3,173 29.1,174.1 29.9,175 30.6,175.7 31.4,176.1 32.2,176.2 32.9,176.1 33.7,175.7 34.5,175 35.3,174.1 36,173 36.8,171.8 37.6,170.4 38.4,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><rect x=\"103.2\" y=\"155.7\" width=\"26.5\" height=\"26.5\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.6\"/><path d=\"M 108.5 162.6 C 112.5 158.7 114.5 158.7 116.5 162.6 S 120.5 166.6 124.4 162.6\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><path d=\"M 108.5 169 C 112.5 165 114.5 165 116.5 169 S 120.5 173 124.4 169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><path d=\"M 108.5 175.4 C 112.5 171.4 114.5 171.4 116.5 175.4 S 120.5 179.3 124.4 175.4\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><line x1=\"113.7\" y1=\"166.2\" x2=\"119.3\" y2=\"159.1\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><line x1=\"113.7\" y1=\"178.9\" x2=\"119.3\" y2=\"171.8\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><path d=\"M63.59 148.2C68.11 148.2 70.53 145.63 70.53 142.76C70.53 140.64 69.5 139.45 67.67 138.96L67.69 138.76C70.06 138 71.37 136.19 71.37 134.22C71.37 131.89 69.64 130.36 66.43 130.36C62.23 130.36 60.09 132.88 60.09 135.35C60.09 136.98 60.95 138.19 62.46 138.74L62.43 138.93C59.74 139.63 58.16 141.5 58.16 143.92C58.16 146.42 59.94 148.2 63.59 148.2ZM63.86 146.27C61.76 146.27 60.6 145.36 60.6 143.8C60.6 143.45 60.63 143.23 60.7 142.76C61 140.96 62.46 139.8 64.85 139.8C66.95 139.8 68.11 140.69 68.11 142.27C68.11 142.61 68.09 142.84 68.01 143.31C67.72 145.11 66.26 146.27 63.86 146.27ZM65.25 137.95C63.4 137.95 62.36 137.16 62.36 135.75C62.36 135.5 62.38 135.25 62.43 134.93C62.68 133.38 63.96 132.29 66.11 132.29C67.96 132.29 69 133.1 69 134.51C69 134.73 68.98 135.01 68.93 135.3C68.68 136.88 67.4 137.95 65.25 137.95ZM78.54 148.2C84.56 148.2 86.22 140.96 86.22 136.37C86.22 132.54 84.64 130.36 81.13 130.36C75.13 130.36 73.45 137.6 73.45 142.19C73.45 146.02 75.05 148.2 78.54 148.2ZM78.66 146.22C76.61 146.22 75.72 144.91 75.72 142.69C75.72 142.12 75.77 141.45 75.89 140.71L76.36 137.82C76.93 134.44 78.44 132.34 81.01 132.34C83.08 132.34 83.97 133.65 83.97 135.87C83.97 136.44 83.92 137.11 83.8 137.85L83.3 140.74C82.74 144.12 81.23 146.22 78.66 146.22ZM79.62 140.71C80.76 140.71 81.23 140.22 81.35 139.48C81.4 139.18 81.43 138.93 81.43 138.79C81.43 138.24 81.03 137.85 80.04 137.85C78.91 137.85 78.44 138.34 78.31 139.08C78.26 139.38 78.24 139.63 78.24 139.77C78.24 140.32 78.63 140.71 79.62 140.71ZM93.36 148.2C99.38 148.2 101.04 140.96 101.04 136.37C101.04 132.54 99.46 130.36 95.95 130.36C89.95 130.36 88.27 137.6 88.27 142.19C88.27 146.02 89.87 148.2 93.36 148.2ZM93.48 146.22C91.43 146.22 90.54 144.91 90.54 142.69C90.54 142.12 90.59 141.45 90.71 140.71L91.18 137.82C91.75 134.44 93.26 132.34 95.83 132.34C97.9 132.34 98.79 133.65 98.79 135.87C98.79 136.44 98.74 137.11 98.62 137.85L98.12 140.74C97.56 144.12 96.05 146.22 93.48 146.22ZM94.44 140.71C95.58 140.71 96.05 140.22 96.17 139.48C96.22 139.18 96.25 138.93 96.25 138.79C96.25 138.24 95.85 137.85 94.86 137.85C93.73 137.85 93.26 138.34 93.13 139.08C93.08 139.38 93.06 139.63 93.06 139.77C93.06 140.32 93.45 140.71 94.44 140.71ZM116.06 139.28 110.79 134.02 109.46 135.35 111.46 137.35 112.67 138.37 112.65 138.44 110.35 138.32H102.37V140.24H110.35L112.65 140.12L112.67 140.19L111.46 141.21L109.46 143.21L110.79 144.54ZM129.17 147.9 129.49 145.9H125.1L127.66 130.66H123.89L118.75 135.15L120.01 136.59L124.82 132.41H125.02L122.77 145.9H117.88L117.56 147.9ZM137.79 148.2C142.14 148.2 144.68 145.06 144.68 141.65C144.68 138.86 142.93 137.11 140.21 137.11C138.09 137.11 136.75 138.22 135.72 139.6L135.59 139.55C137.2 135.7 139.72 133.4 144.04 130.66H140.83C137.03 132.88 132.7 137.6 132.7 142.84C132.7 146.15 134.53 148.2 137.79 148.2ZM138.09 146.25C136.09 146.25 135.03 145.26 135.03 143.43C135.03 143.11 135.07 142.79 135.12 142.49C135.49 140.24 137.03 139.01 139.22 139.01C141.22 139.01 142.26 140 142.26 141.82C142.26 142.14 142.21 142.47 142.16 142.76C141.79 144.99 140.29 146.25 138.09 146.25ZM152.64 148.2C158.66 148.2 160.32 140.96 160.32 136.37C160.32 132.54 158.74 130.36 155.23 130.36C149.23 130.36 147.55 137.6 147.55 142.19C147.55 146.02 149.15 148.2 152.64 148.2ZM152.76 146.22C150.71 146.22 149.82 144.91 149.82 142.69C149.82 142.12 149.87 141.45 149.99 140.71L150.46 137.82C151.03 134.44 152.54 132.34 155.11 132.34C157.18 132.34 158.07 133.65 158.07 135.87C158.07 136.44 158.02 137.11 157.9 137.85L157.4 140.74C156.84 144.12 155.33 146.22 152.76 146.22ZM153.72 140.71C154.86 140.71 155.33 140.22 155.45 139.48C155.5 139.18 155.53 138.93 155.53 138.79C155.53 138.24 155.13 137.85 154.14 137.85C153.01 137.85 152.54 138.34 152.41 139.08C152.36 139.38 152.34 139.63 152.34 139.77C152.34 140.32 152.73 140.71 153.72 140.71ZM167.46 148.2C173.48 148.2 175.14 140.96 175.14 136.37C175.14 132.54 173.56 130.36 170.05 130.36C164.05 130.36 162.37 137.6 162.37 142.19C162.37 146.02 163.97 148.2 167.46 148.2ZM167.58 146.22C165.53 146.22 164.64 144.91 164.64 142.69C164.64 142.12 164.69 141.45 164.81 140.71L165.28 137.82C165.85 134.44 167.36 132.34 169.93 132.34C172 132.34 172.89 133.65 172.89 135.87C172.89 136.44 172.84 137.11 172.72 137.85L172.22 140.74C171.66 144.12 170.15 146.22 167.58 146.22ZM168.54 140.71C169.68 140.71 170.15 140.22 170.27 139.48C170.32 139.18 170.35 138.93 170.35 138.79C170.35 138.24 169.95 137.85 168.96 137.85C167.83 137.85 167.36 138.34 167.23 139.08C167.18 139.38 167.16 139.63 167.16 139.77C167.16 140.32 167.55 140.71 168.54 140.71Z\" fill=\"#000\"/></g></svg>"
+    }
+   ],
+   "syno": "s220'2fb800>1600",
+   "source": "syNo electronics, ELECTRO.md",
+   "text": {
+    "en": "Filter that moves: its frequency goes from the first figure to the second.",
+    "es": "Filtro que se mueve: su frecuencia va de la primera cifra a la segunda.",
+    "nb": "Filter som beveger seg: frekvensen går fra det første tallet til det andre.",
+    "de": "Filter, das sich bewegt: Die Frequenz geht von der ersten Zahl zur zweiten."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/filter",
+   "key": "filter",
+   "name": "band-pass filter",
+   "order": 8,
+   "axis": "processor",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "filter.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 55.36 169.35 69.64\"><g transform=\"translate(0 -69)\"><polygon points=\"26,169 28.9,159.5 31.7,161.3 34.5,162.9 37.4,162.9 40.3,162.9 43.1,162.9 46,162.9 48.8,162.9 51.6,162.9 54.5,162.9 57.4,162.9 60.2,162.9 63.1,162.9 65.9,162.9 68.8,162.9 71.6,162.9 74.5,162.9 77.3,162.9 80.2,162.9 83,162.9 85.9,162.9 88.7,162.9 91.5,162.9 94.4,162.9 97.3,162.9 100.1,162.9 103,162.9 105.8,162.9 108.7,162.9 111.5,162.9 114.4,162.9 117.2,162.9 120,162.9 122.9,162.9 125.8,162.9 128.6,162.9 131.5,162.9 134.3,162.9 137.2,162.9 140,162.9 142.8,163.2 145.7,164.1 148.6,164.9 151.4,165.7 154.3,166.5 157.1,167.4 160,168.2 162.8,169 162.8,169 160,169.8 157.1,170.6 154.3,171.5 151.4,172.3 148.6,173.1 145.7,173.9 142.8,174.8 140,175.1 137.2,175.1 134.3,175.1 131.5,175.1 128.6,175.1 125.8,175.1 122.9,175.1 120,175.1 117.2,175.1 114.4,175.1 111.5,175.1 108.7,175.1 105.8,175.1 103,175.1 100.1,175.1 97.3,175.1 94.4,175.1 91.5,175.1 88.7,175.1 85.9,175.1 83,175.1 80.2,175.1 77.3,175.1 74.5,175.1 71.6,175.1 68.8,175.1 65.9,175.1 63.1,175.1 60.2,175.1 57.4,175.1 54.5,175.1 51.6,175.1 48.8,175.1 46,175.1 43.1,175.1 40.3,175.1 37.4,175.1 34.5,175.1 31.7,176.7 28.9,178.5 26,169\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,169 28.9,169 31.7,169 34.5,169 37.4,169 40.3,169 43.1,169 46,169 48.8,169 51.6,169 54.5,169 57.4,169 60.2,169 63.1,169 65.9,169 68.8,169 71.6,169 74.5,169 77.3,169 80.2,169 83,169 85.9,169 88.7,169 91.5,169 94.4,169 97.3,169 100.1,169 103,169 105.8,169 108.7,169 111.5,169 114.4,169 117.2,169 120,169 122.9,169 125.8,169 128.6,169 131.5,169 134.3,169 137.2,169 140,169 142.8,169 145.7,169 148.6,169 151.4,169 154.3,169 157.1,169 160,169 162.8,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"169\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,169 14.4,167.6 15.2,166.2 16,165 16.7,163.9 17.5,163 18.3,162.3 19.1,161.9 19.8,161.8 20.6,161.9 21.4,162.3 22.1,163 22.9,163.9 23.7,165 24.5,166.2 25.2,167.6 26,169 26.8,170.4 27.5,171.8 28.3,173 29.1,174.1 29.9,175 30.6,175.7 31.4,176.1 32.2,176.2 32.9,176.1 33.7,175.7 34.5,175 35.3,174.1 36,173 36.8,171.8 37.6,170.4 38.4,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><rect x=\"66.2\" y=\"155.7\" width=\"26.5\" height=\"26.5\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.6\"/><path d=\"M 71.5 162.6 C 75.5 158.7 77.4 158.7 79.4 162.6 S 83.4 166.6 87.4 162.6\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><path d=\"M 71.5 169 C 75.5 165 77.4 165 79.4 169 S 83.4 173 87.4 169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><path d=\"M 71.5 175.4 C 75.5 171.4 77.4 171.4 79.4 175.4 S 83.4 179.3 87.4 175.4\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><line x1=\"76.6\" y1=\"166.2\" x2=\"82.2\" y2=\"159.1\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><line x1=\"76.6\" y1=\"178.9\" x2=\"82.2\" y2=\"171.8\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><path d=\"M63.54 148.2C68.06 148.2 70.48 145.63 70.48 142.76C70.48 140.64 69.45 139.45 67.62 138.96L67.64 138.76C70.01 138 71.32 136.19 71.32 134.22C71.32 131.89 69.59 130.36 66.38 130.36C62.18 130.36 60.04 132.88 60.04 135.35C60.04 136.98 60.9 138.19 62.41 138.74L62.38 138.93C59.69 139.63 58.11 141.5 58.11 143.92C58.11 146.42 59.89 148.2 63.54 148.2ZM63.81 146.27C61.71 146.27 60.55 145.36 60.55 143.8C60.55 143.45 60.58 143.23 60.65 142.76C60.95 140.96 62.41 139.8 64.8 139.8C66.9 139.8 68.06 140.69 68.06 142.27C68.06 142.61 68.04 142.84 67.96 143.31C67.67 145.11 66.21 146.27 63.81 146.27ZM65.2 137.95C63.34 137.95 62.31 137.16 62.31 135.75C62.31 135.5 62.33 135.25 62.38 134.93C62.63 133.38 63.91 132.29 66.06 132.29C67.91 132.29 68.95 133.1 68.95 134.51C68.95 134.73 68.93 135.01 68.88 135.3C68.63 136.88 67.35 137.95 65.2 137.95ZM78.49 148.2C84.51 148.2 86.17 140.96 86.17 136.37C86.17 132.54 84.59 130.36 81.08 130.36C75.08 130.36 73.4 137.6 73.4 142.19C73.4 146.02 75 148.2 78.49 148.2ZM78.61 146.22C76.56 146.22 75.67 144.91 75.67 142.69C75.67 142.12 75.72 141.45 75.84 140.71L76.31 137.82C76.88 134.44 78.39 132.34 80.96 132.34C83.03 132.34 83.92 133.65 83.92 135.87C83.92 136.44 83.87 137.11 83.75 137.85L83.25 140.74C82.69 144.12 81.18 146.22 78.61 146.22ZM79.57 140.71C80.71 140.71 81.18 140.22 81.3 139.48C81.35 139.18 81.38 138.93 81.38 138.79C81.38 138.24 80.98 137.85 79.99 137.85C78.86 137.85 78.39 138.34 78.26 139.08C78.21 139.38 78.19 139.63 78.19 139.77C78.19 140.32 78.58 140.71 79.57 140.71ZM93.31 148.2C99.33 148.2 100.99 140.96 100.99 136.37C100.99 132.54 99.41 130.36 95.9 130.36C89.9 130.36 88.22 137.6 88.22 142.19C88.22 146.02 89.82 148.2 93.31 148.2ZM93.43 146.22C91.38 146.22 90.49 144.91 90.49 142.69C90.49 142.12 90.54 141.45 90.66 140.71L91.13 137.82C91.7 134.44 93.21 132.34 95.78 132.34C97.85 132.34 98.74 133.65 98.74 135.87C98.74 136.44 98.69 137.11 98.57 137.85L98.07 140.74C97.51 144.12 96 146.22 93.43 146.22ZM94.39 140.71C95.53 140.71 96 140.22 96.12 139.48C96.17 139.18 96.2 138.93 96.2 138.79C96.2 138.24 95.8 137.85 94.81 137.85C93.68 137.85 93.21 138.34 93.08 139.08C93.03 139.38 93.01 139.63 93.01 139.77C93.01 140.32 93.4 140.71 94.39 140.71Z\" fill=\"#000\"/></g></svg>"
+    }
+   ],
+   "syno": "s220'2fb800",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Filter: three bands, and a stroke through each one it removes; the figure is its frequency.",
+    "es": "Filtro: tres bandas, y un trazo sobre cada una que quita; la cifra es su frecuencia.",
+    "nb": "Filter: tre bånd, med en strek gjennom hvert som fjernes; tallet er frekvensen.",
+    "de": "Filter: drei Bänder, ein Strich durch jedes, das es wegnimmt; die Zahl ist die Frequenz."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/fm-cascade",
+   "key": "fm-cascade",
+   "name": "frequency modulation in cascade",
+   "order": 14,
+   "axis": "modulation",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "fm-cascade.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 75 238.62 103.97\"><g transform=\"translate(0 -69)\"><polygon points=\"26,169 28.9,159.5 31.7,161.3 34.5,162.9 37.4,162.9 40.3,162.9 43.1,162.9 46,162.9 48.8,162.9 51.6,162.9 54.5,162.9 57.4,162.9 60.2,162.9 63.1,162.9 65.9,162.9 68.8,162.9 71.6,162.9 74.5,162.9 77.3,162.9 80.2,162.9 83,162.9 85.9,162.9 88.7,162.9 91.5,162.9 94.4,162.9 97.3,162.9 100.1,162.9 103,162.9 105.8,162.9 108.7,162.9 111.5,162.9 114.4,162.9 117.2,162.9 120,162.9 122.9,162.9 125.8,162.9 128.6,162.9 131.5,162.9 134.3,162.9 137.2,162.9 140,162.9 142.8,163.2 145.7,164.1 148.6,164.9 151.4,165.7 154.3,166.5 157.1,167.4 160,168.2 162.8,169 162.8,169 160,169.8 157.1,170.6 154.3,171.5 151.4,172.3 148.6,173.1 145.7,173.9 142.8,174.8 140,175.1 137.2,175.1 134.3,175.1 131.5,175.1 128.6,175.1 125.8,175.1 122.9,175.1 120,175.1 117.2,175.1 114.4,175.1 111.5,175.1 108.7,175.1 105.8,175.1 103,175.1 100.1,175.1 97.3,175.1 94.4,175.1 91.5,175.1 88.7,175.1 85.9,175.1 83,175.1 80.2,175.1 77.3,175.1 74.5,175.1 71.6,175.1 68.8,175.1 65.9,175.1 63.1,175.1 60.2,175.1 57.4,175.1 54.5,175.1 51.6,175.1 48.8,175.1 46,175.1 43.1,175.1 40.3,175.1 37.4,175.1 34.5,175.1 31.7,176.7 28.9,178.5 26,169\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,169 28.9,169 31.7,169 34.5,169 37.4,169 40.3,169 43.1,169 46,169 48.8,169 51.6,169 54.5,169 57.4,169 60.2,169 63.1,169 65.9,169 68.8,169 71.6,169 74.5,169 77.3,169 80.2,169 83,169 85.9,169 88.7,169 91.5,169 94.4,169 97.3,169 100.1,169 103,169 105.8,169 108.7,169 111.5,169 114.4,169 117.2,169 120,169 122.9,169 125.8,169 128.6,169 131.5,169 134.3,169 137.2,169 140,169 142.8,169 145.7,169 148.6,169 151.4,169 154.3,169 157.1,169 160,169 162.8,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"169\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,169 14.4,167.6 15.2,166.2 16,165 16.7,163.9 17.5,163 18.3,162.3 19.1,161.9 19.8,161.8 20.6,161.9 21.4,162.3 22.1,163 22.9,163.9 23.7,165 24.5,166.2 25.2,167.6 26,169 26.8,170.4 27.5,171.8 28.3,173 29.1,174.1 29.9,175 30.6,175.7 31.4,176.1 32.2,176.2 32.9,176.1 33.7,175.7 34.5,175 35.3,174.1 36,173 36.8,171.8 37.6,170.4 38.4,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><line x1=\"26\" y1=\"186.2\" x2=\"26\" y2=\"206.4\" stroke=\"#000\" stroke-width=\"2.1\" stroke-dasharray=\"7.8 5.2\"/><circle cx=\"26\" cy=\"217.6\" r=\"11.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.6\"/><polyline points=\"18,217.6 18.5,216.7 19,215.8 19.5,215 20,214.3 20.5,213.7 21,213.3 21.5,213 22,212.9 22.5,213 23,213.3 23.5,213.7 24,214.3 24.5,215 25,215.8 25.5,216.7 26,217.6 26.5,218.5 27,219.4 27.5,220.2 28,220.9 28.5,221.5 29,221.9 29.5,222.2 30,222.3 30.5,222.2 31,221.9 31.5,221.5 32,220.9 32.5,220.2 33,219.4 33.5,218.5 34,217.6\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M55.11 226.27H46.53L44.57 234.8L46.29 235.03C47.04 234.36 47.86 233.77 49.27 233.77C51.06 233.77 51.99 234.69 51.99 236.22C51.99 236.57 51.97 236.77 51.9 237.17C51.59 239.05 50.33 240.18 48.3 240.18C46.49 240.18 45.71 239.31 45.07 238.12L43.33 239.27C44.06 240.64 45.54 241.97 48.1 241.97C52.17 241.97 54.25 239.11 54.25 236.09C54.25 233.57 52.57 232.04 50.11 232.04C48.48 232.04 47.57 232.73 46.67 233.83H46.53L47.92 228.09H54.8ZM68.37 226.27H59.79L57.83 234.8L59.55 235.03C60.3 234.36 61.12 233.77 62.53 233.77C64.32 233.77 65.25 234.69 65.25 236.22C65.25 236.57 65.23 236.77 65.16 237.17C64.85 239.05 63.59 240.18 61.56 240.18C59.75 240.18 58.97 239.31 58.33 238.12L56.59 239.27C57.32 240.64 58.8 241.97 61.36 241.97C65.43 241.97 67.51 239.11 67.51 236.09C67.51 233.57 65.83 232.04 63.37 232.04C61.74 232.04 60.83 232.73 59.93 233.83H59.79L61.18 228.09H68.06ZM77.41 241.7H79.51L82.09 226.27H79.99L78.87 232.97H73.25L74.38 226.27H72.28L69.69 241.7H71.79L72.94 234.78H78.58ZM91.53 241.92C92.99 241.92 93.85 240.93 93.85 239.87C93.85 239.18 93.61 238.36 93.25 237.59L92.9 236.75L91.53 237.28L92.21 240.06L91.97 240.33L86.58 239.11L94.34 232.15L94.62 230.3H92.68L92.46 231.73L92.35 231.82L91.97 231.6C90.31 230.5 89.05 230.03 87.79 230.03C85.61 230.03 84.32 231.42 84.32 233.92V234.16H85.91C85.91 232.82 86.25 231.69 87.77 231.69C88.63 231.69 89.58 231.98 91.2 232.84L83.44 239.8L83.17 241.7H85.1L85.34 240.22L85.45 240.13L89.08 241.41C90.07 241.79 90.82 241.92 91.53 241.92ZM116.21 227.95C117.19 227.95 117.63 227.56 117.78 226.83C117.85 226.52 117.87 226.3 117.87 226.12C117.87 225.59 117.5 225.15 116.48 225.15C115.51 225.15 115.06 225.54 114.91 226.27C114.84 226.58 114.82 226.8 114.82 226.98C114.82 227.51 115.2 227.95 116.21 227.95ZM114.82 241.97C115.93 241.97 116.81 241.37 118.78 239.49L120.66 237.7L119.48 236.62L115.37 240.26L114.89 240.06L116.77 230.3H110.73L110.45 231.98H114.45L113.05 239.18C112.99 239.56 112.92 239.91 112.92 240.22C112.92 241.26 113.58 241.97 114.82 241.97ZM133.23 239.91H125.21L129.89 236.33C132.66 234.27 134.27 232.51 134.27 230.01C134.27 227.64 132.57 226.01 129.72 226.01C126.8 226.01 125.14 227.64 124.24 229.68L126.05 230.38C126.71 228.99 127.71 227.82 129.5 227.82C131.13 227.82 132.06 228.73 132.06 230.05C132.06 230.27 132.04 230.47 131.99 230.74C131.73 232.35 131.11 233.19 128.72 235.05L122.87 239.6L122.53 241.7H132.94Z\" fill=\"#000\"/><line x1=\"50.2\" y1=\"217.6\" x2=\"128.2\" y2=\"217.6\" stroke=\"#000\" stroke-width=\"2.1\"/><circle cx=\"139.3\" cy=\"217.6\" r=\"11.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.6\"/><polyline points=\"131.3,217.6 131.8,217 132.3,216.4 132.8,215.8 133.3,215.3 133.8,214.7 134.3,214.1 134.8,213.5 135.3,212.9 135.8,213.5 136.3,214.1 136.8,214.7 137.3,215.3 137.8,215.8 138.3,216.4 138.8,217 139.3,217.6 139.8,218.2 140.3,218.8 140.8,219.4 141.3,219.9 141.8,220.5 142.3,221.1 142.8,221.7 143.3,222.3 143.8,221.7 144.3,221.1 144.8,220.5 145.3,219.9 145.8,219.4 146.3,218.8 146.8,218.2 147.3,217.6\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M160.5 232.75 160.21 234.52H162.02C163.9 234.52 164.85 235.36 164.85 236.77C164.85 236.99 164.81 237.28 164.76 237.55C164.47 239.27 163.26 240.18 161.22 240.18C159.21 240.18 158.44 239.29 157.84 238.12L156.19 239.2C156.92 240.59 158.15 241.97 161.05 241.97C164.83 241.97 167.04 239.67 167.04 236.97C167.04 235.05 165.87 233.9 164.3 233.66L164.32 233.55C166.66 233.04 167.99 231.42 167.99 229.48C167.99 227.27 166.22 226.01 163.57 226.01C161.05 226.01 159.59 227.14 158.48 228.51L159.81 229.74C160.63 228.62 161.73 227.8 163.32 227.8C164.78 227.8 165.76 228.48 165.76 229.68C165.76 229.9 165.71 230.12 165.67 230.36C165.4 231.8 164.23 232.75 162.18 232.75ZM177.45 241.7H179.55L182.13 226.27H180.03L178.9 232.97H173.29L174.42 226.27H172.32L169.73 241.7H171.83L172.98 234.78H178.62ZM191.57 241.92C193.03 241.92 193.89 240.93 193.89 239.87C193.89 239.18 193.65 238.36 193.29 237.59L192.94 236.75L191.57 237.28L192.25 240.06L192.01 240.33L186.62 239.11L194.37 232.15L194.66 230.3H192.72L192.5 231.73L192.39 231.82L192.01 231.6C190.35 230.5 189.09 230.03 187.83 230.03C185.65 230.03 184.36 231.42 184.36 233.92V234.16H185.95C185.95 232.82 186.29 231.69 187.81 231.69C188.67 231.69 189.62 231.98 191.24 232.84L183.48 239.8L183.21 241.7H185.14L185.38 240.22L185.49 240.13L189.12 241.41C190.11 241.79 190.86 241.92 191.57 241.92ZM216.25 227.95C217.23 227.95 217.67 227.56 217.82 226.83C217.89 226.52 217.91 226.3 217.91 226.12C217.91 225.59 217.54 225.15 216.52 225.15C215.55 225.15 215.1 225.54 214.95 226.27C214.88 226.58 214.86 226.8 214.86 226.98C214.86 227.51 215.24 227.95 216.25 227.95ZM214.86 241.97C215.97 241.97 216.85 241.37 218.82 239.49L220.7 237.7L219.52 236.62L215.41 240.26L214.93 240.06L216.81 230.3H210.77L210.49 231.98H214.49L213.09 239.18C213.03 239.56 212.96 239.91 212.96 240.22C212.96 241.26 213.62 241.97 214.86 241.97ZM233.34 241.7 233.62 239.91H229.69L231.99 226.27H228.61L224.01 230.3L225.14 231.58L229.45 227.84H229.62L227.61 239.91H223.24L222.95 241.7Z\" fill=\"#000\"/></g></svg>"
+    }
+   ],
+   "syno": "s220:s55i2:t3i1'2",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Frequency modulation in cascade: each circle moves the one before it.",
+    "es": "Modulación de frecuencia en cascada: cada círculo mueve al anterior.",
+    "nb": "Frekvensmodulasjon i kaskade: hver sirkel flytter den forrige.",
+    "de": "Frequenzmodulation in Kaskade: Jeder Kreis bewegt den vorigen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/fm",
+   "key": "fm",
+   "name": "frequency modulation",
+   "order": 13,
+   "axis": "modulation",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "fm.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 75 169.35 103.97\"><g transform=\"translate(0 -69)\"><polygon points=\"26,169 28.9,159.5 31.7,161.3 34.5,162.9 37.4,162.9 40.3,162.9 43.1,162.9 46,162.9 48.8,162.9 51.6,162.9 54.5,162.9 57.4,162.9 60.2,162.9 63.1,162.9 65.9,162.9 68.8,162.9 71.6,162.9 74.5,162.9 77.3,162.9 80.2,162.9 83,162.9 85.9,162.9 88.7,162.9 91.5,162.9 94.4,162.9 97.3,162.9 100.1,162.9 103,162.9 105.8,162.9 108.7,162.9 111.5,162.9 114.4,162.9 117.2,162.9 120,162.9 122.9,162.9 125.8,162.9 128.6,162.9 131.5,162.9 134.3,162.9 137.2,162.9 140,162.9 142.8,163.2 145.7,164.1 148.6,164.9 151.4,165.7 154.3,166.5 157.1,167.4 160,168.2 162.8,169 162.8,169 160,169.8 157.1,170.6 154.3,171.5 151.4,172.3 148.6,173.1 145.7,173.9 142.8,174.8 140,175.1 137.2,175.1 134.3,175.1 131.5,175.1 128.6,175.1 125.8,175.1 122.9,175.1 120,175.1 117.2,175.1 114.4,175.1 111.5,175.1 108.7,175.1 105.8,175.1 103,175.1 100.1,175.1 97.3,175.1 94.4,175.1 91.5,175.1 88.7,175.1 85.9,175.1 83,175.1 80.2,175.1 77.3,175.1 74.5,175.1 71.6,175.1 68.8,175.1 65.9,175.1 63.1,175.1 60.2,175.1 57.4,175.1 54.5,175.1 51.6,175.1 48.8,175.1 46,175.1 43.1,175.1 40.3,175.1 37.4,175.1 34.5,175.1 31.7,176.7 28.9,178.5 26,169\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,169 28.9,169 31.7,169 34.5,169 37.4,169 40.3,169 43.1,169 46,169 48.8,169 51.6,169 54.5,169 57.4,169 60.2,169 63.1,169 65.9,169 68.8,169 71.6,169 74.5,169 77.3,169 80.2,169 83,169 85.9,169 88.7,169 91.5,169 94.4,169 97.3,169 100.1,169 103,169 105.8,169 108.7,169 111.5,169 114.4,169 117.2,169 120,169 122.9,169 125.8,169 128.6,169 131.5,169 134.3,169 137.2,169 140,169 142.8,169 145.7,169 148.6,169 151.4,169 154.3,169 157.1,169 160,169 162.8,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"169\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,169 14.4,167.6 15.2,166.2 16,165 16.7,163.9 17.5,163 18.3,162.3 19.1,161.9 19.8,161.8 20.6,161.9 21.4,162.3 22.1,163 22.9,163.9 23.7,165 24.5,166.2 25.2,167.6 26,169 26.8,170.4 27.5,171.8 28.3,173 29.1,174.1 29.9,175 30.6,175.7 31.4,176.1 32.2,176.2 32.9,176.1 33.7,175.7 34.5,175 35.3,174.1 36,173 36.8,171.8 37.6,170.4 38.4,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><line x1=\"26\" y1=\"186.2\" x2=\"26\" y2=\"206.4\" stroke=\"#000\" stroke-width=\"2.1\" stroke-dasharray=\"7.8 5.2\"/><circle cx=\"26\" cy=\"217.6\" r=\"11.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.6\"/><polyline points=\"18,217.6 18.5,216.7 19,215.8 19.5,215 20,214.3 20.5,213.7 21,213.3 21.5,213 22,212.9 22.5,213 23,213.3 23.5,213.7 24,214.3 24.5,215 25,215.8 25.5,216.7 26,217.6 26.5,218.5 27,219.4 27.5,220.2 28,220.9 28.5,221.5 29,221.9 29.5,222.2 30,222.3 30.5,222.2 31,221.9 31.5,221.5 32,220.9 32.5,220.2 33,219.4 33.5,218.5 34,217.6\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M55.11 226.27H46.53L44.57 234.8L46.29 235.03C47.04 234.36 47.86 233.77 49.27 233.77C51.06 233.77 51.99 234.69 51.99 236.22C51.99 236.57 51.97 236.77 51.9 237.17C51.59 239.05 50.33 240.18 48.3 240.18C46.49 240.18 45.71 239.31 45.07 238.12L43.33 239.27C44.06 240.64 45.54 241.97 48.1 241.97C52.17 241.97 54.25 239.11 54.25 236.09C54.25 233.57 52.57 232.04 50.11 232.04C48.48 232.04 47.57 232.73 46.67 233.83H46.53L47.92 228.09H54.8ZM68.37 226.27H59.79L57.83 234.8L59.55 235.03C60.3 234.36 61.12 233.77 62.53 233.77C64.32 233.77 65.25 234.69 65.25 236.22C65.25 236.57 65.23 236.77 65.16 237.17C64.85 239.05 63.59 240.18 61.56 240.18C59.75 240.18 58.97 239.31 58.33 238.12L56.59 239.27C57.32 240.64 58.8 241.97 61.36 241.97C65.43 241.97 67.51 239.11 67.51 236.09C67.51 233.57 65.83 232.04 63.37 232.04C61.74 232.04 60.83 232.73 59.93 233.83H59.79L61.18 228.09H68.06ZM77.41 241.7H79.51L82.09 226.27H79.99L78.87 232.97H73.25L74.38 226.27H72.28L69.69 241.7H71.79L72.94 234.78H78.58ZM91.53 241.92C92.99 241.92 93.85 240.93 93.85 239.87C93.85 239.18 93.61 238.36 93.25 237.59L92.9 236.75L91.53 237.28L92.21 240.06L91.97 240.33L86.58 239.11L94.34 232.15L94.62 230.3H92.68L92.46 231.73L92.35 231.82L91.97 231.6C90.31 230.5 89.05 230.03 87.79 230.03C85.61 230.03 84.32 231.42 84.32 233.92V234.16H85.91C85.91 232.82 86.25 231.69 87.77 231.69C88.63 231.69 89.58 231.98 91.2 232.84L83.44 239.8L83.17 241.7H85.1L85.34 240.22L85.45 240.13L89.08 241.41C90.07 241.79 90.82 241.92 91.53 241.92ZM116.21 227.95C117.19 227.95 117.63 227.56 117.78 226.83C117.85 226.52 117.87 226.3 117.87 226.12C117.87 225.59 117.5 225.15 116.48 225.15C115.51 225.15 115.06 225.54 114.91 226.27C114.84 226.58 114.82 226.8 114.82 226.98C114.82 227.51 115.2 227.95 116.21 227.95ZM114.82 241.97C115.93 241.97 116.81 241.37 118.78 239.49L120.66 237.7L119.48 236.62L115.37 240.26L114.89 240.06L116.77 230.3H110.73L110.45 231.98H114.45L113.05 239.18C112.99 239.56 112.92 239.91 112.92 240.22C112.92 241.26 113.58 241.97 114.82 241.97ZM133.23 239.91H125.21L129.89 236.33C132.66 234.27 134.27 232.51 134.27 230.01C134.27 227.64 132.57 226.01 129.72 226.01C126.8 226.01 125.14 227.64 124.24 229.68L126.05 230.38C126.71 228.99 127.71 227.82 129.5 227.82C131.13 227.82 132.06 228.73 132.06 230.05C132.06 230.27 132.04 230.47 131.99 230.74C131.73 232.35 131.11 233.19 128.72 235.05L122.87 239.6L122.53 241.7H132.94Z\" fill=\"#000\"/></g></svg>"
+    }
+   ],
+   "syno": "s220:s55i2'2",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Frequency modulation: the small circle moves the pitch of the large one.",
+    "es": "Modulación de frecuencia: el círculo pequeño mueve la altura del grande.",
+    "nb": "Frekvensmodulasjon: den lille sirkelen flytter tonehøyden til den store.",
+    "de": "Frequenzmodulation: Der kleine Kreis bewegt die Tonhöhe des großen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/freeze",
+   "key": "freeze",
+   "name": "freeze",
+   "order": 8,
+   "axis": "electronics",
+   "sign": "native",
+   "common": false,
+   "example": "@tu tuba.slide4\n§ 3\npd 0.5-2.8 key \"F\"",
+   "source": "Incursion (2021-23)",
+   "text": {
+    "en": "F: freeze pedal. The line shows how long the frozen sound is held; [ ] goes on from the line before.",
+    "es": "F: pedal de freeze. La línea indica cuánto se sostiene el sonido congelado; [ ] continúa del sistema anterior.",
+    "nb": "F: freeze-pedal. Linjen viser hvor lenge den fryste klangen holdes; [ ] fortsetter fra linjen før.",
+    "de": "F: Freeze-Pedal. Die Linie zeigt, wie lange der eingefrorene Klang gehalten wird; [ ] setzt die vorige Zeile fort."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/input",
+   "key": "input",
+   "name": "live input",
+   "order": 6,
+   "axis": "generator",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "input.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-13.9 74.5 184.25 51\"><g transform=\"translate(0 48)\"><polygon points=\"26,32.5 28.9,32.5 31.7,32.5 34.5,32.5 37.4,32.5 40.3,32.5 43.1,32.5 46,32.5 48.8,32.5 51.6,32.5 54.5,32.5 57.4,32.5 60.2,32.5 63.1,32.5 65.9,32.5 68.8,32.5 71.6,32.5 74.5,32.5 77.3,32.5 80.2,32.5 83,32.5 85.9,32.5 88.7,32.5 91.5,32.5 94.4,32.5 97.3,32.5 100.1,32.5 103,32.5 105.8,32.5 108.7,32.5 111.5,32.5 114.4,32.5 117.2,32.5 120,32.5 122.9,32.5 125.8,32.5 128.6,32.5 131.5,32.5 134.3,32.5 137.2,32.5 140,32.5 142.8,32.5 145.7,32.5 148.6,32.5 151.4,32.5 154.3,32.5 157.1,32.5 160,32.5 162.8,32.5 162.8,71.5 160,71.5 157.1,71.5 154.3,71.5 151.4,71.5 148.6,71.5 145.7,71.5 142.8,71.5 140,71.5 137.2,71.5 134.3,71.5 131.5,71.5 128.6,71.5 125.8,71.5 122.9,71.5 120,71.5 117.2,71.5 114.4,71.5 111.5,71.5 108.7,71.5 105.8,71.5 103,71.5 100.1,71.5 97.3,71.5 94.4,71.5 91.5,71.5 88.7,71.5 85.9,71.5 83,71.5 80.2,71.5 77.3,71.5 74.5,71.5 71.6,71.5 68.8,71.5 65.9,71.5 63.1,71.5 60.2,71.5 57.4,71.5 54.5,71.5 51.6,71.5 48.8,71.5 46,71.5 43.1,71.5 40.3,71.5 37.4,71.5 34.5,71.5 31.7,71.5 28.9,71.5 26,71.5\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,52 28.9,52 31.7,52 34.5,52 37.4,52 40.3,52 43.1,52 46,52 48.8,52 51.6,52 54.5,52 57.4,52 60.2,52 63.1,52 65.9,52 68.8,52 71.6,52 74.5,52 77.3,52 80.2,52 83,52 85.9,52 88.7,52 91.5,52 94.4,52 97.3,52 100.1,52 103,52 105.8,52 108.7,52 111.5,52 114.4,52 117.2,52 120,52 122.9,52 125.8,52 128.6,52 131.5,52 134.3,52 137.2,52 140,52 142.8,52 145.7,52 148.6,52 151.4,52 154.3,52 157.1,52 160,52 162.8,52\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"52\" r=\"17.2\" fill=\"#fff\"/><path d=\"M 11.1 43.4 A 17.2 17.2 0 1 1 11.1 60.6\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.6\"/><path d=\"M -6.6 52 L 16.6 52 M 11.4 46.9 L 16.6 52 L 11.4 57.1\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.6\"/><path d=\"M32.43 58.5 32.67 57.04H29.46L31.34 45.94H28.58L24.84 49.21L25.76 50.26L29.27 47.21H29.41L27.77 57.04H24.21L23.97 58.5Z\" fill=\"#000\"/></g></svg>"
+    }
+   ],
+   "syno": "i1'2",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Live input: a microphone or a line; the number is its channel.",
+    "es": "Entrada en vivo: un micrófono o una línea; el número es su canal.",
+    "nb": "Direkte inngang: mikrofon eller linje; tallet er kanalen.",
+    "de": "Live-Eingang: Mikrofon oder Linie; die Zahl ist der Kanal."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/level",
+   "key": "level",
+   "name": "level",
+   "order": 7,
+   "axis": "level",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "level.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 55.66 169.35 69.34\"><g transform=\"translate(0 -69)\"><polygon points=\"26,169 28.9,154.6 31.7,157.4 34.5,159.7 37.4,159.7 40.3,159.7 43.1,159.7 46,159.7 48.8,159.7 51.6,159.7 54.5,159.7 57.4,159.7 60.2,159.7 63.1,159.7 65.9,159.7 68.8,159.7 71.6,159.7 74.5,159.7 77.3,159.7 80.2,159.7 83,159.7 85.9,159.7 88.7,159.7 91.5,159.7 94.4,159.7 97.3,159.7 100.1,159.7 103,159.7 105.8,159.7 108.7,159.7 111.5,159.7 114.4,159.7 117.2,159.7 120,159.7 122.9,159.7 125.8,159.7 128.6,159.7 131.5,159.7 134.3,159.7 137.2,159.7 140,159.7 142.8,160.3 145.7,161.5 148.6,162.8 151.4,164 154.3,165.3 157.1,166.5 160,167.8 162.8,169 162.8,169 160,170.2 157.1,171.5 154.3,172.7 151.4,174 148.6,175.2 145.7,176.5 142.8,177.7 140,178.3 137.2,178.3 134.3,178.3 131.5,178.3 128.6,178.3 125.8,178.3 122.9,178.3 120,178.3 117.2,178.3 114.4,178.3 111.5,178.3 108.7,178.3 105.8,178.3 103,178.3 100.1,178.3 97.3,178.3 94.4,178.3 91.5,178.3 88.7,178.3 85.9,178.3 83,178.3 80.2,178.3 77.3,178.3 74.5,178.3 71.6,178.3 68.8,178.3 65.9,178.3 63.1,178.3 60.2,178.3 57.4,178.3 54.5,178.3 51.6,178.3 48.8,178.3 46,178.3 43.1,178.3 40.3,178.3 37.4,178.3 34.5,178.3 31.7,180.6 28.9,183.4 26,169\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,169 28.9,169 31.7,169 34.5,169 37.4,169 40.3,169 43.1,169 46,169 48.8,169 51.6,169 54.5,169 57.4,169 60.2,169 63.1,169 65.9,169 68.8,169 71.6,169 74.5,169 77.3,169 80.2,169 83,169 85.9,169 88.7,169 91.5,169 94.4,169 97.3,169 100.1,169 103,169 105.8,169 108.7,169 111.5,169 114.4,169 117.2,169 120,169 122.9,169 125.8,169 128.6,169 131.5,169 134.3,169 137.2,169 140,169 142.8,169 145.7,169 148.6,169 151.4,169 154.3,169 157.1,169 160,169 162.8,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"169\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,169 14.4,167.6 15.2,166.2 16,165 16.7,163.9 17.5,163 18.3,162.3 19.1,161.9 19.8,161.8 20.6,161.9 21.4,162.3 22.1,163 22.9,163.9 23.7,165 24.5,166.2 25.2,167.6 26,169 26.8,170.4 27.5,171.8 28.3,173 29.1,174.1 29.9,175 30.6,175.7 31.4,176.1 32.2,176.2 32.9,176.1 33.7,175.7 34.5,175 35.3,174.1 36,173 36.8,171.8 37.6,170.4 38.4,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><path d=\"M 57.2 155.7 L 83.7 169 L 57.2 182.3 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M68.8 147.9 77.69 132.71 78.03 130.66H66.38L65.51 135.85H67.59L68.1 132.66H75.24L66.23 147.9Z\" fill=\"#000\"/></g></svg>"
+    }
+   ],
+   "syno": "s220'2v7",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "The triangle sets the level, 0 to 9.",
+    "es": "El triángulo fija el nivel, de 0 a 9.",
+    "nb": "Trekanten setter nivået, 0 til 9.",
+    "de": "Das Dreieck setzt den Pegel, 0 bis 9."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/noise",
+   "key": "noise",
+   "name": "noise generator",
+   "order": 5,
+   "axis": "generator",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "noise.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 75 169.35 50\"><g transform=\"translate(0 48)\"><polygon points=\"26,52 28.9,42.5 31.7,44.3 34.5,45.9 37.4,45.9 40.3,45.9 43.1,45.9 46,45.9 48.8,45.9 51.6,45.9 54.5,45.9 57.4,45.9 60.2,45.9 63.1,45.9 65.9,45.9 68.8,45.9 71.6,45.9 74.5,45.9 77.3,45.9 80.2,45.9 83,45.9 85.9,45.9 88.7,45.9 91.5,45.9 94.4,45.9 97.3,45.9 100.1,45.9 103,45.9 105.8,45.9 108.7,45.9 111.5,45.9 114.4,45.9 117.2,45.9 120,45.9 122.9,45.9 125.8,45.9 128.6,45.9 131.5,45.9 134.3,45.9 137.2,45.9 140,45.9 142.8,46.2 145.7,47.1 148.6,47.9 151.4,48.7 154.3,49.5 157.1,50.4 160,51.2 162.8,52 162.8,52 160,52.8 157.1,53.6 154.3,54.5 151.4,55.3 148.6,56.1 145.7,56.9 142.8,57.8 140,58.1 137.2,58.1 134.3,58.1 131.5,58.1 128.6,58.1 125.8,58.1 122.9,58.1 120,58.1 117.2,58.1 114.4,58.1 111.5,58.1 108.7,58.1 105.8,58.1 103,58.1 100.1,58.1 97.3,58.1 94.4,58.1 91.5,58.1 88.7,58.1 85.9,58.1 83,58.1 80.2,58.1 77.3,58.1 74.5,58.1 71.6,58.1 68.8,58.1 65.9,58.1 63.1,58.1 60.2,58.1 57.4,58.1 54.5,58.1 51.6,58.1 48.8,58.1 46,58.1 43.1,58.1 40.3,58.1 37.4,58.1 34.5,58.1 31.7,59.7 28.9,61.5 26,52\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,52 28.9,52 31.7,52 34.5,52 37.4,52 40.3,52 43.1,52 46,52 48.8,52 51.6,52 54.5,52 57.4,52 60.2,52 63.1,52 65.9,52 68.8,52 71.6,52 74.5,52 77.3,52 80.2,52 83,52 85.9,52 88.7,52 91.5,52 94.4,52 97.3,52 100.1,52 103,52 105.8,52 108.7,52 111.5,52 114.4,52 117.2,52 120,52 122.9,52 125.8,52 128.6,52 131.5,52 134.3,52 137.2,52 140,52 142.8,52 145.7,52 148.6,52 151.4,52 154.3,52 157.1,52 160,52 162.8,52\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"52\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><circle cx=\"28.3\" cy=\"45\" r=\"1\" fill=\"#000\"/><circle cx=\"22.8\" cy=\"45.3\" r=\"1\" fill=\"#000\"/><circle cx=\"20.6\" cy=\"54.6\" r=\"1\" fill=\"#000\"/><circle cx=\"19.3\" cy=\"54.4\" r=\"1\" fill=\"#000\"/><circle cx=\"17\" cy=\"58.8\" r=\"1\" fill=\"#000\"/><circle cx=\"23.8\" cy=\"55.9\" r=\"1\" fill=\"#000\"/><circle cx=\"22.9\" cy=\"56.1\" r=\"1\" fill=\"#000\"/><circle cx=\"19.9\" cy=\"56.1\" r=\"1\" fill=\"#000\"/><circle cx=\"20.1\" cy=\"56.1\" r=\"1\" fill=\"#000\"/><circle cx=\"32.4\" cy=\"48.9\" r=\"1\" fill=\"#000\"/><circle cx=\"26.2\" cy=\"47.5\" r=\"1\" fill=\"#000\"/><circle cx=\"33.3\" cy=\"51.4\" r=\"1\" fill=\"#000\"/><circle cx=\"33.6\" cy=\"50.6\" r=\"1\" fill=\"#000\"/><circle cx=\"31\" cy=\"46.2\" r=\"1\" fill=\"#000\"/></g></svg>"
+    }
+   ],
+   "syno": "n'2",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Generator: noise, with no pitch.",
+    "es": "Generador: ruido, sin altura.",
+    "nb": "Generator: støy, uten tonehøyde.",
+    "de": "Generator: Rauschen, ohne Tonhöhe."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/pm",
+   "key": "pm",
+   "name": "phase modulation",
+   "order": 15,
+   "axis": "modulation",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "pm.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 75 178.59 103.97\"><g transform=\"translate(0 22)\"><polygon points=\"26,78 28.9,68.5 31.7,70.3 34.5,71.9 37.4,71.9 40.3,71.9 43.1,71.9 46,71.9 48.8,71.9 51.6,71.9 54.5,71.9 57.4,71.9 60.2,71.9 63.1,71.9 65.9,71.9 68.8,71.9 71.6,71.9 74.5,71.9 77.3,71.9 80.2,71.9 83,71.9 85.9,71.9 88.7,71.9 91.5,71.9 94.4,71.9 97.3,71.9 100.1,71.9 103,71.9 105.8,71.9 108.7,71.9 111.5,71.9 114.4,71.9 117.2,71.9 120,71.9 122.9,71.9 125.8,71.9 128.6,71.9 131.5,71.9 134.3,71.9 137.2,71.9 140,71.9 142.8,72.2 145.7,73.1 148.6,73.9 151.4,74.7 154.3,75.5 157.1,76.4 160,77.2 162.8,78 162.8,78 160,78.8 157.1,79.6 154.3,80.5 151.4,81.3 148.6,82.1 145.7,82.9 142.8,83.8 140,84.1 137.2,84.1 134.3,84.1 131.5,84.1 128.6,84.1 125.8,84.1 122.9,84.1 120,84.1 117.2,84.1 114.4,84.1 111.5,84.1 108.7,84.1 105.8,84.1 103,84.1 100.1,84.1 97.3,84.1 94.4,84.1 91.5,84.1 88.7,84.1 85.9,84.1 83,84.1 80.2,84.1 77.3,84.1 74.5,84.1 71.6,84.1 68.8,84.1 65.9,84.1 63.1,84.1 60.2,84.1 57.4,84.1 54.5,84.1 51.6,84.1 48.8,84.1 46,84.1 43.1,84.1 40.3,84.1 37.4,84.1 34.5,84.1 31.7,85.7 28.9,87.5 26,78\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,78 28.9,78 31.7,78 34.5,78 37.4,78 40.3,78 43.1,78 46,78 48.8,78 51.6,78 54.5,78 57.4,78 60.2,78 63.1,78 65.9,78 68.8,78 71.6,78 74.5,78 77.3,78 80.2,78 83,78 85.9,78 88.7,78 91.5,78 94.4,78 97.3,78 100.1,78 103,78 105.8,78 108.7,78 111.5,78 114.4,78 117.2,78 120,78 122.9,78 125.8,78 128.6,78 131.5,78 134.3,78 137.2,78 140,78 142.8,78 145.7,78 148.6,78 151.4,78 154.3,78 157.1,78 160,78 162.8,78\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"78\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,78 14.4,76.6 15.2,75.2 16,74 16.7,72.9 17.5,72 18.3,71.3 19.1,70.9 19.8,70.8 20.6,70.9 21.4,71.3 22.1,72 22.9,72.9 23.7,74 24.5,75.2 25.2,76.6 26,78 26.8,79.4 27.5,80.8 28.3,82 29.1,83.1 29.9,84 30.6,84.7 31.4,85.1 32.2,85.2 32.9,85.1 33.7,84.7 34.5,84 35.3,83.1 36,82 36.8,80.8 37.6,79.4 38.4,78\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><line x1=\"26\" y1=\"95.2\" x2=\"26\" y2=\"115.4\" stroke=\"#000\" stroke-width=\"2.1\" stroke-dasharray=\"7.8 5.2\"/><circle cx=\"26\" cy=\"126.6\" r=\"11.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.6\"/><polyline points=\"18,126.6 18.5,125.7 19,124.8 19.5,124 20,123.3 20.5,122.7 21,122.3 21.5,122 22,121.9 22.5,122 23,122.3 23.5,122.7 24,123.3 24.5,124 25,124.8 25.5,125.7 26,126.6 26.5,127.5 27,128.4 27.5,129.2 28,129.9 28.5,130.5 29,130.9 29.5,131.2 30,131.3 30.5,131.2 31,130.9 31.5,130.5 32,129.9 32.5,129.2 33,128.4 33.5,127.5 34,126.6\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M48.08 150.92C49.3 150.92 49.85 150.35 50 149.53C50.07 149.18 50.11 148.91 50.11 148.73C50.11 148.14 49.67 147.65 48.54 147.65C47.33 147.65 46.78 148.22 46.62 149.04C46.55 149.37 46.51 149.64 46.51 149.82C46.51 150.43 46.95 150.92 48.08 150.92ZM64.94 150.7 65.45 147.69H67.7L67.97 145.99H65.74L67.53 135.27H64.79L56.28 145.75L55.95 147.69H63.44L62.95 150.7ZM65.05 137.48H65.16L63.73 145.99H58.14ZM77.41 150.7H79.51L82.09 135.27H79.99L78.87 141.97H73.25L74.38 135.27H72.28L69.69 150.7H71.79L72.94 143.78H78.58ZM91.53 150.92C92.99 150.92 93.85 149.93 93.85 148.87C93.85 148.18 93.61 147.36 93.25 146.59L92.9 145.75L91.53 146.28L92.21 149.06L91.97 149.33L86.58 148.11L94.34 141.15L94.62 139.3H92.68L92.46 140.73L92.35 140.82L91.97 140.6C90.31 139.5 89.05 139.03 87.79 139.03C85.61 139.03 84.32 140.42 84.32 142.92V143.16H85.91C85.91 141.82 86.25 140.69 87.77 140.69C88.63 140.69 89.58 140.98 91.2 141.84L83.44 148.8L83.17 150.7H85.1L85.34 149.22L85.45 149.13L89.08 150.41C90.07 150.79 90.82 150.92 91.53 150.92ZM115.9 147.25 116.61 142.96H120.9L121.19 141.29H116.9L117.61 137H115.75L115.04 141.29H110.76L110.47 142.96H114.76L114.05 147.25ZM119.62 150.7 119.9 149.02H109.45L109.16 150.7ZM133.23 148.91H125.21L129.89 145.33C132.66 143.27 134.27 141.51 134.27 139.01C134.27 136.64 132.57 135.01 129.72 135.01C126.8 135.01 125.14 136.64 124.24 138.68L126.05 139.38C126.71 137.99 127.71 136.82 129.5 136.82C131.13 136.82 132.06 137.73 132.06 139.05C132.06 139.27 132.04 139.47 131.99 139.74C131.73 141.35 131.11 142.19 128.72 144.05L122.87 148.6L122.53 150.7H132.94ZM144.5 150.7 145.01 147.69H147.26L147.53 145.99H145.3L147.09 135.27H144.35L135.84 145.75L135.51 147.69H143L142.51 150.7ZM144.61 137.48H144.72L143.29 145.99H137.7ZM154.36 150.97C157.47 150.97 159.55 149.51 159.55 147.1C159.55 144.93 157.81 144.49 156.28 144.2L154.65 143.92C153.76 143.76 152.99 143.54 152.99 142.52C152.99 141.37 153.98 140.64 155.8 140.64C157.59 140.64 158.54 141.35 158.96 141.95L160.28 140.75C159.44 139.69 157.96 139.03 155.97 139.03C153.23 139.03 151.02 140.27 151.02 142.72C151.02 144.82 152.68 145.4 154.36 145.66L155.99 145.93C156.88 146.08 157.56 146.37 157.56 147.34C157.56 148.6 156.41 149.35 154.54 149.35C152.88 149.35 151.73 148.78 150.89 147.72L149.52 148.87C150.47 150.21 152.15 150.97 154.36 150.97ZM167.18 150.97C168.22 150.97 169.14 150.43 171.15 148.95L173.43 147.3L172.44 146.06L167.75 149.26L167.31 149.02L168.66 140.98H173.32L173.59 139.3H168.92L169.61 135.27H167.71L167.22 138.21C167.09 139.01 166.71 139.3 165.92 139.3H163.68L163.42 140.98H166.65L165.41 148.14C165.36 148.45 165.32 148.87 165.32 149.11C165.32 150.28 165.98 150.97 167.18 150.97Z\" fill=\"#000\"/></g></svg>"
+    }
+   ],
+   "syno": "s880o:s.4i24'2",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Modulation of the pitch by a slow wave: the satellite is joined to what it moves.",
+    "es": "Modulación de la altura por una onda lenta: el satélite está unido a lo que mueve.",
+    "nb": "Modulasjon av tonehøyden med en langsom bølge: satellitten er knyttet til det den flytter.",
+    "de": "Modulation der Tonhöhe durch eine langsame Welle: Der Satellit hängt an dem, was er bewegt."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/reverb",
+   "key": "reverb",
+   "name": "reverb",
+   "order": 11,
+   "axis": "processor",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "reverb.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 55.36 169.35 69.64\"><g transform=\"translate(0 -69)\"><polygon points=\"26,169 28.9,159.5 31.7,161.3 34.5,162.9 37.4,162.9 40.3,162.9 43.1,162.9 46,162.9 48.8,162.9 51.6,162.9 54.5,162.9 57.4,162.9 60.2,162.9 63.1,162.9 65.9,162.9 68.8,162.9 71.6,162.9 74.5,162.9 77.3,162.9 80.2,162.9 83,162.9 85.9,162.9 88.7,162.9 91.5,162.9 94.4,162.9 97.3,162.9 100.1,162.9 103,162.9 105.8,162.9 108.7,162.9 111.5,162.9 114.4,162.9 117.2,162.9 120,162.9 122.9,162.9 125.8,162.9 128.6,162.9 131.5,162.9 134.3,162.9 137.2,162.9 140,162.9 142.8,163.2 145.7,164.1 148.6,164.9 151.4,165.7 154.3,166.5 157.1,167.4 160,168.2 162.8,169 162.8,169 160,169.8 157.1,170.6 154.3,171.5 151.4,172.3 148.6,173.1 145.7,173.9 142.8,174.8 140,175.1 137.2,175.1 134.3,175.1 131.5,175.1 128.6,175.1 125.8,175.1 122.9,175.1 120,175.1 117.2,175.1 114.4,175.1 111.5,175.1 108.7,175.1 105.8,175.1 103,175.1 100.1,175.1 97.3,175.1 94.4,175.1 91.5,175.1 88.7,175.1 85.9,175.1 83,175.1 80.2,175.1 77.3,175.1 74.5,175.1 71.6,175.1 68.8,175.1 65.9,175.1 63.1,175.1 60.2,175.1 57.4,175.1 54.5,175.1 51.6,175.1 48.8,175.1 46,175.1 43.1,175.1 40.3,175.1 37.4,175.1 34.5,175.1 31.7,176.7 28.9,178.5 26,169\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,169 28.9,169 31.7,169 34.5,169 37.4,169 40.3,169 43.1,169 46,169 48.8,169 51.6,169 54.5,169 57.4,169 60.2,169 63.1,169 65.9,169 68.8,169 71.6,169 74.5,169 77.3,169 80.2,169 83,169 85.9,169 88.7,169 91.5,169 94.4,169 97.3,169 100.1,169 103,169 105.8,169 108.7,169 111.5,169 114.4,169 117.2,169 120,169 122.9,169 125.8,169 128.6,169 131.5,169 134.3,169 137.2,169 140,169 142.8,169 145.7,169 148.6,169 151.4,169 154.3,169 157.1,169 160,169 162.8,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"169\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,169 14.4,167.6 15.2,166.2 16,165 16.7,163.9 17.5,163 18.3,162.3 19.1,161.9 19.8,161.8 20.6,161.9 21.4,162.3 22.1,163 22.9,163.9 23.7,165 24.5,166.2 25.2,167.6 26,169 26.8,170.4 27.5,171.8 28.3,173 29.1,174.1 29.9,175 30.6,175.7 31.4,176.1 32.2,176.2 32.9,176.1 33.7,175.7 34.5,175 35.3,174.1 36,173 36.8,171.8 37.6,170.4 38.4,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><rect x=\"57.2\" y=\"155.7\" width=\"26.5\" height=\"26.5\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2.6\"/><path d=\"M 66.1 166 A 4 4 0 0 1 66.1 172\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><path d=\"M 69.7 163 A 8 8 0 0 1 69.7 175\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><path d=\"M 73.2 160 A 11.9 11.9 0 0 1 73.2 178\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><path d=\"M68.45 137.9 68.13 139.87H70.15C72.25 139.87 73.32 140.81 73.32 142.39C73.32 142.64 73.27 142.96 73.22 143.26C72.9 145.18 71.54 146.2 69.27 146.2C67.02 146.2 66.15 145.21 65.49 143.9L63.63 145.11C64.45 146.66 65.83 148.2 69.07 148.2C73.29 148.2 75.76 145.63 75.76 142.61C75.76 140.47 74.45 139.18 72.7 138.91L72.72 138.79C75.34 138.22 76.82 136.41 76.82 134.24C76.82 131.77 74.85 130.36 71.88 130.36C69.07 130.36 67.44 131.62 66.2 133.15L67.68 134.54C68.6 133.28 69.83 132.36 71.61 132.36C73.24 132.36 74.33 133.13 74.33 134.46C74.33 134.71 74.28 134.96 74.23 135.23C73.93 136.83 72.62 137.9 70.33 137.9Z\" fill=\"#000\"/></g></svg>"
+    }
+   ],
+   "syno": "s220'2r3",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Reverb, 0 to 9.",
+    "es": "Reverberación, de 0 a 9.",
+    "nb": "Romklang, 0 til 9.",
+    "de": "Hall, 0 bis 9."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/saw",
+   "key": "saw",
+   "name": "sawtooth generator",
+   "order": 3,
+   "axis": "generator",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "saw.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 75 169.35 50\"><g transform=\"translate(0 -69)\"><polygon points=\"26,169 28.9,159.5 31.7,161.3 34.5,162.9 37.4,162.9 40.3,162.9 43.1,162.9 46,162.9 48.8,162.9 51.6,162.9 54.5,162.9 57.4,162.9 60.2,162.9 63.1,162.9 65.9,162.9 68.8,162.9 71.6,162.9 74.5,162.9 77.3,162.9 80.2,162.9 83,162.9 85.9,162.9 88.7,162.9 91.5,162.9 94.4,162.9 97.3,162.9 100.1,162.9 103,162.9 105.8,162.9 108.7,162.9 111.5,162.9 114.4,162.9 117.2,162.9 120,162.9 122.9,162.9 125.8,162.9 128.6,162.9 131.5,162.9 134.3,162.9 137.2,162.9 140,162.9 142.8,163.2 145.7,164.1 148.6,164.9 151.4,165.7 154.3,166.5 157.1,167.4 160,168.2 162.8,169 162.8,169 160,169.8 157.1,170.6 154.3,171.5 151.4,172.3 148.6,173.1 145.7,173.9 142.8,174.8 140,175.1 137.2,175.1 134.3,175.1 131.5,175.1 128.6,175.1 125.8,175.1 122.9,175.1 120,175.1 117.2,175.1 114.4,175.1 111.5,175.1 108.7,175.1 105.8,175.1 103,175.1 100.1,175.1 97.3,175.1 94.4,175.1 91.5,175.1 88.7,175.1 85.9,175.1 83,175.1 80.2,175.1 77.3,175.1 74.5,175.1 71.6,175.1 68.8,175.1 65.9,175.1 63.1,175.1 60.2,175.1 57.4,175.1 54.5,175.1 51.6,175.1 48.8,175.1 46,175.1 43.1,175.1 40.3,175.1 37.4,175.1 34.5,175.1 31.7,176.7 28.9,178.5 26,169\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,169 28.9,169 31.7,169 34.5,169 37.4,169 40.3,169 43.1,169 46,169 48.8,169 51.6,169 54.5,169 57.4,169 60.2,169 63.1,169 65.9,169 68.8,169 71.6,169 74.5,169 77.3,169 80.2,169 83,169 85.9,169 88.7,169 91.5,169 94.4,169 97.3,169 100.1,169 103,169 105.8,169 108.7,169 111.5,169 114.4,169 117.2,169 120,169 122.9,169 125.8,169 128.6,169 131.5,169 134.3,169 137.2,169 140,169 142.8,169 145.7,169 148.6,169 151.4,169 154.3,169 157.1,169 160,169 162.8,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"169\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,169 26,161.8 26,176.2 26,176.2 38.4,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/></g></svg>"
+    }
+   ],
+   "syno": "a220'2",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Generator: sawtooth wave.",
+    "es": "Generador: diente de sierra.",
+    "nb": "Generator: sagtannbølge.",
+    "de": "Generator: Sägezahnwelle."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/sine",
+   "key": "sine",
+   "name": "sine generator",
+   "order": 1,
+   "axis": "generator",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "sine.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 75 169.35 50\"><g transform=\"translate(0 -69)\"><polygon points=\"26,169 28.9,159.5 31.7,161.3 34.5,162.9 37.4,162.9 40.3,162.9 43.1,162.9 46,162.9 48.8,162.9 51.6,162.9 54.5,162.9 57.4,162.9 60.2,162.9 63.1,162.9 65.9,162.9 68.8,162.9 71.6,162.9 74.5,162.9 77.3,162.9 80.2,162.9 83,162.9 85.9,162.9 88.7,162.9 91.5,162.9 94.4,162.9 97.3,162.9 100.1,162.9 103,162.9 105.8,162.9 108.7,162.9 111.5,162.9 114.4,162.9 117.2,162.9 120,162.9 122.9,162.9 125.8,162.9 128.6,162.9 131.5,162.9 134.3,162.9 137.2,162.9 140,162.9 142.8,163.2 145.7,164.1 148.6,164.9 151.4,165.7 154.3,166.5 157.1,167.4 160,168.2 162.8,169 162.8,169 160,169.8 157.1,170.6 154.3,171.5 151.4,172.3 148.6,173.1 145.7,173.9 142.8,174.8 140,175.1 137.2,175.1 134.3,175.1 131.5,175.1 128.6,175.1 125.8,175.1 122.9,175.1 120,175.1 117.2,175.1 114.4,175.1 111.5,175.1 108.7,175.1 105.8,175.1 103,175.1 100.1,175.1 97.3,175.1 94.4,175.1 91.5,175.1 88.7,175.1 85.9,175.1 83,175.1 80.2,175.1 77.3,175.1 74.5,175.1 71.6,175.1 68.8,175.1 65.9,175.1 63.1,175.1 60.2,175.1 57.4,175.1 54.5,175.1 51.6,175.1 48.8,175.1 46,175.1 43.1,175.1 40.3,175.1 37.4,175.1 34.5,175.1 31.7,176.7 28.9,178.5 26,169\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,169 28.9,169 31.7,169 34.5,169 37.4,169 40.3,169 43.1,169 46,169 48.8,169 51.6,169 54.5,169 57.4,169 60.2,169 63.1,169 65.9,169 68.8,169 71.6,169 74.5,169 77.3,169 80.2,169 83,169 85.9,169 88.7,169 91.5,169 94.4,169 97.3,169 100.1,169 103,169 105.8,169 108.7,169 111.5,169 114.4,169 117.2,169 120,169 122.9,169 125.8,169 128.6,169 131.5,169 134.3,169 137.2,169 140,169 142.8,169 145.7,169 148.6,169 151.4,169 154.3,169 157.1,169 160,169 162.8,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"169\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,169 14.4,167.6 15.2,166.2 16,165 16.7,163.9 17.5,163 18.3,162.3 19.1,161.9 19.8,161.8 20.6,161.9 21.4,162.3 22.1,163 22.9,163.9 23.7,165 24.5,166.2 25.2,167.6 26,169 26.8,170.4 27.5,171.8 28.3,173 29.1,174.1 29.9,175 30.6,175.7 31.4,176.1 32.2,176.2 32.9,176.1 33.7,175.7 34.5,175 35.3,174.1 36,173 36.8,171.8 37.6,170.4 38.4,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/></g></svg>"
+    }
+   ],
+   "syno": "s220'2",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Generator: sine wave.",
+    "es": "Generador: onda sinusoidal.",
+    "nb": "Generator: sinusbølge.",
+    "de": "Generator: Sinuswelle."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/snapshot",
+   "key": "snapshot",
+   "name": "snapshot",
+   "order": 8.2,
+   "axis": "electronics",
+   "sign": "native",
+   "common": false,
+   "example": "@tu tuba.slide4\n§ 3\nsn 0.3 key \"S\" small ; 1 ring small ; 1.5 dot small #ff0000 ; 2 dot small #8fff00 ; 2.5 dot small #00c2ff",
+   "source": "Incursion (2021-23)",
+   "text": {
+    "en": "S: button of the pedal. Each press goes on to the next of four snapshots, in a cycle: white, red, green, blue.",
+    "es": "S: botón de la pedalera. Cada pulsación pasa al siguiente de cuatro snapshots, en ciclo: blanco, rojo, verde, azul.",
+    "nb": "S: knapp på pedalen. Hvert trykk går videre til det neste av fire snapshots, i en syklus: hvit, rød, grønn, blå.",
+    "de": "S: Taste des Pedals. Jeder Druck geht zum nächsten von vier Snapshots, im Kreis: weiß, rot, grün, blau."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/square",
+   "key": "square",
+   "name": "square generator",
+   "order": 4,
+   "axis": "generator",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "square.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 75 169.35 50\"><g transform=\"translate(0 -69)\"><polygon points=\"26,169 28.9,159.5 31.7,161.3 34.5,162.9 37.4,162.9 40.3,162.9 43.1,162.9 46,162.9 48.8,162.9 51.6,162.9 54.5,162.9 57.4,162.9 60.2,162.9 63.1,162.9 65.9,162.9 68.8,162.9 71.6,162.9 74.5,162.9 77.3,162.9 80.2,162.9 83,162.9 85.9,162.9 88.7,162.9 91.5,162.9 94.4,162.9 97.3,162.9 100.1,162.9 103,162.9 105.8,162.9 108.7,162.9 111.5,162.9 114.4,162.9 117.2,162.9 120,162.9 122.9,162.9 125.8,162.9 128.6,162.9 131.5,162.9 134.3,162.9 137.2,162.9 140,162.9 142.8,163.2 145.7,164.1 148.6,164.9 151.4,165.7 154.3,166.5 157.1,167.4 160,168.2 162.8,169 162.8,169 160,169.8 157.1,170.6 154.3,171.5 151.4,172.3 148.6,173.1 145.7,173.9 142.8,174.8 140,175.1 137.2,175.1 134.3,175.1 131.5,175.1 128.6,175.1 125.8,175.1 122.9,175.1 120,175.1 117.2,175.1 114.4,175.1 111.5,175.1 108.7,175.1 105.8,175.1 103,175.1 100.1,175.1 97.3,175.1 94.4,175.1 91.5,175.1 88.7,175.1 85.9,175.1 83,175.1 80.2,175.1 77.3,175.1 74.5,175.1 71.6,175.1 68.8,175.1 65.9,175.1 63.1,175.1 60.2,175.1 57.4,175.1 54.5,175.1 51.6,175.1 48.8,175.1 46,175.1 43.1,175.1 40.3,175.1 37.4,175.1 34.5,175.1 31.7,176.7 28.9,178.5 26,169\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,169 28.9,169 31.7,169 34.5,169 37.4,169 40.3,169 43.1,169 46,169 48.8,169 51.6,169 54.5,169 57.4,169 60.2,169 63.1,169 65.9,169 68.8,169 71.6,169 74.5,169 77.3,169 80.2,169 83,169 85.9,169 88.7,169 91.5,169 94.4,169 97.3,169 100.1,169 103,169 105.8,169 108.7,169 111.5,169 114.4,169 117.2,169 120,169 122.9,169 125.8,169 128.6,169 131.5,169 134.3,169 137.2,169 140,169 142.8,169 145.7,169 148.6,169 151.4,169 154.3,169 157.1,169 160,169 162.8,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"169\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,169 13.6,161.8 26,161.8 26,176.2 38.4,176.2 38.4,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/></g></svg>"
+    }
+   ],
+   "syno": "q220'2",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Generator: square wave.",
+    "es": "Generador: onda cuadrada.",
+    "nb": "Generator: firkantbølge.",
+    "de": "Generator: Rechteckwelle."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "30-el/triangle",
+   "key": "triangle",
+   "name": "triangle generator",
+   "order": 2,
+   "axis": "generator",
+   "sign": "native",
+   "common": false,
+   "symbols": [
+    {
+     "file": "triangle.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"1 75 169.35 50\"><g transform=\"translate(0 -69)\"><polygon points=\"26,169 28.9,159.5 31.7,161.3 34.5,162.9 37.4,162.9 40.3,162.9 43.1,162.9 46,162.9 48.8,162.9 51.6,162.9 54.5,162.9 57.4,162.9 60.2,162.9 63.1,162.9 65.9,162.9 68.8,162.9 71.6,162.9 74.5,162.9 77.3,162.9 80.2,162.9 83,162.9 85.9,162.9 88.7,162.9 91.5,162.9 94.4,162.9 97.3,162.9 100.1,162.9 103,162.9 105.8,162.9 108.7,162.9 111.5,162.9 114.4,162.9 117.2,162.9 120,162.9 122.9,162.9 125.8,162.9 128.6,162.9 131.5,162.9 134.3,162.9 137.2,162.9 140,162.9 142.8,163.2 145.7,164.1 148.6,164.9 151.4,165.7 154.3,166.5 157.1,167.4 160,168.2 162.8,169 162.8,169 160,169.8 157.1,170.6 154.3,171.5 151.4,172.3 148.6,173.1 145.7,173.9 142.8,174.8 140,175.1 137.2,175.1 134.3,175.1 131.5,175.1 128.6,175.1 125.8,175.1 122.9,175.1 120,175.1 117.2,175.1 114.4,175.1 111.5,175.1 108.7,175.1 105.8,175.1 103,175.1 100.1,175.1 97.3,175.1 94.4,175.1 91.5,175.1 88.7,175.1 85.9,175.1 83,175.1 80.2,175.1 77.3,175.1 74.5,175.1 71.6,175.1 68.8,175.1 65.9,175.1 63.1,175.1 60.2,175.1 57.4,175.1 54.5,175.1 51.6,175.1 48.8,175.1 46,175.1 43.1,175.1 40.3,175.1 37.4,175.1 34.5,175.1 31.7,176.7 28.9,178.5 26,169\" fill=\"#000\" fill-opacity=\".2\"/><polyline points=\"26,169 28.9,169 31.7,169 34.5,169 37.4,169 40.3,169 43.1,169 46,169 48.8,169 51.6,169 54.5,169 57.4,169 60.2,169 63.1,169 65.9,169 68.8,169 71.6,169 74.5,169 77.3,169 80.2,169 83,169 85.9,169 88.7,169 91.5,169 94.4,169 97.3,169 100.1,169 103,169 105.8,169 108.7,169 111.5,169 114.4,169 117.2,169 120,169 122.9,169 125.8,169 128.6,169 131.5,169 134.3,169 137.2,169 140,169 142.8,169 145.7,169 148.6,169 151.4,169 154.3,169 157.1,169 160,169 162.8,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.1\"/><circle cx=\"26\" cy=\"169\" r=\"17.2\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3.6\"/><polyline points=\"13.6,169 14.4,168.1 15.2,167.2 16,166.3 16.7,165.4 17.5,164.5 18.3,163.6 19.1,162.7 19.8,161.8 20.6,162.7 21.4,163.6 22.1,164.5 22.9,165.4 23.7,166.3 24.5,167.2 25.2,168.1 26,169 26.8,169.9 27.5,170.8 28.3,171.7 29.1,172.6 29.9,173.5 30.6,174.4 31.4,175.3 32.2,176.2 32.9,175.3 33.7,174.4 34.5,173.5 35.3,172.6 36,171.7 36.8,170.8 37.6,169.9 38.4,169\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/></g></svg>"
+    }
+   ],
+   "syno": "t220'2",
+   "source": "syNo electronics, ELECTRO.md; IEC 60617 for the processes",
+   "text": {
+    "en": "Generator: triangle wave.",
+    "es": "Generador: onda triangular.",
+    "nb": "Generator: trekantbølge.",
+    "de": "Generator: Dreieckwelle."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
   }
  ],
  "phrases": [
@@ -1828,6 +3960,33 @@
     "nb",
     "de"
    ]
+  }
+ ],
+ "datasets": [
+  {
+   "id": "02-ob/multiphonics-veale",
+   "key": "multiphonics-veale",
+   "name": "oboe multiphonics of Veale and Mahnkopf",
+   "technique": "02-ob/multiphonic",
+   "data": "https://glip.zztt.org/lib/02-ob/multiphonics/veale/multiphonics.json",
+   "media": "https://glip.zztt.org/lib/02-ob/multiphonics/veale/",
+   "drawn": "https://glip.zztt.org/media/multiphonics/02-ob/index.json",
+   "count": 411,
+   "unit": "midicents",
+   "source": "Veale & Mahnkopf 1994, The Techniques of Oboe Playing; recordings Orchidea CSOL, Peter Veale",
+   "license": "CC (Orchidea)"
+  },
+  {
+   "id": "05-fg/multiphonics-gallois",
+   "key": "multiphonics-gallois",
+   "name": "bassoon multiphonics of Gallois",
+   "technique": "05-fg/multiphonic",
+   "data": "https://glip.zztt.org/lib/05-bn/multiphonics/gallois/multiphonics.json",
+   "media": "https://glip.zztt.org/lib/05-bn/multiphonics/gallois/",
+   "count": 33,
+   "unit": "midicents",
+   "source": "Pascal Gallois; recordings Orchidea CSOL",
+   "license": "CC (Orchidea)"
   }
  ]
 }

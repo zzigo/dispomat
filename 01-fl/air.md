@@ -1,6 +1,7 @@
 ---
 type: technique
 key: air
+of: 00-orq/air
 name: air attack
 axis: sound
 sign: glyph
