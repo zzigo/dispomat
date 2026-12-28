@@ -1,6 +1,7 @@
 {
   "name": "dispomat",
   "private": true,
+  "license": "CC-BY-4.0 AND 0BSD",
   "type": "module",
   "scripts": {"build": "node build.mjs", "test": "node build.mjs --check"}
 }

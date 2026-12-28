@@ -49,3 +49,15 @@ Symbols travel inside the manifest, so one file is all a score has to fetch.
 ## What stays local
 
 `*.notes.md` (personal notes, scans) and `*.sources.md` (reading lists) are in `.gitignore`, and so is `09-tu/split-tones`, the table of a published book.
+
+## Drafts
+
+A note lists in `draft` the languages nobody has checked yet: today most of the English, Norwegian and German. Read them before you copy them into a score.
+
+## Licence
+
+Texts, signs, phrases and manifests: [CC BY 4.0](LICENSE). Use them, translate them and change them, in published and paid scores too, and name the source:
+
+> Signs: dispomat, L. Azzigotti, CC BY 4.0, github.com/zzigo/dispomat
+
+`build.mjs`: [0BSD](LICENSE-CODE), no conditions.
