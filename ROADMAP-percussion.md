@@ -45,16 +45,20 @@ The controls are the axes above, so a score that is written today will play the 
 - What it measured is a test for us: a low note shifted up keeps the decay, a high note shifted down keeps the attack. A model whose tension really changes must not need that trick.
 - The physics is in its references 10 and 11 (numerical models of the kettledrum: mallet, membrane, cavity and radiation), too heavy for real time as they stand.
 
-Steps:
+Built on 2026-12-29 in syno-web, `src/audio/timpani-model.ts`; SCO plays it with `@t timp`. Every number has a source in the file.
 
-1. Modal bank for one drum: the preferred modes (1,1) (2,1) (3,1) (4,1) (5,1), near 1 : 1.5 : 2 : 2.44 : 2.9, and (0,1), which dies fast. Each mode has frequency, decay and shape.
-2. `node0` to `node9` weigh each mode by its shape at that radius. The centre leaves only the (0,n) modes: dull, as the note says.
-3. The beater is a contact pulse with mass and felt stiffness: soft is long, wood is short. `malletsoft` to `mallettimpaniwood` are its values. Loudness shortens the contact, it does not only scale it.
-4. The pedal is the tension, continuous, inside the range that `12-timp/sizes` gives for the drum.
-5. Damping is a loss added over an area: hand, dead stroke, felt, and the finger at half radius that leaves the octave.
-6. Objects on the head: a second bank (triangle, crotale, cymbal, bowl) that drives the first at the point of contact. `12-timp/triangle` is the test: fixed partials about 1.55, 2.3, 2.75, 5.0 and 5.8 kHz over a resonance that glides.
-7. Superball: stick and slip, as the bow of the violin model that syNo already has.
-8. Compare with recordings of one drum, ours, with a named player and a licence.
+- [x] The modes of the head, loaded with air and stiffened by the kettle: within 3 % of a drum measured at two tunings (Moosrainer and Fleischer 2000, in Bucur 2022, table 4.10). Decays after Fletcher and Rossing (Bucur, table 3.5).
+- [x] `node0` to `node9` weigh each mode by its shape at that radius.
+- [x] The beater is a mass on a felt spring, thrown (Rhaouti, Chaigne and Joly 1999). Contact comes out between 5 and 13 ms, shorter when hard or loud.
+- [x] The pedal moves all the modes while they ring. A loud stroke tightens the head and starts up to 30 cents sharp.
+- [x] Dead stroke, damping, rolls with two unequal hands, five drums dealt as a player would.
+- [x] Triangle, crotale, cymbal and bowl on the head: a second bank that shakes the first. The fan that opens in `12-timp/triangle` when the pedal moves appears by itself.
+- [ ] Superball: the slips follow a mode that is chosen, not found. A true stick and slip is the next step.
+- [ ] The harmonic by a finger at half radius, and a cloth on the head.
+- [ ] Cymbal and bowl have invented partials; record ours.
+- [x] Live keys and the monitor of parameters in glip, with a choice between recording and model.
+- [x] Measured against 18 recorded strokes and fitted to them: the mean difference went from 9.1 to 4.8 dB. In a score `timp` now plays recordings for felt strokes and rolls and the model for the rest; `timpM` is the model throughout.
+- [ ] Compare by ear, with a player. Record our own drums, so that the samples can be public.
 
 ## Sources
 

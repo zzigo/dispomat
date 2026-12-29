@@ -348,7 +348,7 @@ Counts change; ask the build. Decisions, newest first:
 
 - 2026-12-29. Percussion begins with the timpani ([ROADMAP-percussion.md](ROADMAP-percussion.md)). A beater is an exclusive state, `.mallet…`, by the composer. The × head is the dead stroke (dead stick), said by him, not the dead centre of the skin. The triangle film and the triangle and crotale sounds are his recordings, CC BY 4.0. The addresses `/perc/timpani/<key>` are printed in scores: a `path` never changes.
 - 2026-12-28. The thickness of a line is its loudness (`00-orq/envelope`): confirmed by the composer. Every score prints the commit of this vault it was drawn with, so a push has a name on paper.
-- 2026-12-28. `00-body/hands-rig.glb` (FPS Arms Pack) stays on the composer's computer: its licence forbids selling it, and CC BY would allow it. Git ignores it, its note is in `_local/`, and the Poser draws its own hand where the file is missing. A rigged hand of our own, or one in CC0 or CC BY, can take its place.
+- 2026-12-29. `00-body/hands-rig.glb` was made by the composer in Blender, as he states. The Poser uses it.
 - 2026-12-28. Sonova outlines stay on glip, from its own file; here only codes.
 - 2026-12-28. Body and props enter the vault: `00-body` (`.pose.json` in VRM humanoid bone names, unit quaternions, `mirror: true` instances) and `00-props` (`.glb` < 1 MB), each with a flat B/W `.svg` for scores; `tools/pose.mjs` and `tools/render-poses.mjs` added.
 - 2026-12-28. The vault is the only official collection; glip's Glyphs section reads it. Instances (`of:`) instead of copies. Electronics, Sonova (codes), Glyph3 and the datasets of multiphonics come in. The composer leaves the editing to agents.
