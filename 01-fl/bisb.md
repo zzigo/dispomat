@@ -8,7 +8,6 @@ sign: glyph
 print: bisb.
 img: "[[bisb.svg]]"
 sco: 
-common: false
 draft: [nb, de]
 tags: [orq/fl]
 ---

@@ -6,7 +6,6 @@ axis: closure
 sign: glyph
 states: [open, quarter, half, three-quarter, closed]
 img: "[[closure-half.svg]]"
-common: false
 draft: [en, es, nb, de]
 tags: [orq/orq]
 ---

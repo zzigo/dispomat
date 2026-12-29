@@ -6,7 +6,6 @@ axis: phonation
 order: 6
 sign: native
 sco: nasal
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

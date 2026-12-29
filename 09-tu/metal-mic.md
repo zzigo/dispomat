@@ -6,7 +6,6 @@ axis: electronics
 order: 8.4
 sign: native
 sco: mic
-common: false
 source: Incursion (2021-23)
 draft: [en, es, nb, de]
 tags: [orq/tu]

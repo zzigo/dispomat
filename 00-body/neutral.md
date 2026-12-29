@@ -7,7 +7,6 @@ order: 1
 sign: glyph
 pose: neutral.pose.json
 view: front
-common: false
 draft: [en, es, nb, de]
 tags: [orq/body]
 ---

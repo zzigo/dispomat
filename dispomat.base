@@ -33,7 +33,7 @@ views:
       - states
       - print
       - sco
-      - common
+      - legend
       - draft
   - type: table
     name: "Phrases"

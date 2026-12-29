@@ -94,7 +94,7 @@ axis: valves
 order: 1.5
 sign: native
 sco: [v.half, v.dot, v.ring]
-common: false
+legend: full
 source: Incursion (2021-23); Adler-McKean 2020 pp. 140-143
 draft: [en, nb, de]
 tags: [orq/tu]
@@ -136,7 +136,7 @@ v1 0.3-2.7 half>dot
 | `mirror` | `true`: mirrors the parent pose across the performer's sagittal plane (`left*` ↔ `right*`) | only on an instance (`of:`); do not store mirrored copies, provide the mirrored `<key>.svg` |
 | `img` | `"[[air.svg]]"` | only for Obsidian's cards; the build ignores it |
 | `sco` | the words SCO writes it with | see below; empty if SCO cannot write it yet |
-| `common` | `true`: every player knows it; `!legendauto` leaves it out | |
+| `legend` | how much an automatic legend says of it: `full` its sign and its text (what an absent property means) · `name` its sign and its name alone, for an abbreviation of something every player knows, *sp* sul ponticello · `hide` nothing: it is part of the musical culture, and printed in full, *pizz.*, *spiccato* | the note is written all the same, with its text: the vault keeps it and a score can ask for it by name. The composer decides, case by case; notation is capricious. Beaters are obvious too, and yet legends show them: `full` |
 | `needs` `do` | lists: what to have at hand, and what to do step by step. English here; `needs-es`, `do-es`, `do-nb`, `do-de` for the others | short, imperative; no `: ` inside an item. For a technique a player has to learn, not for every sign |
 | `link` | a demo elsewhere | https. Leave it out if the folder has a `path` and the note has `do` or a film or a sound: the build writes the permalink of its page in glip, `https://glip.zztt.org/perc/timpani/triangle`, and legends print it |
 | `source` | where the sign or its meaning comes from | author, year, page; or the piece |
@@ -177,7 +177,7 @@ The question the composer cares about most: a sign made for the tuba serves the 
 
 | Taken from the parent if absent | Never taken |
 |---|---|
-| `name` `term` `axis` `order` `sign`, each language of the text (with its draft mark), `license`, and the picture | `key` `alias` `sco` `common` `link` `source` |
+| `name` `term` `axis` `order` `sign`, each language of the text (with its draft mark), `license`, and the picture | `key` `alias` `sco` `legend` `link` `source` |
 
 The **picture is one thing**: SVG files, or `print`, or `glyph`, or `example`. A picture of its own replaces the parent's whole picture. The exception is `states:`, which chooses among the parent's drawings; a drawing of the instance's own (`key-ring.svg`) wins for its state.
 An instance may be the parent of another. Circles are refused.

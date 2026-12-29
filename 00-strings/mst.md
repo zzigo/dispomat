@@ -8,7 +8,6 @@ axis: contact
 sign: word
 print: mst
 sco: ast
-common: false
 draft: [nb, de]
 tags: [orq/strings]
 ---

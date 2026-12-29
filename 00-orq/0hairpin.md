@@ -6,7 +6,6 @@ name: hairpin from or to nothing
 axis: dynamics
 sign: native
 sco: o<
-common: false
 draft: [nb, de]
 tags: [orq/orq]
 ---

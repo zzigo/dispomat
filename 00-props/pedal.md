@@ -7,7 +7,6 @@ order: 1
 sign: glyph
 model: pedal.glb
 view: side
-common: false
 source: dispomat original geometry (after Incursion, 2021-23)
 license: CC-BY-4.0
 draft: [en, es, nb, de]

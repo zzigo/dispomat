@@ -8,7 +8,6 @@ axis: contact
 sign: word
 print: msp
 sco: asp
-common: false
 draft: [nb, de]
 tags: [orq/strings]
 ---

@@ -6,7 +6,6 @@ axis: embouchure
 order: 3
 sign: native
 sco: [bell.ring, bell.dot]
-common: false
 source: Incursion (2021-23); Adler-McKean 2020 p. 103
 draft: [en, nb, de]
 tags: [orq/tu]

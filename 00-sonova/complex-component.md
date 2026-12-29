@@ -7,7 +7,6 @@ order: 6
 sign: glyph
 glyph: sonova E015
 sco: "sonova E015"
-common: false
 source: Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms
 license: used with permission, outline not distributed
 draft: [en, es]

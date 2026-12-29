@@ -7,7 +7,6 @@ name: multiphonic
 axis: sound
 sign: word
 print: M1
-common: false
 source: Veale & Mahnkopf 1994, The Techniques of Oboe Playing
 draft: [en, es, nb, de]
 tags: [orq/ob]

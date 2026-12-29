@@ -7,7 +7,6 @@ order: 34
 sign: glyph
 glyph: sonova E046
 sco: "sonova E046"
-common: false
 source: Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms
 license: used with permission, outline not distributed
 draft: [en, es]

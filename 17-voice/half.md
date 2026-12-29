@@ -6,7 +6,6 @@ axis: phonation
 order: 2
 sign: native
 sco: [half, head.squareHalf]
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

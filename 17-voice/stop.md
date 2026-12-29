@@ -6,7 +6,6 @@ axis: vibrato
 order: 25
 sign: native
 sco: stop
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

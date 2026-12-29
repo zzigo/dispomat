@@ -7,7 +7,6 @@ axis: embouchure
 order: 5
 sign: native
 sco: [bell.wedge, bell.bar, bell.curve, head.square]
-common: false
 source: Incursion (2021-23); Adler-McKean 2020 pp. 99-100
 draft: [en, nb, de]
 tags: [orq/tu]

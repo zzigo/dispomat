@@ -6,7 +6,6 @@ axis: intensity
 order: 15
 sign: native
 sco: press
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

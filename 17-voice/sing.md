@@ -6,7 +6,6 @@ axis: phonation
 order: 4
 sign: native
 sco: sing
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

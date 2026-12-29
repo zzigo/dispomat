@@ -5,7 +5,6 @@ name: air
 axis: sound
 sign: glyph
 img: "[[air.svg]]"
-common: false
 draft: [en, es, nb, de]
 tags: [orq/orq]
 ---

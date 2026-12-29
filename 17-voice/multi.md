@@ -7,7 +7,6 @@ axis: phonation
 order: 9
 sign: native
 sco: multi
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

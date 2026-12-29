@@ -6,7 +6,6 @@ axis: electronics
 order: 8
 sign: native
 sco: 
-common: false
 source: Incursion (2021-23)
 draft: [en, es, nb, de]
 tags: [orq/el]

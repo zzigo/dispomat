@@ -6,7 +6,6 @@ axis: generator
 order: 6
 sign: native
 syno: "i1'2"
-common: false
 source: syNo electronics, ELECTRO.md; IEC 60617 for the processes
 draft: [en, es, nb, de]
 tags: [orq/el]

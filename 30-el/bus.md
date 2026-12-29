@@ -6,7 +6,6 @@ axis: routing
 order: 17
 sign: native
 syno: "{s880'2 s1320'2}r3"
-common: false
 source: syNo electronics, ELECTRO.md; IEC 60617 for the processes
 draft: [en, es, nb, de]
 tags: [orq/el]

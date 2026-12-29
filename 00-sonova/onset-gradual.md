@@ -7,7 +7,6 @@ order: 23
 sign: glyph
 glyph: sonova E0A4
 sco: "sonova E0A4"
-common: false
 source: Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms
 license: used with permission, outline not distributed
 draft: [en, es]

@@ -7,7 +7,6 @@ axis: phonation
 order: 11
 sign: native
 sco: whistle
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

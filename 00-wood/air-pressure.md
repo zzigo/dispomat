@@ -6,7 +6,6 @@ axis: intensity
 sign: glyph
 states: [very-strong, strong, normal, weak, very-weak]
 img: "[[air-pressure-very-strong.svg]]"
-common: false
 source: Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF
 license: OFL-1.1
 draft: [en, es, nb, de]

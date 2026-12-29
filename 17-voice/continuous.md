@@ -6,7 +6,6 @@ axis: consonants
 order: 43
 sign: native
 sco: head.x
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

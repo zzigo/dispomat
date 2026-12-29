@@ -6,7 +6,6 @@ axis: sound
 order: 5
 sign: native
 sco: resultant
-common: false
 source: Incursion (2021-23); Adler-McKean 2020 p. 92
 draft: [en, nb, de]
 tags: [orq/orq]

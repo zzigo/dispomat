@@ -7,7 +7,6 @@ order: 3
 sign: glyph
 pose: reach.pose.json
 view: threequarter
-common: false
 source: Bulle (a Géraldine Thébauld)
 draft: [en, es, nb, de]
 tags: [orq/body]

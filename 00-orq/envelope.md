@@ -4,7 +4,6 @@ key: envelope
 name: thickness of a line
 axis: intensity
 sign: native
-common: false
 source: Incursion (2021-23)
 draft: [en, es, nb, de]
 tags: [orq/orq]

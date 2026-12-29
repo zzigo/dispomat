@@ -17,6 +17,90 @@
  },
  "techniques": [
   {
+   "id": "00-strings/clb",
+   "key": "clb",
+   "alias": [
+    "battuto"
+   ],
+   "name": "col legno battuto",
+   "term": "col legno battuto",
+   "axis": "stroke",
+   "sign": "word",
+   "print": "col legno battuto",
+   "sco": "bat",
+   "legend": "hide",
+   "common": true,
+   "example": "vn[n5 c.bat d]:n4",
+   "text": {
+    "en": "Strike the string with the wood of the bow.",
+    "es": "Golpear la cuerda con la madera del arco.",
+    "nb": "Slå på strengen med treet på buen.",
+    "de": "Die Saite mit dem Holz des Bogens schlagen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-strings/clt",
+   "key": "clt",
+   "alias": [
+    "tratto"
+   ],
+   "name": "col legno tratto",
+   "term": "col legno tratto",
+   "axis": "stroke",
+   "sign": "word",
+   "print": "col legno tratto",
+   "sco": "ct",
+   "legend": "hide",
+   "common": true,
+   "example": "vn[n5 c.ct d]:n4",
+   "text": {
+    "en": "Draw the wood of the bow along the string.",
+    "es": "Frotar la cuerda con la madera del arco.",
+    "nb": "Stryk strengen med treet på buen.",
+    "de": "Die Saite mit dem Holz des Bogens streichen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-strings/flaut",
+   "key": "flaut",
+   "alias": [
+    "flautando"
+   ],
+   "name": "flautando",
+   "term": "flautando",
+   "axis": "light",
+   "sign": "word",
+   "print": "flaut.",
+   "sco": "flaut",
+   "legend": "name",
+   "common": false,
+   "example": "vn[n5 c.flaut d]:n4",
+   "text": {
+    "en": "Bow with hardly any weight.",
+    "es": "Arco casi sin peso.",
+    "nb": "Buen nesten uten vekt.",
+    "de": "Bogen fast ohne Gewicht."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
    "id": "00-strings/msp",
    "key": "msp",
    "alias": [
@@ -78,6 +162,7 @@
    "sign": "word",
    "print": "ord",
    "sco": "ord",
+   "legend": "hide",
    "common": true,
    "example": "vn[n5 c.sp d.ord]:n4",
    "text": {
@@ -87,6 +172,31 @@
     "de": "Bogen an der gewöhnlichen Stelle."
    },
    "draft": [
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-strings/pizz",
+   "key": "pizz",
+   "name": "pizzicato",
+   "term": "pizzicato",
+   "axis": "pluck",
+   "sign": "word",
+   "print": "pizz.",
+   "sco": "pizz",
+   "legend": "hide",
+   "common": true,
+   "example": "vn[n5 c.pizz d]:n4",
+   "text": {
+    "en": "Pluck the string.",
+    "es": "Pulsar la cuerda con el dedo.",
+    "nb": "Knips strengen med fingeren.",
+    "de": "Die Saite mit dem Finger zupfen."
+   },
+   "draft": [
+    "en",
+    "es",
     "nb",
     "de"
    ]
@@ -104,6 +214,7 @@
    "sign": "word",
    "print": "sp",
    "sco": "sp",
+   "legend": "name",
    "common": false,
    "example": "vn[n5 c.sp d]:n4",
    "text": {
@@ -113,6 +224,62 @@
     "de": "Bogen nahe am Steg."
    },
    "draft": [
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-strings/spic",
+   "key": "spic",
+   "alias": [
+    "spiccato"
+   ],
+   "name": "spiccato",
+   "term": "spiccato",
+   "axis": "stroke",
+   "sign": "word",
+   "print": "spiccato",
+   "sco": "spic",
+   "legend": "hide",
+   "common": true,
+   "example": "vn[n5 c.spic d]:n4",
+   "text": {
+    "en": "Short strokes that bounce off the string.",
+    "es": "Golpes cortos de arco que rebotan en la cuerda.",
+    "nb": "Korte strøk som spretter på strengen.",
+    "de": "Kurze Striche, die von der Saite abspringen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "00-strings/st",
+   "key": "st",
+   "alias": [
+    "tasto"
+   ],
+   "name": "sul tasto",
+   "term": "sul tasto",
+   "axis": "contact",
+   "sign": "word",
+   "print": "st",
+   "sco": "st",
+   "legend": "name",
+   "common": false,
+   "example": "vn[n5 c.st d]:n4",
+   "text": {
+    "en": "Bow over the end of the fingerboard.",
+    "es": "Arco sobre el final del diapasón.",
+    "nb": "Buen over enden av gripebrettet.",
+    "de": "Bogen über dem Ende des Griffbretts."
+   },
+   "draft": [
+    "en",
+    "es",
     "nb",
     "de"
    ]

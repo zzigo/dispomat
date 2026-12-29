@@ -6,7 +6,6 @@ axis: phonation
 order: 5
 sign: native
 sco: hum
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

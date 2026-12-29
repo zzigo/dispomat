@@ -7,7 +7,6 @@ axis: valves
 order: 1.5
 sign: native
 sco: [v.half, v.dot, v.ring]
-common: false
 source: Incursion (2021-23); Adler-McKean 2020 pp. 140-143
 draft: [en, nb, de]
 tags: [orq/tu]

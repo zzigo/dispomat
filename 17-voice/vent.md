@@ -6,7 +6,6 @@ axis: phonation
 order: 7
 sign: native
 sco: vent
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

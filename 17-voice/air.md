@@ -7,7 +7,6 @@ axis: phonation
 order: 1
 sign: native
 sco: [air, head.squareWhite]
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

@@ -6,7 +6,6 @@ axis: phonation
 order: 8
 sign: native
 sco: [fry, head.triDown]
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

@@ -5,7 +5,7 @@ name: damp
 axis: damping
 order: 42
 sign: glyph
-common: true
+legend: hide
 source: "Gould 2011, pp. 290-292"
 license: OFL-1.1
 draft: [en, es, nb, de]

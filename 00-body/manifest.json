@@ -220,6 +220,7 @@
    "order": 11.1,
    "axis": "fingers",
    "sign": "glyph",
+   "common": false,
    "symbols": [
     {
      "file": "hand-stop-left.svg",
@@ -411,6 +412,7 @@
    "name": "point",
    "axis": "posture",
    "sign": "glyph",
+   "common": false,
    "symbols": [
     {
      "file": "point.svg",
@@ -544,6 +546,7 @@
    "order": 3.1,
    "axis": "posture",
    "sign": "glyph",
+   "common": false,
    "symbols": [
     {
      "file": "reach-left.svg",

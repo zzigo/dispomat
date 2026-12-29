@@ -8,7 +8,7 @@ axis: contact
 sign: word
 print: sp
 sco: sp
-common: false
+legend: name
 draft: [nb, de]
 tags: [orq/strings]
 ---

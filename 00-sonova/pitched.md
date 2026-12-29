@@ -7,7 +7,6 @@ order: 1
 sign: glyph
 glyph: sonova E010
 sco: "sonova E010"
-common: false
 source: Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms
 license: used with permission, outline not distributed
 draft: [en, es]

@@ -24,6 +24,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletS",
+   "common": false,
    "symbols": [
     {
      "file": "malletS.svg",
@@ -52,6 +53,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletbassdrum",
+   "common": false,
    "symbols": [
     {
      "file": "malletbassdrum.svg",
@@ -81,6 +83,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletbell",
+   "common": false,
    "symbols": [
     {
      "file": "malletbell.svg",
@@ -109,6 +112,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletbow",
+   "common": false,
    "symbols": [
     {
      "file": "malletbow.svg",
@@ -138,6 +142,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletbrush",
+   "common": false,
    "symbols": [
     {
      "file": "malletbrush.svg",
@@ -167,6 +172,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletfinger",
+   "common": false,
    "symbols": [
     {
      "file": "malletfinger.svg",
@@ -195,6 +201,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletfist",
+   "common": false,
    "symbols": [
     {
      "file": "malletfist.svg",
@@ -224,6 +231,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "mallethammer",
+   "common": false,
    "symbols": [
     {
      "file": "mallethammer.svg",
@@ -253,6 +261,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "mallethand",
+   "common": false,
    "symbols": [
     {
      "file": "mallethand.svg",
@@ -282,6 +291,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "mallethard",
+   "common": false,
    "symbols": [
     {
      "file": "mallethard.svg",
@@ -311,6 +321,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletmetal",
+   "common": false,
    "symbols": [
     {
      "file": "malletmetal.svg",
@@ -340,6 +351,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletmiddle",
+   "common": false,
    "symbols": [
     {
      "file": "malletmiddle.svg",
@@ -369,6 +381,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletnail",
+   "common": false,
    "symbols": [
     {
      "file": "malletnail.svg",
@@ -398,6 +411,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletneedle",
+   "common": false,
    "symbols": [
     {
      "file": "malletneedle.svg",
@@ -428,6 +442,7 @@
    "sign": "word",
    "print": "ord.",
    "sco": "malletord",
+   "common": false,
    "source": "Gould 2011, p. 292",
    "text": {
     "en": "The beater proper to the instrument.",
@@ -450,6 +465,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletrubber",
+   "common": false,
    "symbols": [
     {
      "file": "malletrubber.svg",
@@ -479,6 +495,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletscraper",
+   "common": false,
    "symbols": [
     {
      "file": "malletscraper.svg",
@@ -509,6 +526,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletscrew",
+   "common": false,
    "symbols": [
     {
      "file": "malletscrew.svg",
@@ -537,6 +555,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletsoft",
+   "common": false,
    "symbols": [
     {
      "file": "malletsoft.svg",
@@ -566,6 +585,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletstick",
+   "common": false,
    "symbols": [
     {
      "file": "malletstick.svg",
@@ -595,6 +615,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "mallettimpani",
+   "common": false,
    "symbols": [
     {
      "file": "mallettimpani.svg",
@@ -624,6 +645,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "mallettimpanihard",
+   "common": false,
    "symbols": [
     {
      "file": "mallettimpanihard.svg",
@@ -653,6 +675,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "mallettimpanimiddle",
+   "common": false,
    "symbols": [
     {
      "file": "mallettimpanimiddle.svg",
@@ -682,6 +705,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "mallettimpaniwood",
+   "common": false,
    "symbols": [
     {
      "file": "mallettimpaniwood.svg",
@@ -711,6 +735,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "mallettriangle",
+   "common": false,
    "symbols": [
     {
      "file": "mallettriangle.svg",
@@ -740,6 +765,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletwood",
+   "common": false,
    "symbols": [
     {
      "file": "malletwood.svg",
@@ -768,6 +794,7 @@
    "axis": "mallet",
    "sign": "glyph",
    "sco": "malletyarn",
+   "common": false,
    "symbols": [
     {
      "file": "malletyarn.svg",

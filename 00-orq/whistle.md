@@ -4,7 +4,6 @@ key: whistle
 name: whistle
 axis: voice
 sign: native
-common: false
 draft: [en, nb, de]
 tags: [orq/orq]
 ---

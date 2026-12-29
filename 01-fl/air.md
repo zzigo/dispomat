@@ -7,7 +7,6 @@ axis: sound
 sign: glyph
 img: "[[air.svg]]"
 sco: 
-common: false
 draft: [nb, de]
 tags: [orq/fl]
 ---

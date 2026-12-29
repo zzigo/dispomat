@@ -6,7 +6,6 @@ axis: consonants
 order: 40
 sign: native
 sco: head.dot
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

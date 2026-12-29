@@ -7,7 +7,6 @@ order: 16
 sign: glyph
 glyph: sonova E054
 sco: "sonova E054"
-common: false
 source: Sonova UC, K. A. Hedman, NMH; after L. Thoresen, Emergent Musical Forms
 license: used with permission, outline not distributed
 draft: [en, es]

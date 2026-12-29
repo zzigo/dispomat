@@ -26,6 +26,7 @@
    "axis": "on the head",
    "sign": "word",
    "print": "tibetan bowl on",
+   "common": false,
    "needs": {
     "en": [
      "pedal timpano",
@@ -79,6 +80,7 @@
    "axis": "stroke",
    "sign": "word",
    "print": "on the bowl",
+   "common": false,
    "source": "Solomon 2002, p. 68",
    "text": {
     "en": "Strike the copper bowl lightly. Agree on it with the player: the instrument can be damaged.",
@@ -101,6 +103,7 @@
    "axis": "on the head",
    "sign": "word",
    "print": "crotale on",
+   "common": false,
    "media": [
     "12-timp/crotale-on-bowed.ogg"
    ],
@@ -155,6 +158,7 @@
    "axis": "on the head",
    "sign": "word",
    "print": "reversed cymbal on",
+   "common": false,
    "needs": {
     "en": [
      "pedal timpano",
@@ -214,6 +218,7 @@
    "axis": "stroke",
    "sign": "native",
    "sco": "head.x",
+   "common": false,
    "example": "@t timp\n§ 3\nt 2.6 [n2 g2{<x>}]'0.15",
    "text": {
     "en": "Strike and keep the same mallet pressed on the skin, so that it damps its own sound: short, dry, without ring.",
@@ -235,6 +240,7 @@
    "order": 20,
    "axis": "pedal",
    "sign": "native",
+   "common": false,
    "example": "@t timp\n§ 3\nt 0.3-2.7 note G2>D3",
    "source": "Gould 2011, p. 296; Solomon 2002, p. 67",
    "text": {
@@ -258,6 +264,7 @@
    "axis": "damping",
    "sign": "word",
    "print": "damp",
+   "common": false,
    "source": "Carter, Eight Pieces for Four Timpani (AMP, 1968), performance notes",
    "text": {
     "en": "Damp the skin with the hand exactly at the rest or at the small sign.",
@@ -280,6 +287,7 @@
    "axis": "sound",
    "sign": "word",
    "print": "harm.",
+   "common": false,
    "needs": {
     "en": [
      "well tuned head",
@@ -331,6 +339,7 @@
    "axis": "place",
    "sign": "glyph",
    "sco": "node0",
+   "common": false,
    "symbols": [
     {
      "file": "node0.svg",
@@ -362,6 +371,7 @@
    "axis": "place",
    "sign": "glyph",
    "sco": "node5",
+   "common": false,
    "symbols": [
     {
      "file": "node5.svg",
@@ -394,6 +404,7 @@
    "axis": "place",
    "sign": "glyph",
    "sco": "node9",
+   "common": false,
    "symbols": [
     {
      "file": "node9.svg",
@@ -422,6 +433,7 @@
    "axis": "stroke",
    "sign": "word",
    "print": "sneak in",
+   "common": false,
    "source": "Carter, Eight Pieces for Four Timpani (AMP, 1968), performance notes",
    "text": {
     "en": "Enter so softly that the ring before covers the first strokes.",
@@ -444,6 +456,7 @@
    "axis": "stroke",
    "sign": "native",
    "sco": "head.S",
+   "common": false,
    "needs": {
     "en": [
      "pedal timpano",
@@ -494,6 +507,7 @@
    "axis": "sound",
    "sign": "word",
    "print": "res.",
+   "common": false,
    "source": "Carter, Eight Pieces for Four Timpani (AMP, 1968), performance notes; Solomon 2002, p. 19",
    "text": {
     "en": "Strike one drum loudly and damp it: another one, tuned to the unison, fifth or octave, goes on ringing. A glissando of its pedal makes it audible.",
@@ -516,6 +530,7 @@
    "axis": "on the head",
    "sign": "native",
    "sco": "head.tri",
+   "common": false,
    "media": [
     "12-timp/triangle-down.mp4",
     "12-timp/triangle-down.ogg",

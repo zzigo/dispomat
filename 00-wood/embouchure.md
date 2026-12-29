@@ -6,7 +6,6 @@ axis: embouchure
 sign: glyph
 states: [closed, three-quarter, half, quarter, open]
 img: "[[embouchure-closed.svg]]"
-common: false
 source: Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF
 license: OFL-1.1
 draft: [en, es, nb, de]

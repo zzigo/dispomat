@@ -6,7 +6,6 @@ axis: stage
 order: 61
 sign: glyph
 view: top
-common: false
 source: dispomat original top-plan geometry
 license: CC-BY-4.0
 draft: [en, es, nb, de]

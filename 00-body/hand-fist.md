@@ -7,7 +7,6 @@ order: 12
 sign: glyph
 pose: hand-fist.pose.json
 view: threequarter
-common: false
 draft: [en, es, nb, de]
 tags: [orq/body]
 ---

@@ -9,7 +9,6 @@ alias: [mouthpiece]
 states: [open, half, closed]
 img: "[[closure-half.svg]]"
 sco: 
-common: false
 draft: [nb, de]
 tags: [orq/fl]
 ---

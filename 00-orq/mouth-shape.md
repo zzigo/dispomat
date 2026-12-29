@@ -6,7 +6,6 @@ axis: embouchure
 order: 5.5
 sign: native
 sco: 
-common: false
 source: Incursion (2021-23)
 draft: [en, es, nb, de]
 tags: [orq/orq]

@@ -6,7 +6,6 @@ axis: phonation
 order: 10
 sign: native
 sco: growl
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

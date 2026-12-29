@@ -7,7 +7,6 @@ order: 2
 sign: glyph
 pose: zazen.pose.json
 view: front
-common: false
 source: Bulle (a Géraldine Thébauld)
 draft: [en, es, nb, de]
 tags: [orq/body]

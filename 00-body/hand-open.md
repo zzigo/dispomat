@@ -7,7 +7,6 @@ order: 10
 sign: glyph
 pose: hand-open.pose.json
 view: front
-common: false
 draft: [en, es, nb, de]
 tags: [orq/body]
 ---

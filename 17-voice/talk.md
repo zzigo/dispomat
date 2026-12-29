@@ -6,7 +6,6 @@ axis: phonation
 order: 3
 sign: native
 sco: [talk, head.square]
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

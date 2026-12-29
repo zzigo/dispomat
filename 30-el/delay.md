@@ -6,7 +6,6 @@ axis: processor
 order: 9
 sign: native
 syno: "s220'2d.3"
-common: false
 source: syNo electronics, ELECTRO.md; IEC 60617 for the processes
 draft: [en, es, nb, de]
 tags: [orq/el]

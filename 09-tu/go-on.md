@@ -6,7 +6,6 @@ axis: valves
 order: 1.7
 sign: native
 sco: v.arrow level
-common: false
 source: Incursion (2021-23)
 draft: [en, es, nb, de]
 tags: [orq/tu]

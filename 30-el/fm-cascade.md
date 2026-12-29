@@ -6,7 +6,6 @@ axis: modulation
 order: 14
 sign: native
 syno: "s220:s55i2:t3i1'2"
-common: false
 source: syNo electronics, ELECTRO.md; IEC 60617 for the processes
 draft: [en, es, nb, de]
 tags: [orq/el]

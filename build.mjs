@@ -46,6 +46,7 @@ function readPose(folder, file, where) {
 }
 
 const root = dirname(fileURLToPath(import.meta.url)), problems = [], LANGS = ['en', 'es', 'nb', 'de'], HOME = 'https://glip.zztt.org';
+const LEGEND = ['full', 'name', 'hide'];
 const SIGNS = ['native', 'word', 'glyph', 'dress', 'staff', 'regime'], AUDIO = /\.(ogg|mp3|wav|m4a|flac|mp4|webm)$/i;
 const scalar = v => { const s = v.trim().replace(/^(["'])(.*)\1$/, '$2'); return s === '' ? undefined : s === 'true' ? true : s === 'false' ? false : s; };
 
@@ -155,7 +156,7 @@ for (const [f, v] of Object.entries(folders)) if (v.inherits && !folders[v.inher
 /**
  * of: folder/key makes a note an instance: it takes what it does not write. The picture is one thing (SVG files, print, glyph or example):
  * one of its own replaces the whole picture of the parent; states: chooses among the parent's drawings, and a drawing of its own wins state by state.
- * Never taken: key, alias, sco, common, link, and what is its parent's own business.
+ * Never taken: key, alias, sco, legend, link, and what is its parent's own business.
  */
 const resolved = new Map();
 function resolve(id, from = []) {
@@ -181,7 +182,9 @@ function resolve(id, from = []) {
   }
   const t = clean({
     id, key: d.key, of: d.of, alias: d.alias, name: d.name ?? up?.name, term: d.term ?? up?.term, order: Number(d.order ?? up?.order) || undefined, axis: d.axis ?? up?.axis, sign,
-    print: d.print ?? (n.symbols.length || d.glyph || n.example || d.states ? undefined : up?.print), states, sco: d.sco, common: d.common,
+    print: d.print ?? (n.symbols.length || d.glyph || n.example || d.states ? undefined : up?.print), states, sco: d.sco, legend: d.legend === 'full' ? undefined : d.legend,
+    // The readers written before legend: know only this.
+    common: d.legend === 'hide',
     glyph: d.glyph ? {set: d.glyph.split(' ')[0], code: d.glyph.split(' ')[1]} : drawn || n.example ? undefined : up?.glyph,
     symbols: symbols.length ? symbols : undefined, media: n.media.length ? n.media : undefined, syno: d.syno,
     pose, model, view, mirror: d.mirror ? true : undefined,
@@ -190,6 +193,9 @@ function resolve(id, from = []) {
     link: d.link ?? (folders[n.folder]?.path && (n.media.length || d.do) ? `${HOME}/${folders[n.folder].path}/${d.key}` : undefined), example: n.example ?? (drawn ? undefined : up?.example), source: d.source, license: d.license ?? (n.symbols.length ? undefined : up?.license),
     text, draft: [...new Set([...(d.draft ?? []).filter(l => !taken.includes(l)), ...(up?.draft ?? []).filter(l => taken.includes(l))])],
   });
+  if (d.common !== undefined) problems.push(`${where}: common: is now legend: hide`);
+  if (d.legend !== undefined && !LEGEND.includes(d.legend)) problems.push(`${where}: legend is one of ${LEGEND.join(' ')}`);
+  if (d.legend === 'name' && !t.term && !t.name) problems.push(`${where}: legend: name needs a name`);
   if (!SIGNS.includes(sign)) problems.push(`${where}: sign is one of ${SIGNS.join(' ')}`);
   if (!text.en) problems.push(`${where}: needs an ## en section, its own or its parent's`);
   if (sign === 'glyph' && !symbols.length && !t.glyph) problems.push(`${where}: a glyph needs ${d.key}.svg or glyph: set code`);

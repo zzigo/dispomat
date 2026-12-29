@@ -7,7 +7,6 @@ name: split tone
 axis: embouchure
 order: 6
 sign: native
-common: false
 source: Adler-McKean 2020 pp. 112-114; Incursion (2021-23)
 draft: [en, es, nb, de]
 tags: [orq/tu]

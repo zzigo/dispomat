@@ -6,7 +6,6 @@ axis: valves
 order: 2.3
 sign: native
 sco: sl.plastic
-common: false
 source: Incursion (2021-23)
 draft: [en, nb, de]
 tags: [orq/tu]

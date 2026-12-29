@@ -6,7 +6,6 @@ axis: embouchure
 sign: glyph
 states: [all, three-quarter, half, quarter, least]
 img: "[[reed-all.svg]]"
-common: false
 source: Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF
 license: OFL-1.1
 draft: [en, es, nb, de]

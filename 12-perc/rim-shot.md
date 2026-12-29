@@ -6,7 +6,7 @@ axis: stroke
 order: 43
 sign: word
 print: rim shot
-common: true
+legend: hide
 source: "Stone 1980, p. 224; Carter, Eight Pieces for Four Timpani (AMP, 1968), performance notes"
 draft: [en, es, nb, de]
 tags: [orq/perc]

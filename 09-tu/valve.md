@@ -6,7 +6,6 @@ axis: valves
 order: 1
 sign: native
 sco: [v.bar, v.dash]
-common: false
 source: Incursion (2021-23)
 draft: [en, es, nb, de]
 tags: [orq/tu]

@@ -4,7 +4,6 @@ key: multiphonic
 name: multiphonic
 axis: sound
 sign: native
-common: false
 draft: [en, es, nb, de]
 tags: [orq/orq]
 ---

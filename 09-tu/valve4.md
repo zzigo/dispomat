@@ -6,7 +6,6 @@ axis: valves
 order: 2
 sign: native
 sco: sl.curve
-common: false
 source: Incursion (2021-23); Adler-McKean 2020 pp. 140-143
 draft: [en, es, nb, de]
 tags: [orq/tu]

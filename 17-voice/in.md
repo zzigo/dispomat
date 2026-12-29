@@ -6,7 +6,6 @@ axis: breath
 order: 12
 sign: native
 sco: in
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

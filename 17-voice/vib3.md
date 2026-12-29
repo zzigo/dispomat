@@ -6,7 +6,6 @@ axis: vibrato
 order: 22
 sign: native
 sco: vib3
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

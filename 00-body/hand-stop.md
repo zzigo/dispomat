@@ -7,7 +7,6 @@ order: 11
 sign: glyph
 pose: hand-stop.pose.json
 view: side
-common: false
 draft: [en, es, nb, de]
 tags: [orq/body]
 ---

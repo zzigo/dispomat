@@ -6,7 +6,6 @@ axis: embouchure
 sign: glyph
 states: [weak, strong]
 img: "[[lip-pressure-weak.svg]]"
-common: false
 source: Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF
 license: OFL-1.1
 draft: [en, es, nb, de]

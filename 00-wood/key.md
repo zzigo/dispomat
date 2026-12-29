@@ -6,7 +6,6 @@ name: key of a fingering
 axis: closure
 states: [closed, three-quarter, half, quarter, open, ring]
 img: "[[closure-closed.svg]]"
-common: false
 source: Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF
 draft: [en, es, nb, de]
 tags: [orq/wood]

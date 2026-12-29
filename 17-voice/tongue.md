@@ -6,7 +6,6 @@ axis: tongue
 order: 30
 sign: native
 sco: tongue
-common: false
 source: Jacquard (2017)
 draft: [en, nb, de]
 tags: [orq/voice]

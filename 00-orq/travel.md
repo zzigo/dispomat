@@ -6,7 +6,6 @@ axis: any
 sign: glyph
 img: "[[travel.svg]]"
 sco: 
-common: false
 draft: [nb, de]
 tags: [orq/orq]
 ---

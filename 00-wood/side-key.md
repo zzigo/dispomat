@@ -6,7 +6,6 @@ axis: fingers
 sign: glyph
 states: [small, vertical-open, vertical-closed, high-vertical-open, high-vertical-closed, horizontal-open, horizontal-closed, long-open, long-closed, lever-left, lever-right]
 img: "[[side-key-small.svg]]"
-common: false
 source: Glyph3 /Woodwinds (2019), E. Sebastiani, T. Barbaglia, N. Costa, A. Paladino, UNTREF
 license: OFL-1.1
 draft: [en, es, nb, de]

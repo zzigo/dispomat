@@ -370,7 +370,6 @@ function writeCollection(folder, axis, items, source) {
         `order: ${it.order}`,
         'sign: glyph',
         'view: top',
-        'common: false',
         `source: ${source}`,
         'license: CC-BY-4.0',
         'draft: [en, es, nb, de]',

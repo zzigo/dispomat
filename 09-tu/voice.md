@@ -7,7 +7,6 @@ axis: voice
 order: 6
 sign: native
 sco: "#green"
-common: false
 source: Incursion (2021-23)
 draft: [en, nb, de]
 tags: [orq/tu]
