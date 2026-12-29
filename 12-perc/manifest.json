@@ -1,0 +1,195 @@
+{
+ "version": "dispomat/0",
+ "folders": {
+  "12-perc": {
+   "code": "12",
+   "key": "perc",
+   "instrument": "percussion",
+   "abrev": "perc",
+   "family": "percussion",
+   "sco": "perc",
+   "path": "perc",
+   "inherits": "12-mallets",
+   "names": {
+    "es": "percusión",
+    "nb": "slagverk",
+    "de": "Schlagzeug"
+   }
+  }
+ },
+ "techniques": [
+  {
+   "id": "12-perc/butt",
+   "key": "butt",
+   "name": "with the butt of the stick",
+   "order": 45,
+   "axis": "grip",
+   "sign": "word",
+   "print": "[BUTT]",
+   "source": "Carter, Eight Pieces for Four Timpani (AMP, 1968), performance notes",
+   "text": {
+    "en": "Turn the sticks and strike with the butt end. [HEAD]: back to the head.",
+    "es": "Dar vuelta las baquetas y golpear con el mango. [HEAD]: volver a la cabeza.",
+    "nb": "Snu køllene og slå med skaftet. [HEAD]: tilbake til hodet.",
+    "de": "Die Schlägel umdrehen und mit dem Stielende schlagen. [HEAD]: zurück zum Kopf."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/buzz-roll",
+   "key": "buzz-roll",
+   "name": "buzz roll",
+   "order": 41,
+   "axis": "stroke",
+   "sign": "glyph",
+   "symbols": [
+    {
+     "file": "buzz-roll.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><line x1=\"50\" y1=\"6\" x2=\"50\" y2=\"94\" stroke=\"#000\" stroke-width=\"5\"/><path d=\"M76.81 70V61.55H38.88L76.81 38.45V30H23.19V38.45H60.43L23.19 61.55V70Z\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "O entrelaçamento (legend)",
+   "license": "OFL-1.1",
+   "text": {
+    "en": "Press the sticks so that they bounce: a dense roll, almost a noise.",
+    "es": "Presionar las baquetas para que reboten: un redoble denso, casi un ruido.",
+    "nb": "Press stikkene så de spretter: en tett virvel, nesten støy.",
+    "de": "Die Stöcke andrücken, sodass sie abprallen: ein dichter Wirbel, fast ein Geräusch."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/damp",
+   "key": "damp",
+   "name": "damp",
+   "order": 42,
+   "axis": "damping",
+   "sign": "glyph",
+   "common": true,
+   "symbols": [
+    {
+     "file": "damp.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M90 46.54H75.19C73.7 35.19 64.81 26.05 53.46 24.57V10H46.54V24.57C35.19 26.05 26.3 35.19 24.81 46.54H10V53.46H24.81C26.54 64.57 35.43 73.46 46.54 74.94V90H53.46V74.94C64.57 73.46 73.46 64.57 75.19 53.46H90ZM68.27 46.54H53.46V31.73C60.86 32.96 66.79 39.14 68.27 46.54ZM46.54 31.73V46.54H31.73C33.21 39.14 39.14 32.96 46.54 31.73ZM31.73 53.46H46.54V68.02C39.14 66.54 33.21 60.86 31.73 53.46ZM53.46 68.02V53.46H68.02C66.79 60.86 60.86 66.54 53.46 68.02Z\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Gould 2011, pp. 290-292",
+   "license": "OFL-1.1",
+   "text": {
+    "en": "Damp the instrument at once.",
+    "es": "Apagar el instrumento en el acto.",
+    "nb": "Demp instrumentet straks.",
+    "de": "Das Instrument sofort abdämpfen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/dead-stroke",
+   "key": "dead-stroke",
+   "alias": [
+    "dead-stick",
+    "dead-mallet",
+    "DS"
+   ],
+   "name": "dead stroke, dead stick",
+   "order": 40,
+   "axis": "stroke",
+   "sign": "native",
+   "example": "@t timp\n§ 3\nt 2.6 [n2 g2{<x>}]'0.15",
+   "source": "the composer, 2026-12-29; O entrelaçamento; Stone 1980, p. 221 (dead stick); Carter, Eight Pieces for Four Timpani (AMP, 1968), performance notes (DS)",
+   "text": {
+    "en": "Strike and keep the same mallet pressed on the skin, so that it damps its own sound: short, dry, without ring.",
+    "es": "Golpear y dejar la misma baqueta apretada contra el parche, para que apague su propio sonido: corto, seco, sin resonancia.",
+    "nb": "Slå og hold den samme køllen presset mot skinnet, så den demper sin egen klang: kort, tørt, uten etterklang.",
+    "de": "Schlagen und denselben Schlägel auf das Fell gedrückt halten, sodass er den eigenen Klang abdämpft: kurz, trocken, ohne Nachklang."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/rim-shot",
+   "key": "rim-shot",
+   "name": "rim shot",
+   "order": 43,
+   "axis": "stroke",
+   "sign": "word",
+   "print": "rim shot",
+   "common": true,
+   "source": "Stone 1980, p. 224; Carter, Eight Pieces for Four Timpani (AMP, 1968), performance notes",
+   "text": {
+    "en": "Strike the skin and the rim together.",
+    "es": "Golpear a la vez el parche y el aro.",
+    "nb": "Slå skinn og kant samtidig.",
+    "de": "Fell und Rand zugleich anschlagen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/rim",
+   "key": "rim",
+   "name": "on the rim",
+   "order": 44,
+   "axis": "stroke",
+   "sign": "word",
+   "print": "rim",
+   "source": "Stone 1980, p. 224",
+   "text": {
+    "en": "Strike the rim, not the skin.",
+    "es": "Golpear el aro, no el parche.",
+    "nb": "Slå på kanten, ikke på skinnet.",
+    "de": "Auf den Rand schlagen, nicht auf das Fell."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/tip",
+   "key": "tip",
+   "name": "tip of the stick",
+   "order": 46,
+   "axis": "grip",
+   "sign": "word",
+   "print": "[Tp]",
+   "source": "Carter, Eight Pieces for Four Timpani (AMP, 1968), performance notes",
+   "text": {
+    "en": "Strike with the tip of the cloth-covered stick. [Hd]: with its head.",
+    "es": "Golpear con la punta de la baqueta forrada. [Hd]: con la cabeza.",
+    "nb": "Slå med spissen av den stoffkledde stokken. [Hd]: med hodet.",
+    "de": "Mit der Spitze des stoffbezogenen Stocks schlagen. [Hd]: mit dem Kopf."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  }
+ ]
+}

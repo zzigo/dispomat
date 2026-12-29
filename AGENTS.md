@@ -67,15 +67,16 @@ Numbers follow the composer's orchestral order. `00-` folders are shared.
 | `00-stage` | top-plan stage plot & orchestral layout symbols (`< 1 KB` flat B/W `.svg`, CC BY 4.0) | `00-orq` |
 | `00-lighting` | top-plan stage lighting symbols after USITT RP-2 (`< 1 KB` flat B/W `.svg`, CC BY 4.0) | `00-orq` |
 | `00-wood` `00-brass` `00-strings` | families | `00-orq` |
+| `12-mallets` | beaters, bows and hands: what every percussion instrument strikes with, one axis `mallet` | `00-orq` |
 | `00-sonova` | sound objects of spectromorphology, by code only | `00-orq` |
 | `00-globals` | sentences true of a whole score | |
-| `01-fl` … `08-trb`, `09-tu`, `12-perc`, `12-drumset`, `14-free-reeds`, `15-pno`, `16-organ`, `17-voice`, `17-choir`, `18-eguit`, `18-guit`, `18-harp`, `19-vl` … `22-cb` | one instrument | its family, then `00-orq` |
+| `01-fl` … `08-trb`, `09-tu`, `12-perc`, `12-timp`, `12-drumset`, `14-free-reeds`, `15-pno`, `16-organ`, `17-voice`, `17-choir`, `18-eguit`, `18-guit`, `18-harp`, `19-vl` … `22-cb` | one instrument | its family, then `00-orq` |
 | `30-el` | electronics: what syNo draws from its code, and pedals and processors of amplified instruments | `00-sonova`, `00-orq` |
 | `40-`… | *(reserved)* specific physical/performance practices inheriting `00-body`; create only when a real pose needs one | `00-body` |
 | `previews` | generated pictures | |
-| `tools` | `outline.py`, `pose.mjs`, `render-poses.mjs`, `render-stage.mjs` | |
+| `tools` | `document.py`, `mallets.py`, `outline.py`, `pose.mjs`, `render-poses.mjs`, `render-stage.mjs` | |
 
-Each folder has a note of its own name (`09-tu/09-tu.md`), of `type: instrument` or `family`: `code`, `key`, `instrument` (English name), `es` `nb` `de`, `abrev`, `family`, `sco` (the names SCO gives this instrument: `[tba, tuba]`), `inherits` (one folder). A second note of the same type in the folder is a variant (`01-fl/bfl.md`).
+Each folder has a note of its own name (`09-tu/09-tu.md`), of `type: instrument` or `family`: `code`, `key`, `instrument` (English name), `es` `nb` `de`, `abrev`, `family`, `sco` (the names SCO gives this instrument: `[tba, tuba]`), `inherits` (one folder), `path` (its address in glip: `perc/timpani`). A second note of the same type in the folder is a variant (`01-fl/bfl.md`).
 
 **How a name is found.** A tuba asked for `air` looks in `09-tu`, then `00-brass`, then `00-orq`; the nearest wins and hides the others. `09-tu/air` written whole reaches one note directly.
 
@@ -136,7 +137,8 @@ v1 0.3-2.7 half>dot
 | `img` | `"[[air.svg]]"` | only for Obsidian's cards; the build ignores it |
 | `sco` | the words SCO writes it with | see below; empty if SCO cannot write it yet |
 | `common` | `true`: every player knows it; `!legendauto` leaves it out | |
-| `link` | a demo elsewhere | https |
+| `needs` `do` | lists: what to have at hand, and what to do step by step. English here; `needs-es`, `do-es`, `do-nb`, `do-de` for the others | short, imperative; no `: ` inside an item. For a technique a player has to learn, not for every sign |
+| `link` | a demo elsewhere | https. Leave it out if the folder has a `path` and the note has `do` or a film or a sound: the build writes the permalink of its page in glip, `https://glip.zztt.org/perc/timpani/triangle`, and legends print it |
 | `source` | where the sign or its meaning comes from | author, year, page; or the piece |
 | `license` | if it is not the vault's CC BY 4.0 | `OFL-1.1` |
 | `draft` | languages nobody has checked | law 6 |
@@ -149,6 +151,8 @@ v1 0.3-2.7 half>dot
 | `asp` | a string selector: `c5.asp` |
 | `fry`, `vib3`, `press`, `in`, `tongue` | the dress of a voice |
 | `head.dot`, `head.squareWhite` | a notehead |
+| `malletbrush` | a beater, also inside `.malletbrush2` or `.malletbrush-hard` |
+| `node0`, `node5`, `node9` | where a head is struck: `.node0` to `.node2`, `.node3` to `.node7`, `.node8` and `.node9` |
 | `v.half`, `bell.arrow`, `sl.curve` | a lane without its number, and a shape; `down` or `level` after an arrow |
 | `wv`, `pd`, `sn` | a whole lane |
 | `sl.plastic` | a zone of a lane |
@@ -280,6 +284,10 @@ The composer writes Spanish as his own language: when he gives a meaning in Span
 
 **Add an instrument.** Folder, its note, `inherits`, `sco`. Do not fill it with techniques nobody asked for.
 
+**Document a technique with a film or a sound.** `python3 tools/document.py <file> 12-timp/triangle-up --from 6.8 --to 8.3` lowers the noise, starts on the attack and writes into `_local/media/12-timp/`, which Git ignores. The name begins with the key of the note; what follows it is the caption (`up`). A local glip shows it, marked as local. When it is known who plays, who filmed and under which licence, move it beside the note, name them in `source`, and build. Never a sample from a commercial library, nor a film found on the web. Add `needs:` and `do:`.
+
+**Add a beater.** One line in `tools/mallets.py`, one note in `12-mallets/`, run the tool, and in syno-web `node scripts/sco-mallets.mjs`: SCO keeps a copy of the drawings for scores that load no dispomat.
+
 **Add a pose.** General poses go in `00-body`; a pose tied to an instrument lives in that instrument's folder as an instance (`of: 00-body/<key>`). Write `<key>.pose.json` with only the joints that differ from `00-body/neutral` (or from the parent in an instance), using VRM humanoid bone names and unit quaternions (`left` and `right` are always the performer's). For a mirrored version, use `of:` + `mirror: true` instead of duplicating joints. Generate the flat B/W `<key>.svg` from a fixed camera (`node tools/render-poses.mjs`), record `view:` in the note, leave texts in `draft` unless confirmed by the composer, and run `npm run build && npm test`.
 
 **Review a language.** List with `grep -l "draft:.*nb" */*.md`. Prepare the texts for a native reader as a table (key, en, nb). After the reader answers, apply the corrections and take the language out of `draft` in those notes only.
@@ -338,6 +346,7 @@ When he answers, write the answer into the note (and here, if it is a rule), so 
 
 Counts change; ask the build. Decisions, newest first:
 
+- 2026-12-29. Percussion begins with the timpani ([ROADMAP-percussion.md](ROADMAP-percussion.md)). A beater is an exclusive state, `.mallet…`, by the composer. The × head is the dead stroke (dead stick), said by him, not the dead centre of the skin. The triangle film and the triangle and crotale sounds are his recordings, CC BY 4.0. The addresses `/perc/timpani/<key>` are printed in scores: a `path` never changes.
 - 2026-12-28. The thickness of a line is its loudness (`00-orq/envelope`): confirmed by the composer. Every score prints the commit of this vault it was drawn with, so a push has a name on paper.
 - 2026-12-28. `00-body/hands-rig.glb` (FPS Arms Pack) stays on the composer's computer: its licence forbids selling it, and CC BY would allow it. Git ignores it, its note is in `_local/`, and the Poser draws its own hand where the file is missing. A rigged hand of our own, or one in CC0 or CC BY, can take its place.
 - 2026-12-28. Sonova outlines stay on glip, from its own file; here only codes.

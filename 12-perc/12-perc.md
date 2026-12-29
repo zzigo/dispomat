@@ -9,7 +9,8 @@ de: Schlagzeug
 abrev: perc
 family: percussion
 sco: perc
-inherits: 00-orq
+path: perc
+inherits: 12-mallets
 tags: [orq/perc]
 ---
 [[12-perc.notes]] · [[12-perc.sources]]

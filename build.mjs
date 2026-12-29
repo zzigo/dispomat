@@ -45,7 +45,7 @@ function readPose(folder, file, where) {
   return p;
 }
 
-const root = dirname(fileURLToPath(import.meta.url)), problems = [], LANGS = ['en', 'es', 'nb', 'de'];
+const root = dirname(fileURLToPath(import.meta.url)), problems = [], LANGS = ['en', 'es', 'nb', 'de'], HOME = 'https://glip.zztt.org';
 const SIGNS = ['native', 'word', 'glyph', 'dress', 'staff', 'regime'], AUDIO = /\.(ogg|mp3|wav|m4a|flac|mp4|webm)$/i;
 const scalar = v => { const s = v.trim().replace(/^(["'])(.*)\1$/, '$2'); return s === '' ? undefined : s === 'true' ? true : s === 'false' ? false : s; };
 
@@ -65,6 +65,14 @@ function frontmatter(text, where) {
 }
 const sections = body => Object.fromEntries(body.split(/^## /m).slice(1).map(s => [s.split('\n', 1)[0].trim(), s.slice(s.indexOf('\n') + 1).trim()]));
 const clean = o => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && !(Array.isArray(v) && !v.length)));
+
+/** Practical lists in the languages written: needs, do (English), needs-es, do-es, do-nb, do-de. */
+const listsOf = (d, key, where) => {
+  const out = clean(Object.fromEntries(LANGS.map(l => [l, d[l === 'en' ? key : `${key}-${l}`]])));
+  for (const [l, v] of Object.entries(out)) if (!Array.isArray(v)) problems.push(`${where}: ${key}${l === 'en' ? '' : `-${l}`} is a list`);
+  if (Object.keys(out).length && !out.en) problems.push(`${where}: ${key} needs its English list`);
+  return Object.keys(out).length ? out : undefined;
+};
 
 /** The states in the order the note gives them, so ○ ◑ ● reads from open to closed. */
 const inOrder = (files, states = []) => [...files].sort((a, b) => states.findIndex(s => a.includes(`-${s}.`)) - states.findIndex(s => b.includes(`-${s}.`)));
@@ -86,7 +94,7 @@ for (const folder of readdirSync(root).filter(f => /^\d\d-/.test(f)).sort()) {
   for (const file of files.filter(f => f.endsWith('.md') && !/\.(notes|sources)\.md$/.test(f))) {
     const where = `${folder}/${file}`, {data: d, body} = frontmatter(readFileSync(join(root, where), 'utf8'), where);
     if (d.type === 'family' || d.type === 'instrument') {
-      const entry = clean({code: d.code, key: d.key, instrument: d.instrument, abrev: d.abrev, family: d.family, sco: d.sco, inherits: d.inherits, names: clean({es: d.es, nb: d.nb, de: d.de})});
+      const entry = clean({code: d.code, key: d.key, instrument: d.instrument, abrev: d.abrev, family: d.family, sco: d.sco, path: d.path, inherits: d.inherits, names: clean({es: d.es, nb: d.nb, de: d.de})});
       if (file === `${folder}.md`) folders[folder] = {...entry, ...(folders[folder] ?? {})};
       else ((folders[folder] ??= {}).variants ??= []).push(entry);
       continue;
@@ -136,6 +144,12 @@ for (const folder of readdirSync(root).filter(f => /^\d\d-/.test(f)).sort()) {
   }
   if (!folders[folder]?.key) problems.push(`${folder}: needs ${folder}.md`);
 }
+const paths = new Map();
+for (const [f, v] of Object.entries(folders)) if (v.path) {
+  if (!/^[a-z][a-z-]*(\/[a-z][a-z-]*)*$/.test(v.path)) problems.push(`${f}: path is words with /, e.g. perc/timpani`);
+  if (paths.has(v.path)) problems.push(`${f}: path ${v.path} is already ${paths.get(v.path)}`);
+  paths.set(v.path, f);
+}
 for (const [f, v] of Object.entries(folders)) if (v.inherits && !folders[v.inherits]) problems.push(`${f}: inherits from ${v.inherits}, which does not exist`);
 
 /**
@@ -171,7 +185,9 @@ function resolve(id, from = []) {
     glyph: d.glyph ? {set: d.glyph.split(' ')[0], code: d.glyph.split(' ')[1]} : drawn || n.example ? undefined : up?.glyph,
     symbols: symbols.length ? symbols : undefined, media: n.media.length ? n.media : undefined, syno: d.syno,
     pose, model, view, mirror: d.mirror ? true : undefined,
-    link: d.link, example: n.example ?? (drawn ? undefined : up?.example), source: d.source, license: d.license ?? (n.symbols.length ? undefined : up?.license),
+    needs: listsOf(d, 'needs', where), do: listsOf(d, 'do', where),
+    // A documented technique has a page of its own in glip, by the path of its folder: perc/timpani/triangle. A legend prints it.
+    link: d.link ?? (folders[n.folder]?.path && (n.media.length || d.do) ? `${HOME}/${folders[n.folder].path}/${d.key}` : undefined), example: n.example ?? (drawn ? undefined : up?.example), source: d.source, license: d.license ?? (n.symbols.length ? undefined : up?.license),
     text, draft: [...new Set([...(d.draft ?? []).filter(l => !taken.includes(l)), ...(up?.draft ?? []).filter(l => taken.includes(l))])],
   });
   if (!SIGNS.includes(sign)) problems.push(`${where}: sign is one of ${SIGNS.join(' ')}`);

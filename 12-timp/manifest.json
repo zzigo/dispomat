@@ -1,0 +1,807 @@
+{
+ "version": "dispomat/0",
+ "folders": {
+  "12-timp": {
+   "code": "12",
+   "key": "timp",
+   "instrument": "timpani",
+   "abrev": "timp.",
+   "family": "percussion",
+   "sco": "timp",
+   "path": "perc/timpani",
+   "inherits": "12-perc",
+   "names": {
+    "es": "timbales",
+    "nb": "pauker",
+    "de": "Pauken"
+   }
+  }
+ },
+ "techniques": [
+  {
+   "id": "12-timp/bowl-on",
+   "key": "bowl-on",
+   "name": "singing bowl on the skin",
+   "order": 33,
+   "axis": "on the head",
+   "sign": "word",
+   "print": "tibetan bowl on",
+   "needs": {
+    "en": [
+     "pedal timpano",
+     "singing bowl",
+     "soft mallets",
+     "bow"
+    ],
+    "es": [
+     "timbal de pedal",
+     "cuenco tibetano",
+     "baquetas blandas",
+     "arco"
+    ]
+   },
+   "do": {
+    "en": [
+     "Take off the damper and tune the skin low",
+     "Set the object near the centre so that it does not walk",
+     "Excite the object, never the skin",
+     "Move the pedal slowly enough to hear the bend, fast enough that it does not die",
+     "Keep the rest of the ensemble under mp, the effect is soft"
+    ],
+    "es": [
+     "Quitar la sordina y afinar el parche grave",
+     "Apoyar el objeto cerca del centro para que no se corra",
+     "Excitar el objeto, nunca el parche",
+     "Mover el pedal lento como para oír la curva, rápido como para que no se apague",
+     "Mantener el resto del conjunto por debajo de mp, el efecto es suave"
+    ]
+   },
+   "link": "https://glip.zztt.org/perc/timpani/bowl-on",
+   "source": "Solomon 2002, pp. 18, 68; O entrelaçamento, bars 576 ff.",
+   "text": {
+    "en": "Lay a singing bowl on the skin, roll with soft mallets or bow its edge, and move the pedal.",
+    "es": "Apoyar un cuenco tibetano sobre el parche, redoblar con baquetas blandas o frotar el borde con arco, y mover el pedal.",
+    "nb": "Legg en syngebolle på skinnet, virvle med myke køller eller stryk kanten, og beveg pedalen.",
+    "de": "Eine Klangschale auf das Fell stellen, mit weichen Schlägeln wirbeln oder den Rand streichen, und das Pedal bewegen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-timp/bowl-strike",
+   "key": "bowl-strike",
+   "name": "on the bowl",
+   "order": 36,
+   "axis": "stroke",
+   "sign": "word",
+   "print": "on the bowl",
+   "source": "Solomon 2002, p. 68",
+   "text": {
+    "en": "Strike the copper bowl lightly. Agree on it with the player: the instrument can be damaged.",
+    "es": "Golpear apenas la caldera de cobre. Acordarlo con quien toca: el instrumento puede dañarse.",
+    "nb": "Slå lett på kobberkjelen. Avtal med utøveren: instrumentet kan bli skadet.",
+    "de": "Leicht auf den Kupferkessel schlagen. Mit dem Spieler absprechen: das Instrument kann Schaden nehmen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-timp/crotale-on",
+   "key": "crotale-on",
+   "name": "crotale on the skin",
+   "order": 31,
+   "axis": "on the head",
+   "sign": "word",
+   "print": "crotale on",
+   "media": [
+    "12-timp/crotale-on-bowed.ogg"
+   ],
+   "needs": {
+    "en": [
+     "pedal timpano",
+     "crotale",
+     "bow or hard mallet"
+    ],
+    "es": [
+     "timbal de pedal",
+     "crótalo",
+     "arco o baqueta dura"
+    ]
+   },
+   "do": {
+    "en": [
+     "Take off the damper and tune the skin low",
+     "Set the object near the centre so that it does not walk",
+     "Excite the object, never the skin",
+     "Move the pedal slowly enough to hear the bend, fast enough that it does not die",
+     "Keep the rest of the ensemble under mp, the effect is soft"
+    ],
+    "es": [
+     "Quitar la sordina y afinar el parche grave",
+     "Apoyar el objeto cerca del centro para que no se corra",
+     "Excitar el objeto, nunca el parche",
+     "Mover el pedal lento como para oír la curva, rápido como para que no se apague",
+     "Mantener el resto del conjunto por debajo de mp, el efecto es suave"
+    ]
+   },
+   "link": "https://glip.zztt.org/perc/timpani/crotale-on",
+   "source": "recording by Luciano Azzigotti; Solomon 2002, pp. 18, 68; O entrelaçamento",
+   "text": {
+    "en": "Lay a crotale on the skin, bow it or strike it, and move the pedal: its pitch stays and the resonance bends.",
+    "es": "Apoyar un crótalo en el parche, frotarlo con arco o golpearlo, y mover el pedal: su altura queda fija y la resonancia se curva.",
+    "nb": "Legg en crotale på skinnet, stryk eller slå den, og beveg pedalen: tonehøyden står fast, og resonansen bøyes.",
+    "de": "Eine Crotale auf das Fell legen, streichen oder anschlagen und das Pedal bewegen: ihre Tonhöhe bleibt, die Resonanz biegt sich."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-timp/cymbal-on",
+   "key": "cymbal-on",
+   "name": "upturned cymbal on the skin",
+   "order": 32,
+   "axis": "on the head",
+   "sign": "word",
+   "print": "reversed cymbal on",
+   "needs": {
+    "en": [
+     "pedal timpano",
+     "suspended cymbal",
+     "soft mallets",
+     "bow"
+    ],
+    "es": [
+     "timbal de pedal",
+     "platillo suspendido",
+     "baquetas blandas",
+     "arco"
+    ]
+   },
+   "do": {
+    "en": [
+     "Take off the damper and tune the skin low",
+     "Set the object near the centre so that it does not walk",
+     "Excite the object, never the skin",
+     "Move the pedal slowly enough to hear the bend, fast enough that it does not die",
+     "Keep the rest of the ensemble under mp, the effect is soft"
+    ],
+    "es": [
+     "Quitar la sordina y afinar el parche grave",
+     "Apoyar el objeto cerca del centro para que no se corra",
+     "Excitar el objeto, nunca el parche",
+     "Mover el pedal lento como para oír la curva, rápido como para que no se apague",
+     "Mantener el resto del conjunto por debajo de mp, el efecto es suave"
+    ]
+   },
+   "link": "https://glip.zztt.org/perc/timpani/cymbal-on",
+   "source": "Solomon 2002, pp. 18, 68; O entrelaçamento, bars 553 ff.",
+   "text": {
+    "en": "Lay a cymbal upside down on the skin, roll with soft mallets or bow its edge, and move the pedal.",
+    "es": "Apoyar un platillo dado vuelta sobre el parche, redoblar con baquetas blandas o frotar el borde con arco, y mover el pedal.",
+    "nb": "Legg en cymbal opp ned på skinnet, virvle med myke køller eller stryk kanten, og beveg pedalen.",
+    "de": "Ein Becken umgekehrt auf das Fell legen, mit weichen Schlägeln wirbeln oder den Rand streichen, und das Pedal bewegen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-timp/dead-stroke",
+   "key": "dead-stroke",
+   "of": "12-perc/dead-stroke",
+   "alias": [
+    "dead-stick",
+    "dead-mallet",
+    "DS"
+   ],
+   "name": "dead stroke, dead stick",
+   "order": 40,
+   "axis": "stroke",
+   "sign": "native",
+   "sco": "head.x",
+   "example": "@t timp\n§ 3\nt 2.6 [n2 g2{<x>}]'0.15",
+   "text": {
+    "en": "Strike and keep the same mallet pressed on the skin, so that it damps its own sound: short, dry, without ring.",
+    "es": "Golpear y dejar la misma baqueta apretada contra el parche, para que apague su propio sonido: corto, seco, sin resonancia.",
+    "nb": "Slå og hold den samme køllen presset mot skinnet, så den demper sin egen klang: kort, tørt, uten etterklang.",
+    "de": "Schlagen und denselben Schlägel auf das Fell gedrückt halten, sodass er den eigenen Klang abdämpft: kurz, trocken, ohne Nachklang."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-timp/gliss",
+   "key": "gliss",
+   "name": "pedal glissando",
+   "order": 20,
+   "axis": "pedal",
+   "sign": "native",
+   "example": "@t timp\n§ 3\nt 0.3-2.7 note G2>D3",
+   "source": "Gould 2011, p. 296; Solomon 2002, p. 67",
+   "text": {
+    "en": "Strike once and move the pedal while the skin rings. The small note is not struck.",
+    "es": "Golpear una vez y mover el pedal mientras el parche resuena. La nota chica no se golpea.",
+    "nb": "Slå én gang og beveg pedalen mens skinnet klinger. Den lille noten slås ikke.",
+    "de": "Einmal anschlagen und das Pedal bewegen, solange das Fell klingt. Die kleine Note wird nicht angeschlagen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-timp/hand-damp",
+   "key": "hand-damp",
+   "name": "damp at the rest",
+   "order": 37,
+   "axis": "damping",
+   "sign": "word",
+   "print": "damp",
+   "source": "Carter, Eight Pieces for Four Timpani (AMP, 1968), performance notes",
+   "text": {
+    "en": "Damp the skin with the hand exactly at the rest or at the small sign.",
+    "es": "Apagar el parche con la mano exactamente en el silencio o en el signo pequeño.",
+    "nb": "Demp skinnet med hånden nøyaktig på pausen eller ved det lille tegnet.",
+    "de": "Das Fell genau auf der Pause oder beim kleinen Zeichen mit der Hand abdämpfen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-timp/harmonic",
+   "key": "harmonic",
+   "name": "octave harmonic",
+   "order": 34,
+   "axis": "sound",
+   "sign": "word",
+   "print": "harm.",
+   "needs": {
+    "en": [
+     "well tuned head",
+     "hard or medium stick"
+    ],
+    "es": [
+     "parche bien afinado",
+     "baqueta dura o media"
+    ]
+   },
+   "do": {
+    "en": [
+     "Tune the skin to the octave below the harmonic",
+     "Press lightly with one or two fingers halfway to the centre",
+     "Strike close to the rim, near the fingers",
+     "Lift the fingers after the stroke"
+    ],
+    "es": [
+     "Afinar el parche a la octava inferior del armónico",
+     "Presionar apenas con uno o dos dedos a mitad de camino hacia el centro",
+     "Golpear cerca del borde, junto a los dedos",
+     "Levantar los dedos después del golpe"
+    ]
+   },
+   "link": "https://glip.zztt.org/perc/timpani/harmonic",
+   "source": "Carter, Eight Pieces for Four Timpani (AMP, 1968), performance notes; Solomon 2002, p. 68",
+   "text": {
+    "en": "Touch the skin with one or two fingers halfway between the rim and the centre and strike near the rim: the octave above sounds.",
+    "es": "Tocar el parche con uno o dos dedos a mitad de camino entre el borde y el centro y golpear cerca del borde: suena la octava superior.",
+    "nb": "Berør skinnet med én eller to fingre midt mellom kant og sentrum og slå nær kanten: oktaven over klinger.",
+    "de": "Das Fell mit einem oder zwei Fingern auf halbem Weg zwischen Rand und Mitte berühren und nahe am Rand schlagen: die Oktave darüber erklingt."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-timp/node0",
+   "key": "node0",
+   "alias": [
+    "centre",
+    "C"
+   ],
+   "name": "centre of the skin",
+   "order": 10,
+   "axis": "place",
+   "sign": "glyph",
+   "sco": "node0",
+   "symbols": [
+    {
+     "file": "node0.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><circle cx=\"50\" cy=\"50\" r=\"10\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Carter, Eight Pieces for Four Timpani (AMP, 1968), performance notes; Solomon 2002, p. 62",
+   "text": {
+    "en": "Strike the centre of the skin: dull, almost without pitch.",
+    "es": "Golpear el centro del parche: opaco, casi sin altura.",
+    "nb": "Slå midt på skinnet: dumpt, nesten uten tonehøyde.",
+    "de": "In die Mitte des Fells schlagen: dumpf, fast ohne Tonhöhe."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-timp/node5",
+   "key": "node5",
+   "alias": [
+    "between"
+   ],
+   "name": "between centre and rim",
+   "order": 11,
+   "axis": "place",
+   "sign": "glyph",
+   "sco": "node5",
+   "symbols": [
+    {
+     "file": "node5.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><circle cx=\"71\" cy=\"50\" r=\"10\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "The composer",
+   "text": {
+    "en": "Strike between the centre and the rim.",
+    "es": "Golpear entre el centro y el borde.",
+    "nb": "Slå mellom midten og kanten.",
+    "de": "Zwischen Mitte und Rand schlagen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-timp/node9",
+   "key": "node9",
+   "alias": [
+    "edge",
+    "R"
+   ],
+   "name": "at the rim",
+   "order": 12,
+   "axis": "place",
+   "sign": "glyph",
+   "sco": "node9",
+   "symbols": [
+    {
+     "file": "node9.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><circle cx=\"88\" cy=\"50\" r=\"10\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Carter, Eight Pieces for Four Timpani (AMP, 1968), performance notes; O entrelaçamento (legend)",
+   "text": {
+    "en": "Strike the skin as close to the rim as possible: thin, with high partials.",
+    "es": "Golpear el parche lo más cerca posible del borde: delgado, con parciales agudos.",
+    "nb": "Slå på skinnet så nær kanten som mulig: tynt, med høye deltoner.",
+    "de": "Das Fell so nah am Rand wie möglich anschlagen: dünn, mit hohen Teiltönen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-timp/sneak",
+   "key": "sneak",
+   "name": "sneak entrance",
+   "order": 38,
+   "axis": "stroke",
+   "sign": "word",
+   "print": "sneak in",
+   "source": "Carter, Eight Pieces for Four Timpani (AMP, 1968), performance notes",
+   "text": {
+    "en": "Enter so softly that the ring before covers the first strokes.",
+    "es": "Entrar tan suave que la resonancia anterior tape los primeros golpes.",
+    "nb": "Gå inn så svakt at etterklangen dekker de første slagene.",
+    "de": "So leise einsetzen, dass der Nachklang die ersten Schläge verdeckt."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-timp/superball",
+   "key": "superball",
+   "name": "superball on the skin",
+   "order": 21,
+   "axis": "stroke",
+   "sign": "native",
+   "sco": "head.S",
+   "needs": {
+    "en": [
+     "pedal timpano",
+     "superball on a flexible rod, 2 to 5 cm"
+    ],
+    "es": [
+     "timbal de pedal",
+     "superball sobre una varilla flexible, de 2 a 5 cm"
+    ]
+   },
+   "do": {
+    "en": [
+     "Hold the rod loosely, near its end",
+     "Lay the ball on the skin about a hand from the rim",
+     "Drag it slowly until the skin groans, then keep that speed",
+     "Press less for high partials, more for the groan",
+     "Move the pedal only while the ball is speaking"
+    ],
+    "es": [
+     "Sostener la varilla sin apretar, cerca del extremo",
+     "Apoyar la bola en el parche, a una mano del borde",
+     "Arrastrarla despacio hasta que el parche gima y mantener esa velocidad",
+     "Menos presión para parciales agudos, más para el gemido",
+     "Mover el pedal solo mientras la bola suena"
+    ]
+   },
+   "link": "https://glip.zztt.org/perc/timpani/superball",
+   "example": "@t timp\n§ 3\nt 0.3-2.7 note A2>F2 <S>",
+   "source": "O entrelaçamento (legend); Dierstein, Roth and Ruland 2018, pp. 153-155",
+   "text": {
+    "en": "Drag the superball slowly near the rim and bring out as many harmonics as possible. The line follows the pedal.",
+    "es": "Arrastrar la superball lentamente cerca del borde y sacar la mayor cantidad de armónicos posible. La línea sigue al pedal.",
+    "nb": "Dra superballen langsomt nær kanten og få fram så mange overtoner som mulig. Linjen følger pedalen.",
+    "de": "Den Superball langsam nahe am Rand ziehen und möglichst viele Obertöne hervorbringen. Die Linie folgt dem Pedal."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-timp/sympathetic",
+   "key": "sympathetic",
+   "name": "sympathetic resonance",
+   "order": 35,
+   "axis": "sound",
+   "sign": "word",
+   "print": "res.",
+   "source": "Carter, Eight Pieces for Four Timpani (AMP, 1968), performance notes; Solomon 2002, p. 19",
+   "text": {
+    "en": "Strike one drum loudly and damp it: another one, tuned to the unison, fifth or octave, goes on ringing. A glissando of its pedal makes it audible.",
+    "es": "Golpear fuerte un timbal y apagarlo: otro, afinado al unísono, quinta u octava, sigue resonando. Un glissando de su pedal lo hace audible.",
+    "nb": "Slå én pauke sterkt og demp den: en annen, stemt i unison, kvint eller oktav, klinger videre. En glissando med pedalen gjør den hørbar.",
+    "de": "Eine Pauke laut anschlagen und abdämpfen: eine andere, im Einklang, in der Quinte oder Oktave gestimmt, klingt weiter. Ein Glissando ihres Pedals macht sie hörbar."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-timp/triangle",
+   "key": "triangle",
+   "name": "triangle on the skin",
+   "order": 30,
+   "axis": "on the head",
+   "sign": "native",
+   "sco": "head.tri",
+   "media": [
+    "12-timp/triangle-down.mp4",
+    "12-timp/triangle-down.ogg",
+    "12-timp/triangle-up.mp4",
+    "12-timp/triangle-up.ogg",
+    "12-timp/triangle-updown.mp4",
+    "12-timp/triangle-updown.ogg",
+    "12-timp/triangle.mp4"
+   ],
+   "needs": {
+    "en": [
+     "pedal timpano",
+     "triangle on a short cord",
+     "metal triangle beater"
+    ],
+    "es": [
+     "timbal de pedal",
+     "triángulo con hilo corto",
+     "varilla metálica de triángulo"
+    ]
+   },
+   "do": {
+    "en": [
+     "Hang the triangle from one hand",
+     "Let one corner rest on the skin without pressing",
+     "Strike the triangle, not the skin",
+     "Move the pedal at once, while it rings",
+     "Up, the resonance opens; down, it closes; strike again at the turn if the line asks for it"
+    ],
+    "es": [
+     "Colgar el triángulo de una mano",
+     "Dejar que una punta apoye en el parche, sin presionar",
+     "Golpear el triángulo, no el parche",
+     "Mover el pedal enseguida, mientras suena",
+     "Hacia arriba la resonancia se abre; hacia abajo se cierra; volver a golpear en el giro si la línea lo pide"
+    ]
+   },
+   "link": "https://glip.zztt.org/perc/timpani/triangle",
+   "example": "@t timp\n§ 3\nt 0.3-2.7 note G2>D3 <tri>",
+   "source": "O entrelaçamento; film and recording by Luciano Azzigotti",
+   "text": {
+    "en": "Hold a triangle by its cord with one corner on the skin, strike it and move the pedal: the triangle keeps its pitch and the resonance of the skin glides under it. The line is the pedal.",
+    "es": "Sostener un triángulo por su hilo con una punta apoyada en el parche, golpearlo y mover el pedal: el triángulo conserva su altura y la resonancia del parche se desliza por debajo. La línea es el pedal.",
+    "nb": "Hold en triangel i snoren med ett hjørne mot skinnet, slå på den og beveg pedalen: triangelen beholder tonehøyden, og skinnets resonans glir under den. Linjen er pedalen.",
+    "de": "Ein Triangel an der Schnur mit einer Ecke auf das Fell halten, anschlagen und das Pedal bewegen: der Triangel behält seine Tonhöhe, die Resonanz des Fells gleitet darunter. Die Linie ist das Pedal."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "12-timp/sizes",
+   "key": "sizes",
+   "name": "timpani sizes and ranges by maker",
+   "source": "the makers' own pages and manuals, named in each row; read 2026-12-29",
+   "rows": [
+    {
+     "maker": "Adams",
+     "model": "Professional Gen II",
+     "size": "32",
+     "low": "D2",
+     "high": "B2",
+     "source": "Adams manual 1.1"
+    },
+    {
+     "maker": "Adams",
+     "model": "Professional Gen II",
+     "size": "29",
+     "low": "F2",
+     "high": "D3",
+     "source": "Adams manual 1.1"
+    },
+    {
+     "maker": "Adams",
+     "model": "Professional Gen II",
+     "size": "26",
+     "low": "A2",
+     "high": "F3",
+     "source": "Adams manual 1.1"
+    },
+    {
+     "maker": "Adams",
+     "model": "Professional Gen II",
+     "size": "23",
+     "low": "C3",
+     "high": "A3",
+     "source": "Adams manual 1.1"
+    },
+    {
+     "maker": "Adams",
+     "model": "Professional Gen II",
+     "size": "20",
+     "low": "E3",
+     "high": "C4",
+     "source": "Adams manual 1.1"
+    },
+    {
+     "maker": "Adams",
+     "model": "Philharmonic",
+     "size": "32",
+     "low": "C(2)",
+     "high": "B(2)",
+     "source": "Philharmonic instructions"
+    },
+    {
+     "maker": "Adams",
+     "model": "Philharmonic",
+     "size": "29",
+     "low": "E(2)",
+     "high": "D(3)",
+     "source": "Philharmonic instructions"
+    },
+    {
+     "maker": "Adams",
+     "model": "Philharmonic",
+     "size": "26",
+     "low": "B♭(2)",
+     "high": "F♯(3)",
+     "source": "Philharmonic instructions"
+    },
+    {
+     "maker": "Adams",
+     "model": "Philharmonic",
+     "size": "23",
+     "low": "D(3)",
+     "high": "A(3)",
+     "source": "Philharmonic instructions"
+    },
+    {
+     "maker": "Adams",
+     "model": "Philharmonic",
+     "size": "20",
+     "low": "E(3)",
+     "high": "B(3)",
+     "source": "Philharmonic instructions"
+    },
+    {
+     "maker": "Yamaha",
+     "model": "TP-7300R, 8300R, 6300R",
+     "size": "32",
+     "low": "D2",
+     "high": "B♭2",
+     "source": "yamaha.com"
+    },
+    {
+     "maker": "Yamaha",
+     "model": "TP-7300R, 8300R, 6300R",
+     "size": "29",
+     "low": "F2",
+     "high": "D♭3",
+     "source": "yamaha.com"
+    },
+    {
+     "maker": "Yamaha",
+     "model": "TP-7300R, 8300R, 6300R",
+     "size": "26",
+     "low": "A2",
+     "high": "F3",
+     "source": "yamaha.com"
+    },
+    {
+     "maker": "Yamaha",
+     "model": "TP-7300R, 8300R, 6300R",
+     "size": "23",
+     "low": "C3",
+     "high": "A♭3",
+     "source": "yamaha.com"
+    },
+    {
+     "maker": "Yamaha",
+     "model": "TP-7300R, 8300R, 6300R",
+     "size": "20",
+     "low": "E3",
+     "high": "C4",
+     "source": "yamaha.com"
+    },
+    {
+     "maker": "Ludwig",
+     "model": "owner's manual",
+     "size": "32",
+     "low": "D(2)",
+     "high": "B(2)",
+     "source": "AV3LU700"
+    },
+    {
+     "maker": "Ludwig",
+     "model": "owner's manual",
+     "size": "29",
+     "low": "E(2)",
+     "high": "C(3)",
+     "source": "AV3LU700"
+    },
+    {
+     "maker": "Ludwig",
+     "model": "owner's manual",
+     "size": "26",
+     "low": "A(2)",
+     "high": "F(3)",
+     "source": "AV3LU700"
+    },
+    {
+     "maker": "Ludwig",
+     "model": "owner's manual",
+     "size": "23",
+     "low": "D(3)",
+     "high": "B(3)",
+     "source": "AV3LU700"
+    },
+    {
+     "maker": "Ludwig",
+     "model": "owner's manual",
+     "size": "20",
+     "low": "F(3)",
+     "high": "D(4)",
+     "source": "AV3LU700"
+    },
+    {
+     "maker": "Kolberg",
+     "model": "Professional",
+     "size": "32",
+     "low": "D2",
+     "high": "C3",
+     "source": "kolberg.com"
+    },
+    {
+     "maker": "Kolberg",
+     "model": "Professional",
+     "size": "29",
+     "low": "E2",
+     "high": "D3",
+     "source": "kolberg.com"
+    },
+    {
+     "maker": "Kolberg",
+     "model": "Professional",
+     "size": "26",
+     "low": "A2",
+     "high": "F♯3",
+     "source": "kolberg.com"
+    },
+    {
+     "maker": "Kolberg",
+     "model": "Professional",
+     "size": "23",
+     "low": "C3",
+     "high": "A♯3",
+     "source": "kolberg.com"
+    },
+    {
+     "maker": "Kolberg",
+     "model": "German Classic",
+     "size": "20¾",
+     "low": "E3",
+     "high": "C4",
+     "source": "kolberg.com"
+    },
+    {
+     "maker": "Wiener Pauken",
+     "model": "Mahler, skin 77 cm",
+     "size": "27½",
+     "low": "D(2)",
+     "high": "D(3)",
+     "source": "thomann.de"
+    },
+    {
+     "maker": "Wiener Pauken",
+     "model": "Schnellar, skin 66 cm",
+     "size": "23",
+     "low": "B♭(2)",
+     "high": "F(3)",
+     "source": "thomann.de"
+    },
+    {
+     "maker": "Wiener Pauken",
+     "model": "Schnellar, skin 62 cm",
+     "size": "22",
+     "low": "D(3)",
+     "high": "B(3)",
+     "source": "thomann.de"
+    }
+   ]
+  }
+ ]
+}
