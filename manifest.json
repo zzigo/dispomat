@@ -7305,6 +7305,107 @@
  ],
  "tables": [
   {
+   "id": "00-globals/changeover",
+   "key": "changeover",
+   "name": "changeover times",
+   "source": "named in each row; read 2026-12-29. Rows marked estimate are ours, to be corrected by players",
+   "rows": [
+    {
+     "change": "mute",
+     "who": "tpt",
+     "words": "straight, cup, harmon, wah, bucket, practice, whisper, hat, sord, mute, dämpfer, sordina, sordin",
+     "in": "3.5",
+     "out": "3.5",
+     "swap": "5",
+     "source": "Nathan Plante, The Modern Trumpet: 3 to 4 s, 5 s from mute to mute"
+    },
+    {
+     "change": "mute",
+     "who": "tbn",
+     "words": "straight, cup, harmon, wah, bucket, practice, whisper, hat, sord, mute, dämpfer, sordina, sordin",
+     "in": "4.5",
+     "out": "4.5",
+     "swap": "6",
+     "source": "islandtrombone.com, Muteinfo: 4 to 5 s at least, more from mute to mute"
+    },
+    {
+     "change": "mute",
+     "who": "hn",
+     "words": "straight, stopping, sord, mute, dämpfer, sordina, sordin",
+     "in": "4",
+     "out": "4",
+     "swap": "6",
+     "source": "estimate"
+    },
+    {
+     "change": "mute",
+     "who": "tba",
+     "words": "straight, sord, mute, dämpfer, sordina, sordin",
+     "in": "8",
+     "out": "8",
+     "swap": "12",
+     "source": "estimate; Hugill, The Orchestra: a User's Manual, says only that it takes a long time"
+    },
+    {
+     "change": "mute",
+     "who": "vn va vc cb",
+     "words": "sord, mute, dämpfer, sordina, sordin",
+     "in": "2",
+     "out": "2",
+     "swap": "4",
+     "source": "estimate"
+    },
+    {
+     "change": "beater",
+     "who": "timp perc mar",
+     "held": "6",
+     "in": "1.5",
+     "out": "1.5",
+     "swap": "1.5",
+     "source": "estimate of the seconds; three kinds in each hand: L. Azzigotti"
+    },
+    {
+     "change": "bow",
+     "who": "timp perc mar",
+     "words": "bow",
+     "in": "2",
+     "out": "1",
+     "swap": "2",
+     "source": "estimate"
+    },
+    {
+     "change": "object",
+     "who": "timp perc",
+     "words": "on, sobre, auf, på",
+     "in": "4",
+     "out": "3",
+     "swap": "5",
+     "source": "estimate"
+    },
+    {
+     "change": "instrument",
+     "who": "fl ob cl bn",
+     "words": "piccolo, alto flute, bass flute, english horn, cor anglais, corno inglés, bass clarinet, clarinete bajo, contrabassoon, contrafagot, flute, flauta, oboe, clarinet, clarinete, bassoon, fagot",
+     "in": "5",
+     "out": "5",
+     "swap": "5",
+     "source": "estimate"
+    },
+    {
+     "change": "pedal",
+     "who": "timp",
+     "in": "1",
+     "source": "estimate, up to a tone, and 0.25 s for each semitone more; composers' guides say a second or two"
+    },
+    {
+     "change": "pedal",
+     "who": "hp",
+     "in": "0.5",
+     "source": "about half a second each, one by one with each foot; two at once only with opposite feet (TOR, harp)"
+    }
+   ]
+  },
+  {
    "id": "12-timp/sizes",
    "key": "sizes",
    "name": "timpani sizes and ranges by maker",
