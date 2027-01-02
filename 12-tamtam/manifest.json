@@ -1,0 +1,298 @@
+{
+ "version": "dispomat/0",
+ "folders": {
+  "12-tamtam": {
+   "code": "12",
+   "key": "tamtam",
+   "instrument": "tam-tam",
+   "abrev": "T.-t.",
+   "family": "percussion",
+   "sco": [
+    "tamtam",
+    "tamtamM"
+   ],
+   "path": "perc/tamtam",
+   "inherits": "12-perc",
+   "names": {
+    "es": "tam-tam",
+    "nb": "tamtam",
+    "de": "Tamtam"
+   }
+  }
+ },
+ "techniques": [
+  {
+   "id": "12-tamtam/bow-edge",
+   "key": "bow-edge",
+   "of": "12-perc/bow-edge",
+   "name": "bowed tam-tam edge",
+   "order": 10,
+   "axis": "stroke",
+   "sign": "native",
+   "common": false,
+   "needs": {
+    "en": [
+     "rosined double-bass bow",
+     "suspended tam-tam"
+    ],
+    "es": [
+     "arco de contrabajo con resina",
+     "tam-tam suspendido"
+    ]
+   },
+   "do": {
+    "en": [
+     "Steady the plate lightly with the free hand near the top cord",
+     "Draw the bow perpendicularly across the lower rim with steady weight",
+     "Slow speed and firmer weight bring out lower bronze partials"
+    ],
+    "es": [
+     "Estabilizar suavemente el plato con la mano libre cerca de la cuerda superior",
+     "Pasar el arco perpendicular al borde inferior con peso parejo",
+     "Menor velocidad y más peso destacan parciales más graves"
+    ]
+   },
+   "link": "https://glip.zztt.org/perc/tamtam/bow-edge",
+   "example": "@tt tamtamM\n§ 3\ntt 0.3-2.7 [n4 c4.malletbow.node9.bow.lv]'2.4",
+   "source": "Orchidea CSOL tam-tam (CC BY); Stone 1980, p. 224",
+   "text": {
+    "en": "Draw a rosined double-bass bow across the rim of the tam-tam to sustain rich, eerie bronze partials.",
+    "es": "Frotar el borde del tam-tam con un arco de contrabajo con resina para sostener parciales metálicos profundos.",
+    "nb": "Stryk en harpikset kontrabassbue over kanten av tamtamen for å holde dype metalliske overtoner.",
+    "de": "Einen kolophonierten Kontrabassbogen über den Rand des Tamtams streichen, um tiefe metallische Obertöne auszuhalten."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-tamtam/freeze",
+   "key": "freeze",
+   "of": "12-perc/freeze",
+   "name": "modal freeze on tam-tam",
+   "order": 20,
+   "axis": "sustain",
+   "sign": "native",
+   "common": false,
+   "example": "@tu tuba.slide4\n§ 3\npd 0.5-2.8 key \"F\"",
+   "source": "Skare 2025, Sec. 4.3.3",
+   "text": {
+    "en": "Suspend the tam-tam's bronze spectrum indefinitely (zero modal damping in `tamtamM`).",
+    "es": "Suspender indefinidamente el espectro del tam-tam (amortiguamiento modal en cero en `tamtamM`).",
+    "nb": "Hold tamtamens bronsespekter uendelig (null modal demping i `tamtamM`).",
+    "de": "Das Bronzespektrum des Tamtams unbegrenzt anhalten (modale Dämpfung gleich null in `tamtamM`)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-tamtam/hand-damp",
+   "key": "hand-damp",
+   "of": "12-perc/choke",
+   "name": "hand-skin damping",
+   "order": 18,
+   "axis": "damping",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "choke.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <line x1=\"34\" y1=\"80\" x2=\"66\" y2=\"20\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "syNo bronze physical model (docs/CYMBALS.md)",
+   "text": {
+    "en": "Damp the tam-tam at the end of the written note with palms or fingers, letting the high shimmer vanish before the low body.",
+    "es": "Apagar el tam-tam al final de la figura escrita con palmas o dedos, absorbiendo primero los agudos antes que el cuerpo grave.",
+    "nb": "Demp tamtamen ved slutten av noteverdien med håndflater eller fingre, slik at det lyse skimmeret forsvinner før dypet.",
+    "de": "Das Tamtam am Ende des notierten Wertes mit Handflächen oder Fingern abdämpfen, sodass die Höhen vor dem tiefen Körper verschwinden."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-tamtam/roll-bloom",
+   "key": "roll-bloom",
+   "name": "crescendo roll bloom",
+   "order": 16,
+   "axis": "accumulation",
+   "sign": "native",
+   "common": false,
+   "example": "@tt tamtamM\n§ 3\ntt 0.3-2.7 [n4 c4.malletsoft.node5.trem32.lv]'2.4 pp<ff",
+   "source": "Skare 2025, Sec. 4.2.2; Samejima 2021",
+   "text": {
+    "en": "Roll with soft tam-tam beaters from *pp* to *ff* so the high-frequency shimmer blooms gradually out of the low rumble.",
+    "es": "Redoblar con baquetas blandas de tam-tam de *pp* a *ff* para que el brillo agudo florezca gradualmente desde el grave.",
+    "nb": "Virvle med myke tamtamkøller fra *pp* til *ff* slik at det lyse skimmeret blomstrer gradvis ut fra dypet.",
+    "de": "Mit weichen Tamtamschlägeln von *pp* nach *ff* wirbeln, sodass der helle Glanz allmählich aus der Tiefe aufblüht."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-tamtam/scrape",
+   "key": "scrape",
+   "of": "12-perc/scrape",
+   "name": "scrape on the tam-tam",
+   "order": 14,
+   "axis": "stroke",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "scrape.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <polyline points=\"12,56 26,38 40,62 54,38 68,62 82,44\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <polyline points=\"72,34 86,44 74,56\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "Orchidea CSOL tam-tam (CC BY); Stone 1980, p. 224",
+   "text": {
+    "en": "Scrape a coin, triangle beater or knitting needle across the surface of the tam-tam from centre to rim.",
+    "es": "Raspar una moneda, varilla de triángulo o aguja de tejer sobre la superficie del tam-tam desde el centro hacia el borde.",
+    "nb": "Skrap en mynt, triangelstang eller strikkepinne over tamtamen fra sentrum mot kanten.",
+    "de": "Eine Münze, einen Triangelschlägel oder eine Stricknadel von der Mitte zum Rand über das Tamtam kratzen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-tamtam/superball",
+   "key": "superball",
+   "of": "12-timp/superball",
+   "name": "superball on the tam-tam",
+   "order": 12,
+   "axis": "stroke",
+   "sign": "native",
+   "sco": "head.S",
+   "common": false,
+   "needs": {
+    "en": [
+     "suspended tam-tam",
+     "large or small superball on a flexible rod"
+    ],
+    "es": [
+     "tam-tam suspendido",
+     "superball grande o chica sobre varilla flexible"
+    ]
+   },
+   "do": {
+    "en": [
+     "Hold the rod loosely near its end",
+     "Drag the ball slowly across the middle or toward the rim until the bronze groans",
+     "Lighter pressure favours upper partials; firmer pressure excites low whale-like modes"
+    ],
+    "es": [
+     "Sostener la varilla floja cerca del extremo",
+     "Arrastrar la bola despacio por el centro o hacia el borde hasta que el bronce gima",
+     "Menos presión favorece parciales agudos; más presión excita modos graves profundos"
+    ]
+   },
+   "link": "https://glip.zztt.org/perc/tamtam/superball",
+   "example": "@tt tamtamM\n§ 3\ntt 0.3-2.7 [n4 c4{<S>}.node5.lv]'2.4",
+   "source": "Orchidea CSOL tam-tam (CC BY); Dierstein, Roth and Ruland 2018",
+   "text": {
+    "en": "Drag a superball slowly across the tam-tam face to excite sustained groaning friction partials.",
+    "es": "Arrastrar una superball despacio sobre la superficie del tam-tam para excitar parciales graves por fricción.",
+    "nb": "Dra en superball sakte over tamtamens flate for å fremkalle dype friksjonsovertoner.",
+    "de": "Einen Superball langsam über die Tamtam-Fläche ziehen, um tiefe Reibungsobertöne anzuregen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "12-tamtam/beaters-and-zones",
+   "key": "beaters-and-zones",
+   "name": "tam-tam beaters, zones and dynamics",
+   "source": "Orchidea CSOL tam-tam (CC BY); syNo bronze physical model (docs/CYMBALS.md)",
+   "rows": [
+    {
+     "beater": "Tam-tam beater (soft)",
+     "sco selector": "`.malletsoft`",
+     "zones": "`.node5` `.node9`",
+     "dynamics": "`pp` `mf` `ff`",
+     "playback in `tamtam`": "CSOL recording (model on `.trem32`)"
+    },
+    {
+     "beater": "Timpani stick (medium)",
+     "sco selector": "`.malletmiddle`",
+     "zones": "`.node5` `.node9`",
+     "dynamics": "`pp` `mf` `ff`",
+     "playback in `tamtam`": "CSOL recording"
+    },
+    {
+     "beater": "Vibraphone mallet (med-hard)",
+     "sco selector": "`.mallethard`",
+     "zones": "`.node5` `.node9`",
+     "dynamics": "`pp` `mf` `ff`",
+     "playback in `tamtam`": "CSOL recording"
+    },
+    {
+     "beater": "Hard plastic / wood stick",
+     "sco selector": "`.malletwood`",
+     "zones": "`.node5` `.node9`",
+     "dynamics": "`pp` `mf` `ff`",
+     "playback in `tamtam`": "CSOL recording"
+    },
+    {
+     "beater": "Knitting needle / metal",
+     "sco selector": "`.malletmetal`",
+     "zones": "`.node5` `.node9`",
+     "dynamics": "`p` `f`",
+     "playback in `tamtam`": "CSOL recording (struck or `.scrape`)"
+    },
+    {
+     "beater": "Jazz / soft / stiff brushes",
+     "sco selector": "`.malletbrush`",
+     "zones": "`.node5` `.node9`",
+     "dynamics": "`p` `f`",
+     "playback in `tamtam`": "CSOL recording (struck or `.brush`)"
+    },
+    {
+     "beater": "Double-bass bow",
+     "sco selector": "`.malletbow.bow`",
+     "zones": "`.node9`",
+     "dynamics": "`p` `f`",
+     "playback in `tamtam`": "CSOL recording (model in `tamtamM`)"
+    },
+    {
+     "beater": "Large / small superball",
+     "sco selector": "`<S>` / `.rimRub`",
+     "zones": "`.node5` `.node9`",
+     "dynamics": "`p` `f`",
+     "playback in `tamtam`": "CSOL recording (model in `tamtamM`)"
+    },
+    {
+     "beater": "Coin / metal scraper",
+     "sco selector": "`.scrape`",
+     "zones": "`.node5` `.node9`",
+     "dynamics": "`p` `f`",
+     "playback in `tamtam`": "CSOL recording (model in `tamtamM`)"
+    }
+   ]
+  }
+ ]
+}

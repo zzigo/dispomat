@@ -312,13 +312,45 @@
    "instrument": "percussion",
    "abrev": "perc",
    "family": "percussion",
-   "sco": "perc",
+   "sco": [
+    "perc",
+    "cym",
+    "cymM",
+    "cym2",
+    "cym2M",
+    "hihat",
+    "hihatM",
+    "gong",
+    "gongM",
+    "tigergong",
+    "tigergongM",
+    "bowl",
+    "bowlM"
+   ],
    "path": "perc",
    "inherits": "12-mallets",
    "names": {
     "es": "percusión",
     "nb": "slagverk",
     "de": "Schlagzeug"
+   }
+  },
+  "12-tamtam": {
+   "code": "12",
+   "key": "tamtam",
+   "instrument": "tam-tam",
+   "abrev": "T.-t.",
+   "family": "percussion",
+   "sco": [
+    "tamtam",
+    "tamtamM"
+   ],
+   "path": "perc/tamtam",
+   "inherits": "12-perc",
+   "names": {
+    "es": "tam-tam",
+    "nb": "tamtam",
+    "de": "Tamtam"
    }
   },
   "12-timp": {
@@ -5452,6 +5484,61 @@
    ]
   },
   {
+   "id": "12-perc/bell",
+   "key": "bell",
+   "alias": [
+    "cup",
+    "dome"
+   ],
+   "name": "on the bell",
+   "order": 45,
+   "axis": "place",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "bell.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <path d=\"M12 68 H30 C34 40 66 40 70 68 H88\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"36\" r=\"6\" fill=\"#000\"/>\n</svg>"
+    }
+   ],
+   "source": "Epstein 2007; Stone 1980, p. 224",
+   "text": {
+    "en": "Strike the raised bell (cup) at the centre of the cymbal or gong for a focused, pitched ring.",
+    "es": "Golpear la campana (cúpula) en el centro del platillo o gong para obtener un sonido enfocado y definido.",
+    "nb": "Slå på kuppelen i midten av cymbalen eller gongen for en fokusert, tydelig klang.",
+    "de": "Auf die Kuppe in der Mitte des Beckens oder Gongs schlagen für einen fokussierten Klang."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/bow-edge",
+   "key": "bow-edge",
+   "name": "bowed edge",
+   "order": 47,
+   "axis": "stroke",
+   "sign": "native",
+   "common": false,
+   "example": "@cy cymM\n§ 3\ncy 0.3-2.7 [n4 c4.malletbow.node9]'2.4",
+   "source": "Stone 1980, p. 224; Epstein 2007",
+   "text": {
+    "en": "Draw a rosined bow across the edge of the plate to sustain pure metallic overtones.",
+    "es": "Frotar el borde del platillo, tam-tam o gong con un arco con resina para sostener parciales metálicos puros.",
+    "nb": "Stryk en harpikset bue over kanten av platen for å holde rene metalliske overtoner.",
+    "de": "Einen kolophonierten Bogen über den Rand des Beckens, Tamtams oder Gongs streichen, um reine metallische Obertöne auszuhalten."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
    "id": "12-perc/butt",
    "key": "butt",
    "name": "with the butt of the stick",
@@ -5495,6 +5582,94 @@
     "es": "Presionar las baquetas para que reboten: un redoble denso, casi un ruido.",
     "nb": "Press stikkene så de spretter: en tett virvel, nesten støy.",
     "de": "Die Stöcke andrücken, sodass sie abprallen: ein dichter Wirbel, fast ein Geräusch."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/choke-hard",
+   "key": "choke-hard",
+   "name": "hard chest cutoff",
+   "order": 42.4,
+   "axis": "damping",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "choke-hard.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <line x1=\"24\" y1=\"80\" x2=\"54\" y2=\"20\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <line x1=\"46\" y1=\"80\" x2=\"76\" y2=\"20\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "Epstein 2007, Cymbalisms",
+   "text": {
+    "en": "Cut the ringing cymbal off abruptly against the chest or with a firm grip.",
+    "es": "Cortar abruptamente la resonancia del platillo contra el pecho o agarrándolo con firmeza.",
+    "nb": "Kutt klangen brått mot brystet eller med et fast grep.",
+    "de": "Den Klang abrupt an der Brust oder mit festem Griff abschneiden."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/choke",
+   "key": "choke",
+   "name": "gentle cutoff",
+   "order": 42.2,
+   "axis": "damping",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "choke.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <line x1=\"34\" y1=\"80\" x2=\"66\" y2=\"20\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "Epstein 2007, Cymbalisms",
+   "text": {
+    "en": "Damp the ringing plate smoothly at the end of the note with the hand or body.",
+    "es": "Apagar suavemente el platillo o tam-tam al final de la nota con la mano o el cuerpo.",
+    "nb": "Demp den klingende platen mykt ved slutten av tonen med hånden eller kroppen.",
+    "de": "Das klingende Becken oder Tamtam am Ende der Note weich mit der Hand oder am Körper abdämpfen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/cymbal-a2",
+   "key": "cymbal-a2",
+   "alias": [
+    "a2",
+    "cymbalisms"
+   ],
+   "name": "crash cymbals a2",
+   "order": 50,
+   "axis": "stroke",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "cymbal-a2.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <path d=\"M16 42 Q50 26 84 42\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <path d=\"M16 62 Q50 78 84 62\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <line x1=\"42\" y1=\"22\" x2=\"58\" y2=\"22\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <line x1=\"42\" y1=\"82\" x2=\"58\" y2=\"82\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "Epstein 2007, Cymbalisms",
+   "text": {
+    "en": "Clash or rub a matched pair of cymbals together; specify the gesture (*a2*, *kiss*, *crusher*, *zischend*, *swirl*, *slice*, *flap*, *spin*) as text.",
+    "es": "Entrechocar o frotar un par de platillos emparejados; indicar el gesto (*a2*, *kiss*, *crusher*, *zischend*, *swirl*, *slice*, *flap*, *spin*) como texto.",
+    "nb": "Slå eller gni et par sammenhørende cymbaler mot hverandre; angi gesten (*a2*, *kiss*, *crusher*, *zischend*, *swirl*, *slice*, *flap*, *spin*) som tekst.",
+    "de": "Ein Beckenpaar zusammenschlagen oder aneinanderreiben; die Spielweise (*a2*, *kiss*, *crusher*, *zischend*, *swirl*, *slice*, *flap*, *spin*) als Text angeben."
    },
    "draft": [
     "en",
@@ -5562,6 +5737,132 @@
    ]
   },
   {
+   "id": "12-perc/freeze",
+   "key": "freeze",
+   "of": "30-el/freeze",
+   "name": "modal freeze",
+   "order": 53,
+   "axis": "sustain",
+   "sign": "native",
+   "common": false,
+   "example": "@tu tuba.slide4\n§ 3\npd 0.5-2.8 key \"F\"",
+   "source": "Skare 2025, Sec. 4.3.3",
+   "text": {
+    "en": "Hold the bronze plate's ringing spectrum indefinitely (modal damping set to zero in the physical model).",
+    "es": "Congelar indefinidamente el espectro resonante del platillo o gong (amortiguamiento modal en cero en el modelo físico).",
+    "nb": "Hold metallplatens klingende spekter uendelig (modal demping satt til null i den fysiske modellen).",
+    "de": "Das klingende Spektrum der Bronzeplatte unbegrenzt einfrieren (modale Dämpfung im physikalischen Modell auf null)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/hihat-chick",
+   "key": "hihat-chick",
+   "alias": [
+    "foot-chick",
+    "foot-splash"
+   ],
+   "name": "hi-hat foot chick",
+   "order": 46.5,
+   "axis": "pedal",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "hihat-chick.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <line x1=\"50\" y1=\"22\" x2=\"50\" y2=\"78\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <line x1=\"22\" y1=\"50\" x2=\"78\" y2=\"50\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "Gould 2011, p. 308; Skare 2025, Sec. 4.4.3",
+   "text": {
+    "en": "Close the hi-hat sharply with the foot alone (`chick`); release immediately after contact for a `footSplash`.",
+    "es": "Cerrar el hi-hat con el pie solo (`chick`); soltar de inmediato tras el choque para un `footSplash`.",
+    "nb": "Lukk hi-haten skarpt med foten alene (`chick`); slipp straks etter anslag for en `footSplash`.",
+    "de": "Die Hi-Hat nur mit dem Fuß scharf schließen (`chick`); sofort nach dem Anschlag öffnen für einen `footSplash`."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/hihat-pedal",
+   "key": "hihat-pedal",
+   "of": "00-orq/closure",
+   "name": "hi-hat openness",
+   "order": 46,
+   "axis": "pedal",
+   "sign": "glyph",
+   "states": [
+    "open",
+    "half",
+    "closed"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "closure-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/></svg>"
+    },
+    {
+     "file": "closure-half.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 18A32 32 0 0 1 50 82Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "closure-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"35\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Gould 2011, p. 308; Skare 2025, Sec. 4.4",
+   "text": {
+    "en": "Hi-hat pedal opening: ○ open (free ring), ◑ half-open (sizzling wash), ● closed (dry, tight).",
+    "es": "Apertura del pedal de hi-hat: ○ abierto (resonancia libre), ◑ semiabierto (siseo metálico), ● cerrado (seco y apretado).",
+    "nb": "Hi-hat-pedalens åpning: ○ åpen (fri klang), ◑ halvåpen (fresende klang), ● lukket (tørr og stram).",
+    "de": "Hi-Hat-Pedalöffnung: ○ offen (freies Nachklingen), ◑ halboffen (zischend), ● geschlossen (trocken, straff)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/rim-rub",
+   "key": "rim-rub",
+   "name": "singing bowl rim rub",
+   "order": 52,
+   "axis": "sustain",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "rim-rub.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <path d=\"M78 50 A28 28 0 1 1 64 26\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <polyline points=\"56,16 66,26 52,32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "Stone 1980, p. 224",
+   "text": {
+    "en": "Rub a wooden or suede-wrapped striker continuously around the outer rim of the singing bowl to excite a sustained, beating tone.",
+    "es": "Frotar de forma continua una baqueta de madera o gamuza alrededor del borde externo del cuenco tibetano para excitar un sonido sostenido con batimentos.",
+    "nb": "Gni en tre- eller semsket stikke jevnt rundt ytterkanten av syngebollen for en vedvarende, svevende tone.",
+    "de": "Einen Holz- oder Wildlederschlägel gleichmäßig um den äußeren Rand der Klangschale reiben für einen anhaltenden, schwebenden Ton."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
    "id": "12-perc/rim-shot",
    "key": "rim-shot",
    "name": "rim shot",
@@ -5609,6 +5910,94 @@
    ]
   },
   {
+   "id": "12-perc/scrape",
+   "key": "scrape",
+   "name": "scrape across grooves",
+   "order": 48,
+   "axis": "stroke",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "scrape.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <polyline points=\"12,56 26,38 40,62 54,38 68,62 82,44\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <polyline points=\"72,34 86,44 74,56\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "Epstein 2007; Stone 1980, p. 224",
+   "text": {
+    "en": "Scrape a coin, triangle beater or stick edge across the lathed grooves from bell to edge (or back).",
+    "es": "Raspar una moneda, varilla de triángulo o el filo de la baqueta sobre los surcos torneados, de la campana al borde o viceversa.",
+    "nb": "Skrap en mynt, triangelstang eller stikkekant over rillene fra kuppel til kant eller tilbake.",
+    "de": "Eine Münze, einen Triangelschlägel oder die Stockkante quer über die abgedrehten Rillen von der Kuppe zum Rand (oder zurück) kratzen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/sizzle",
+   "key": "sizzle",
+   "name": "sizzle (rivets or chain)",
+   "order": 49,
+   "axis": "sound",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "sizzle.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <path d=\"M14 66 Q50 52 86 66\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <circle cx=\"30\" cy=\"40\" r=\"5\" fill=\"#000\"/>\n  <circle cx=\"50\" cy=\"32\" r=\"5\" fill=\"#000\"/>\n  <circle cx=\"70\" cy=\"40\" r=\"5\" fill=\"#000\"/>\n</svg>"
+    }
+   ],
+   "source": "Epstein 2007; Gould 2011, p. 308",
+   "text": {
+    "en": "Play with rivets or a light metal chain resting on the cymbal so the vibration sustains a bright, rattling shimmer.",
+    "es": "Tocar con remaches o una cadena metálica liviana apoyada sobre el platillo para prolongar un chisporroteo brillante.",
+    "nb": "Spill med nagler eller en lett metallkjede på cymbalen så vibrasjonen gir et lyst, raslende skimmer.",
+    "de": "Mit Nieten oder einer leichten Metallkette auf dem Becken spielen, sodass die Schwingung ein helles Zischen trägt."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/tiger-gong-glide",
+   "key": "tiger-gong-glide",
+   "alias": [
+    "xiaoluo",
+    "daluo"
+   ],
+   "name": "tiger gong pitch glide",
+   "order": 51,
+   "axis": "sound",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "tiger-gong-glide.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <circle cx=\"30\" cy=\"46\" r=\"14\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/>\n  <path d=\"M44 46 C58 46 66 56 84 74\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <polyline points=\"72,74 84,74 84,62\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "Jossic et al.; Skare 2025, Sec. 4.2.3",
+   "text": {
+    "en": "Strike the central boss firmly so the nonlinear bronze shell glides downward (`dive`) or upward (`rise`) as the stroke decays.",
+    "es": "Golpear con firmeza el centro del gong tigre para que la placa no lineal deslice su altura hacia abajo (`dive`) o hacia arriba (`rise`) al decaer.",
+    "nb": "Slå fast på midten av tigergongen så den ikke-lineære platen glir nedover (`dive`) eller oppover (`rise`) mens klangen avtar.",
+    "de": "Fest auf die Mitte des Tigergongs schlagen, sodass die nichtlineare Bronzeplatte beim Ausklingen abwärts (`dive`) oder aufwärts (`rise`) gleitet."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
    "id": "12-perc/tip",
    "key": "tip",
    "name": "tip of the stick",
@@ -5623,6 +6012,206 @@
     "es": "Golpear con la punta de la baqueta forrada. [Hd]: con la cabeza.",
     "nb": "Slå med spissen av den stoffkledde stokken. [Hd]: med hodet.",
     "de": "Mit der Spitze des stoffbezogenen Stocks schlagen. [Hd]: mit dem Kopf."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-tamtam/bow-edge",
+   "key": "bow-edge",
+   "of": "12-perc/bow-edge",
+   "name": "bowed tam-tam edge",
+   "order": 10,
+   "axis": "stroke",
+   "sign": "native",
+   "common": false,
+   "needs": {
+    "en": [
+     "rosined double-bass bow",
+     "suspended tam-tam"
+    ],
+    "es": [
+     "arco de contrabajo con resina",
+     "tam-tam suspendido"
+    ]
+   },
+   "do": {
+    "en": [
+     "Steady the plate lightly with the free hand near the top cord",
+     "Draw the bow perpendicularly across the lower rim with steady weight",
+     "Slow speed and firmer weight bring out lower bronze partials"
+    ],
+    "es": [
+     "Estabilizar suavemente el plato con la mano libre cerca de la cuerda superior",
+     "Pasar el arco perpendicular al borde inferior con peso parejo",
+     "Menor velocidad y más peso destacan parciales más graves"
+    ]
+   },
+   "link": "https://glip.zztt.org/perc/tamtam/bow-edge",
+   "example": "@tt tamtamM\n§ 3\ntt 0.3-2.7 [n4 c4.malletbow.node9.bow.lv]'2.4",
+   "source": "Orchidea CSOL tam-tam (CC BY); Stone 1980, p. 224",
+   "text": {
+    "en": "Draw a rosined double-bass bow across the rim of the tam-tam to sustain rich, eerie bronze partials.",
+    "es": "Frotar el borde del tam-tam con un arco de contrabajo con resina para sostener parciales metálicos profundos.",
+    "nb": "Stryk en harpikset kontrabassbue over kanten av tamtamen for å holde dype metalliske overtoner.",
+    "de": "Einen kolophonierten Kontrabassbogen über den Rand des Tamtams streichen, um tiefe metallische Obertöne auszuhalten."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-tamtam/freeze",
+   "key": "freeze",
+   "of": "12-perc/freeze",
+   "name": "modal freeze on tam-tam",
+   "order": 20,
+   "axis": "sustain",
+   "sign": "native",
+   "common": false,
+   "example": "@tu tuba.slide4\n§ 3\npd 0.5-2.8 key \"F\"",
+   "source": "Skare 2025, Sec. 4.3.3",
+   "text": {
+    "en": "Suspend the tam-tam's bronze spectrum indefinitely (zero modal damping in `tamtamM`).",
+    "es": "Suspender indefinidamente el espectro del tam-tam (amortiguamiento modal en cero en `tamtamM`).",
+    "nb": "Hold tamtamens bronsespekter uendelig (null modal demping i `tamtamM`).",
+    "de": "Das Bronzespektrum des Tamtams unbegrenzt anhalten (modale Dämpfung gleich null in `tamtamM`)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-tamtam/hand-damp",
+   "key": "hand-damp",
+   "of": "12-perc/choke",
+   "name": "hand-skin damping",
+   "order": 18,
+   "axis": "damping",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "choke.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <line x1=\"34\" y1=\"80\" x2=\"66\" y2=\"20\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "syNo bronze physical model (docs/CYMBALS.md)",
+   "text": {
+    "en": "Damp the tam-tam at the end of the written note with palms or fingers, letting the high shimmer vanish before the low body.",
+    "es": "Apagar el tam-tam al final de la figura escrita con palmas o dedos, absorbiendo primero los agudos antes que el cuerpo grave.",
+    "nb": "Demp tamtamen ved slutten av noteverdien med håndflater eller fingre, slik at det lyse skimmeret forsvinner før dypet.",
+    "de": "Das Tamtam am Ende des notierten Wertes mit Handflächen oder Fingern abdämpfen, sodass die Höhen vor dem tiefen Körper verschwinden."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-tamtam/roll-bloom",
+   "key": "roll-bloom",
+   "name": "crescendo roll bloom",
+   "order": 16,
+   "axis": "accumulation",
+   "sign": "native",
+   "common": false,
+   "example": "@tt tamtamM\n§ 3\ntt 0.3-2.7 [n4 c4.malletsoft.node5.trem32.lv]'2.4 pp<ff",
+   "source": "Skare 2025, Sec. 4.2.2; Samejima 2021",
+   "text": {
+    "en": "Roll with soft tam-tam beaters from *pp* to *ff* so the high-frequency shimmer blooms gradually out of the low rumble.",
+    "es": "Redoblar con baquetas blandas de tam-tam de *pp* a *ff* para que el brillo agudo florezca gradualmente desde el grave.",
+    "nb": "Virvle med myke tamtamkøller fra *pp* til *ff* slik at det lyse skimmeret blomstrer gradvis ut fra dypet.",
+    "de": "Mit weichen Tamtamschlägeln von *pp* nach *ff* wirbeln, sodass der helle Glanz allmählich aus der Tiefe aufblüht."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-tamtam/scrape",
+   "key": "scrape",
+   "of": "12-perc/scrape",
+   "name": "scrape on the tam-tam",
+   "order": 14,
+   "axis": "stroke",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "scrape.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <polyline points=\"12,56 26,38 40,62 54,38 68,62 82,44\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <polyline points=\"72,34 86,44 74,56\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "Orchidea CSOL tam-tam (CC BY); Stone 1980, p. 224",
+   "text": {
+    "en": "Scrape a coin, triangle beater or knitting needle across the surface of the tam-tam from centre to rim.",
+    "es": "Raspar una moneda, varilla de triángulo o aguja de tejer sobre la superficie del tam-tam desde el centro hacia el borde.",
+    "nb": "Skrap en mynt, triangelstang eller strikkepinne over tamtamen fra sentrum mot kanten.",
+    "de": "Eine Münze, einen Triangelschlägel oder eine Stricknadel von der Mitte zum Rand über das Tamtam kratzen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-tamtam/superball",
+   "key": "superball",
+   "of": "12-timp/superball",
+   "name": "superball on the tam-tam",
+   "order": 12,
+   "axis": "stroke",
+   "sign": "native",
+   "sco": "head.S",
+   "common": false,
+   "needs": {
+    "en": [
+     "suspended tam-tam",
+     "large or small superball on a flexible rod"
+    ],
+    "es": [
+     "tam-tam suspendido",
+     "superball grande o chica sobre varilla flexible"
+    ]
+   },
+   "do": {
+    "en": [
+     "Hold the rod loosely near its end",
+     "Drag the ball slowly across the middle or toward the rim until the bronze groans",
+     "Lighter pressure favours upper partials; firmer pressure excites low whale-like modes"
+    ],
+    "es": [
+     "Sostener la varilla floja cerca del extremo",
+     "Arrastrar la bola despacio por el centro o hacia el borde hasta que el bronce gima",
+     "Menos presión favorece parciales agudos; más presión excita modos graves profundos"
+    ]
+   },
+   "link": "https://glip.zztt.org/perc/tamtam/superball",
+   "example": "@tt tamtamM\n§ 3\ntt 0.3-2.7 [n4 c4{<S>}.node5.lv]'2.4",
+   "source": "Orchidea CSOL tam-tam (CC BY); Dierstein, Roth and Ruland 2018",
+   "text": {
+    "en": "Drag a superball slowly across the tam-tam face to excite sustained groaning friction partials.",
+    "es": "Arrastrar una superball despacio sobre la superficie del tam-tam para excitar parciales graves por fricción.",
+    "nb": "Dra en superball sakte over tamtamens flate for å fremkalle dype friksjonsovertoner.",
+    "de": "Einen Superball langsam über die Tamtam-Fläche ziehen, um tiefe Reibungsobertöne anzuregen."
    },
    "draft": [
     "en",
@@ -7624,6 +8213,77 @@
      "who": "hp",
      "in": "0.5",
      "source": "about half a second each, one by one with each foot; two at once only with opposite feet (TOR, harp)"
+    }
+   ]
+  },
+  {
+   "id": "12-tamtam/beaters-and-zones",
+   "key": "beaters-and-zones",
+   "name": "tam-tam beaters, zones and dynamics",
+   "source": "Orchidea CSOL tam-tam (CC BY); syNo bronze physical model (docs/CYMBALS.md)",
+   "rows": [
+    {
+     "beater": "Tam-tam beater (soft)",
+     "sco selector": "`.malletsoft`",
+     "zones": "`.node5` `.node9`",
+     "dynamics": "`pp` `mf` `ff`",
+     "playback in `tamtam`": "CSOL recording (model on `.trem32`)"
+    },
+    {
+     "beater": "Timpani stick (medium)",
+     "sco selector": "`.malletmiddle`",
+     "zones": "`.node5` `.node9`",
+     "dynamics": "`pp` `mf` `ff`",
+     "playback in `tamtam`": "CSOL recording"
+    },
+    {
+     "beater": "Vibraphone mallet (med-hard)",
+     "sco selector": "`.mallethard`",
+     "zones": "`.node5` `.node9`",
+     "dynamics": "`pp` `mf` `ff`",
+     "playback in `tamtam`": "CSOL recording"
+    },
+    {
+     "beater": "Hard plastic / wood stick",
+     "sco selector": "`.malletwood`",
+     "zones": "`.node5` `.node9`",
+     "dynamics": "`pp` `mf` `ff`",
+     "playback in `tamtam`": "CSOL recording"
+    },
+    {
+     "beater": "Knitting needle / metal",
+     "sco selector": "`.malletmetal`",
+     "zones": "`.node5` `.node9`",
+     "dynamics": "`p` `f`",
+     "playback in `tamtam`": "CSOL recording (struck or `.scrape`)"
+    },
+    {
+     "beater": "Jazz / soft / stiff brushes",
+     "sco selector": "`.malletbrush`",
+     "zones": "`.node5` `.node9`",
+     "dynamics": "`p` `f`",
+     "playback in `tamtam`": "CSOL recording (struck or `.brush`)"
+    },
+    {
+     "beater": "Double-bass bow",
+     "sco selector": "`.malletbow.bow`",
+     "zones": "`.node9`",
+     "dynamics": "`p` `f`",
+     "playback in `tamtam`": "CSOL recording (model in `tamtamM`)"
+    },
+    {
+     "beater": "Large / small superball",
+     "sco selector": "`<S>` / `.rimRub`",
+     "zones": "`.node5` `.node9`",
+     "dynamics": "`p` `f`",
+     "playback in `tamtam`": "CSOL recording (model in `tamtamM`)"
+    },
+    {
+     "beater": "Coin / metal scraper",
+     "sco selector": "`.scrape`",
+     "zones": "`.node5` `.node9`",
+     "dynamics": "`p` `f`",
+     "playback in `tamtam`": "CSOL recording (model in `tamtamM`)"
     }
    ]
   },

@@ -7,7 +7,21 @@
    "instrument": "percussion",
    "abrev": "perc",
    "family": "percussion",
-   "sco": "perc",
+   "sco": [
+    "perc",
+    "cym",
+    "cymM",
+    "cym2",
+    "cym2M",
+    "hihat",
+    "hihatM",
+    "gong",
+    "gongM",
+    "tigergong",
+    "tigergongM",
+    "bowl",
+    "bowlM"
+   ],
    "path": "perc",
    "inherits": "12-mallets",
    "names": {
@@ -18,6 +32,61 @@
   }
  },
  "techniques": [
+  {
+   "id": "12-perc/bell",
+   "key": "bell",
+   "alias": [
+    "cup",
+    "dome"
+   ],
+   "name": "on the bell",
+   "order": 45,
+   "axis": "place",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "bell.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <path d=\"M12 68 H30 C34 40 66 40 70 68 H88\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <circle cx=\"50\" cy=\"36\" r=\"6\" fill=\"#000\"/>\n</svg>"
+    }
+   ],
+   "source": "Epstein 2007; Stone 1980, p. 224",
+   "text": {
+    "en": "Strike the raised bell (cup) at the centre of the cymbal or gong for a focused, pitched ring.",
+    "es": "Golpear la campana (cúpula) en el centro del platillo o gong para obtener un sonido enfocado y definido.",
+    "nb": "Slå på kuppelen i midten av cymbalen eller gongen for en fokusert, tydelig klang.",
+    "de": "Auf die Kuppe in der Mitte des Beckens oder Gongs schlagen für einen fokussierten Klang."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/bow-edge",
+   "key": "bow-edge",
+   "name": "bowed edge",
+   "order": 47,
+   "axis": "stroke",
+   "sign": "native",
+   "common": false,
+   "example": "@cy cymM\n§ 3\ncy 0.3-2.7 [n4 c4.malletbow.node9]'2.4",
+   "source": "Stone 1980, p. 224; Epstein 2007",
+   "text": {
+    "en": "Draw a rosined bow across the edge of the plate to sustain pure metallic overtones.",
+    "es": "Frotar el borde del platillo, tam-tam o gong con un arco con resina para sostener parciales metálicos puros.",
+    "nb": "Stryk en harpikset bue over kanten av platen for å holde rene metalliske overtoner.",
+    "de": "Einen kolophonierten Bogen über den Rand des Beckens, Tamtams oder Gongs streichen, um reine metallische Obertöne auszuhalten."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
   {
    "id": "12-perc/butt",
    "key": "butt",
@@ -62,6 +131,94 @@
     "es": "Presionar las baquetas para que reboten: un redoble denso, casi un ruido.",
     "nb": "Press stikkene så de spretter: en tett virvel, nesten støy.",
     "de": "Die Stöcke andrücken, sodass sie abprallen: ein dichter Wirbel, fast ein Geräusch."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/choke-hard",
+   "key": "choke-hard",
+   "name": "hard chest cutoff",
+   "order": 42.4,
+   "axis": "damping",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "choke-hard.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <line x1=\"24\" y1=\"80\" x2=\"54\" y2=\"20\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <line x1=\"46\" y1=\"80\" x2=\"76\" y2=\"20\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "Epstein 2007, Cymbalisms",
+   "text": {
+    "en": "Cut the ringing cymbal off abruptly against the chest or with a firm grip.",
+    "es": "Cortar abruptamente la resonancia del platillo contra el pecho o agarrándolo con firmeza.",
+    "nb": "Kutt klangen brått mot brystet eller med et fast grep.",
+    "de": "Den Klang abrupt an der Brust oder mit festem Griff abschneiden."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/choke",
+   "key": "choke",
+   "name": "gentle cutoff",
+   "order": 42.2,
+   "axis": "damping",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "choke.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <line x1=\"34\" y1=\"80\" x2=\"66\" y2=\"20\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "Epstein 2007, Cymbalisms",
+   "text": {
+    "en": "Damp the ringing plate smoothly at the end of the note with the hand or body.",
+    "es": "Apagar suavemente el platillo o tam-tam al final de la nota con la mano o el cuerpo.",
+    "nb": "Demp den klingende platen mykt ved slutten av tonen med hånden eller kroppen.",
+    "de": "Das klingende Becken oder Tamtam am Ende der Note weich mit der Hand oder am Körper abdämpfen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/cymbal-a2",
+   "key": "cymbal-a2",
+   "alias": [
+    "a2",
+    "cymbalisms"
+   ],
+   "name": "crash cymbals a2",
+   "order": 50,
+   "axis": "stroke",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "cymbal-a2.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <path d=\"M16 42 Q50 26 84 42\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <path d=\"M16 62 Q50 78 84 62\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <line x1=\"42\" y1=\"22\" x2=\"58\" y2=\"22\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <line x1=\"42\" y1=\"82\" x2=\"58\" y2=\"82\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "Epstein 2007, Cymbalisms",
+   "text": {
+    "en": "Clash or rub a matched pair of cymbals together; specify the gesture (*a2*, *kiss*, *crusher*, *zischend*, *swirl*, *slice*, *flap*, *spin*) as text.",
+    "es": "Entrechocar o frotar un par de platillos emparejados; indicar el gesto (*a2*, *kiss*, *crusher*, *zischend*, *swirl*, *slice*, *flap*, *spin*) como texto.",
+    "nb": "Slå eller gni et par sammenhørende cymbaler mot hverandre; angi gesten (*a2*, *kiss*, *crusher*, *zischend*, *swirl*, *slice*, *flap*, *spin*) som tekst.",
+    "de": "Ein Beckenpaar zusammenschlagen oder aneinanderreiben; die Spielweise (*a2*, *kiss*, *crusher*, *zischend*, *swirl*, *slice*, *flap*, *spin*) als Text angeben."
    },
    "draft": [
     "en",
@@ -129,6 +286,132 @@
    ]
   },
   {
+   "id": "12-perc/freeze",
+   "key": "freeze",
+   "of": "30-el/freeze",
+   "name": "modal freeze",
+   "order": 53,
+   "axis": "sustain",
+   "sign": "native",
+   "common": false,
+   "example": "@tu tuba.slide4\n§ 3\npd 0.5-2.8 key \"F\"",
+   "source": "Skare 2025, Sec. 4.3.3",
+   "text": {
+    "en": "Hold the bronze plate's ringing spectrum indefinitely (modal damping set to zero in the physical model).",
+    "es": "Congelar indefinidamente el espectro resonante del platillo o gong (amortiguamiento modal en cero en el modelo físico).",
+    "nb": "Hold metallplatens klingende spekter uendelig (modal demping satt til null i den fysiske modellen).",
+    "de": "Das klingende Spektrum der Bronzeplatte unbegrenzt einfrieren (modale Dämpfung im physikalischen Modell auf null)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/hihat-chick",
+   "key": "hihat-chick",
+   "alias": [
+    "foot-chick",
+    "foot-splash"
+   ],
+   "name": "hi-hat foot chick",
+   "order": 46.5,
+   "axis": "pedal",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "hihat-chick.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <line x1=\"50\" y1=\"22\" x2=\"50\" y2=\"78\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <line x1=\"22\" y1=\"50\" x2=\"78\" y2=\"50\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "Gould 2011, p. 308; Skare 2025, Sec. 4.4.3",
+   "text": {
+    "en": "Close the hi-hat sharply with the foot alone (`chick`); release immediately after contact for a `footSplash`.",
+    "es": "Cerrar el hi-hat con el pie solo (`chick`); soltar de inmediato tras el choque para un `footSplash`.",
+    "nb": "Lukk hi-haten skarpt med foten alene (`chick`); slipp straks etter anslag for en `footSplash`.",
+    "de": "Die Hi-Hat nur mit dem Fuß scharf schließen (`chick`); sofort nach dem Anschlag öffnen für einen `footSplash`."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/hihat-pedal",
+   "key": "hihat-pedal",
+   "of": "00-orq/closure",
+   "name": "hi-hat openness",
+   "order": 46,
+   "axis": "pedal",
+   "sign": "glyph",
+   "states": [
+    "open",
+    "half",
+    "closed"
+   ],
+   "common": false,
+   "symbols": [
+    {
+     "file": "closure-open.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/></svg>"
+    },
+    {
+     "file": "closure-half.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 18A32 32 0 0 1 50 82Z\" fill=\"#000\"/></svg>"
+    },
+    {
+     "file": "closure-closed.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\"><circle cx=\"50\" cy=\"50\" r=\"35\" fill=\"#000\"/></svg>"
+    }
+   ],
+   "source": "Gould 2011, p. 308; Skare 2025, Sec. 4.4",
+   "text": {
+    "en": "Hi-hat pedal opening: ○ open (free ring), ◑ half-open (sizzling wash), ● closed (dry, tight).",
+    "es": "Apertura del pedal de hi-hat: ○ abierto (resonancia libre), ◑ semiabierto (siseo metálico), ● cerrado (seco y apretado).",
+    "nb": "Hi-hat-pedalens åpning: ○ åpen (fri klang), ◑ halvåpen (fresende klang), ● lukket (tørr og stram).",
+    "de": "Hi-Hat-Pedalöffnung: ○ offen (freies Nachklingen), ◑ halboffen (zischend), ● geschlossen (trocken, straff)."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/rim-rub",
+   "key": "rim-rub",
+   "name": "singing bowl rim rub",
+   "order": 52,
+   "axis": "sustain",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "rim-rub.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <path d=\"M78 50 A28 28 0 1 1 64 26\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <polyline points=\"56,16 66,26 52,32\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "Stone 1980, p. 224",
+   "text": {
+    "en": "Rub a wooden or suede-wrapped striker continuously around the outer rim of the singing bowl to excite a sustained, beating tone.",
+    "es": "Frotar de forma continua una baqueta de madera o gamuza alrededor del borde externo del cuenco tibetano para excitar un sonido sostenido con batimentos.",
+    "nb": "Gni en tre- eller semsket stikke jevnt rundt ytterkanten av syngebollen for en vedvarende, svevende tone.",
+    "de": "Einen Holz- oder Wildlederschlägel gleichmäßig um den äußeren Rand der Klangschale reiben für einen anhaltenden, schwebenden Ton."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
    "id": "12-perc/rim-shot",
    "key": "rim-shot",
    "name": "rim shot",
@@ -167,6 +450,94 @@
     "es": "Golpear el aro, no el parche.",
     "nb": "Slå på kanten, ikke på skinnet.",
     "de": "Auf den Rand schlagen, nicht auf das Fell."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/scrape",
+   "key": "scrape",
+   "name": "scrape across grooves",
+   "order": 48,
+   "axis": "stroke",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "scrape.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <polyline points=\"12,56 26,38 40,62 54,38 68,62 82,44\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <polyline points=\"72,34 86,44 74,56\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "Epstein 2007; Stone 1980, p. 224",
+   "text": {
+    "en": "Scrape a coin, triangle beater or stick edge across the lathed grooves from bell to edge (or back).",
+    "es": "Raspar una moneda, varilla de triángulo o el filo de la baqueta sobre los surcos torneados, de la campana al borde o viceversa.",
+    "nb": "Skrap en mynt, triangelstang eller stikkekant over rillene fra kuppel til kant eller tilbake.",
+    "de": "Eine Münze, einen Triangelschlägel oder die Stockkante quer über die abgedrehten Rillen von der Kuppe zum Rand (oder zurück) kratzen."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/sizzle",
+   "key": "sizzle",
+   "name": "sizzle (rivets or chain)",
+   "order": 49,
+   "axis": "sound",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "sizzle.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <path d=\"M14 66 Q50 52 86 66\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <circle cx=\"30\" cy=\"40\" r=\"5\" fill=\"#000\"/>\n  <circle cx=\"50\" cy=\"32\" r=\"5\" fill=\"#000\"/>\n  <circle cx=\"70\" cy=\"40\" r=\"5\" fill=\"#000\"/>\n</svg>"
+    }
+   ],
+   "source": "Epstein 2007; Gould 2011, p. 308",
+   "text": {
+    "en": "Play with rivets or a light metal chain resting on the cymbal so the vibration sustains a bright, rattling shimmer.",
+    "es": "Tocar con remaches o una cadena metálica liviana apoyada sobre el platillo para prolongar un chisporroteo brillante.",
+    "nb": "Spill med nagler eller en lett metallkjede på cymbalen så vibrasjonen gir et lyst, raslende skimmer.",
+    "de": "Mit Nieten oder einer leichten Metallkette auf dem Becken spielen, sodass die Schwingung ein helles Zischen trägt."
+   },
+   "draft": [
+    "en",
+    "es",
+    "nb",
+    "de"
+   ]
+  },
+  {
+   "id": "12-perc/tiger-gong-glide",
+   "key": "tiger-gong-glide",
+   "alias": [
+    "xiaoluo",
+    "daluo"
+   ],
+   "name": "tiger gong pitch glide",
+   "order": 51,
+   "axis": "sound",
+   "sign": "glyph",
+   "common": false,
+   "symbols": [
+    {
+     "file": "tiger-gong-glide.svg",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" data-anchor-x=\"50\" data-anchor-y=\"50\">\n  <circle cx=\"30\" cy=\"46\" r=\"14\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/>\n  <path d=\"M44 46 C58 46 66 56 84 74\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <polyline points=\"72,74 84,74 84,62\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>"
+    }
+   ],
+   "source": "Jossic et al.; Skare 2025, Sec. 4.2.3",
+   "text": {
+    "en": "Strike the central boss firmly so the nonlinear bronze shell glides downward (`dive`) or upward (`rise`) as the stroke decays.",
+    "es": "Golpear con firmeza el centro del gong tigre para que la placa no lineal deslice su altura hacia abajo (`dive`) o hacia arriba (`rise`) al decaer.",
+    "nb": "Slå fast på midten av tigergongen så den ikke-lineære platen glir nedover (`dive`) eller oppover (`rise`) mens klangen avtar.",
+    "de": "Fest auf die Mitte des Tigergongs schlagen, sodass die nichtlineare Bronzeplatte beim Ausklingen abwärts (`dive`) oder aufwärts (`rise`) gleitet."
    },
    "draft": [
     "en",

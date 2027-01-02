@@ -26,7 +26,7 @@ The address in glip follows the families a person would look for: `/perc/mallets
 1. Beaters (`12-mallets`). Drawn, in SCO as states. Missing: checked texts, a sound for each on one same drum.
 2. Timpani (`12-timp`). Places, pedal, objects on the head, Carter's vocabulary, sizes by maker. Missing: films and sounds of every technique with `do:`; in SCO, the damping signs, the buzz roll and a change of beaters over a rest.
 3. Skins: bass drum, tom-toms, snare drum, congas and bongos. `node0` to `node9`, dead stroke, rim and rim shot move from timpani or `12-perc` to where all of them read. Superball is promoted here the day a second drum needs it.
-4. Metals: triangle, cymbals, tam-tam, gongs, crotales, almglocken, thundersheet. Bow, threaded rod, water, dome and edge.
+4. Metals: cymbals (`cym`), crash cymbals *a2* (`cym2`), hi-hat (`hihat`), tam-tam (`tamtam`), bossed gong (`gong`), tiger gong (`tigergong`), and Tibetan singing bowl (`bowl`) — unified High-Q phasor modal + nonlinear wave-turbulence bloom physical model built in `syno-web` (`src/audio/cymbal-model.ts`, `docs/CYMBALS.md`, 2027-01-02); glyphs and notes added in `12-perc/` (`bell`, `choke`, `choke-hard`, `hihat-pedal`, `hihat-chick`, `bow-edge`, `scrape`, `sizzle`, `cymbal-a2`, `tiger-gong-glide`, `rim-rub`, `freeze`). Remaining: triangle, crotales, almglocken, thundersheet, water, threaded rod, and private backup recordings.
 5. Keyboards: vibraphone, marimba, xylophone, glockenspiel, tubular bells. Four mallets, motor, pedal, dead stroke, pitch bend, bow.
 6. Woods and small instruments. Only the ones a score asks for.
 7. Setups: the plan on the stage from `00-stage`, the staff or lines of each setup.
